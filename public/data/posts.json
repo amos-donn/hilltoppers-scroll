@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 228,
+  "count": 240,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:10:47.639Z",
+  "readAt": "2026-12-10T05:11:05.041Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 20,
-    "offset": 228,
+    "page": 21,
+    "offset": 240,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -5869,6 +5869,318 @@
           "width": 640,
           "height": 853,
           "bytes": 72900
+        }
+      ]
+    },
+    {
+      "id": "17861150643569819",
+      "permalink": "https://www.instagram.com/p/DTWBuD3jx58/",
+      "postedAt": 1768078170000,
+      "caption": "A great effort by our girls’ team, as they finished in third place at today’s state championship.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17861150643569819-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 154841,
+      "srcset": [
+        {
+          "src": "/img/17861150643569819-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 154841
+        },
+        {
+          "src": "/img/17861150643569819-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 59031
+        }
+      ]
+    },
+    {
+      "id": "18182507452361257",
+      "permalink": "https://www.instagram.com/p/DTWBKQaD5uU/",
+      "postedAt": 1768077877000,
+      "caption": "Congratulations to the DI State Champs!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18182507452361257-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 162937,
+      "srcset": [
+        {
+          "src": "/img/18182507452361257-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 162937
+        },
+        {
+          "src": "/img/18182507452361257-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 59351
+        }
+      ]
+    },
+    {
+      "id": "17888271090410158",
+      "permalink": "https://www.instagram.com/p/DTU9xrNkv_9/",
+      "postedAt": 1768042549000,
+      "caption": "Good luck to our track and field athletes as they head to UVM this morning for the state championships. Go Hilltoppers!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17888271090410158-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 115407,
+      "srcset": [
+        {
+          "src": "/img/17888271090410158-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 115407
+        },
+        {
+          "src": "/img/17888271090410158-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 49335
+        }
+      ]
+    },
+    {
+      "id": "18070625630569503",
+      "permalink": "https://www.instagram.com/p/DTToj6-j1xH/",
+      "postedAt": 1767997871000,
+      "caption": "With a toss of 20.13 meters, senior Jeremiah Watson earned state champion honors in the weight toss. Seven SJA throwers finished in the top ten.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18070625630569503-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 182124,
+      "srcset": [
+        {
+          "src": "/img/18070625630569503-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 182124
+        },
+        {
+          "src": "/img/18070625630569503-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 80274
+        }
+      ]
+    },
+    {
+      "id": "18105770623709170",
+      "permalink": "https://www.instagram.com/p/DTTjeEyD90G/",
+      "postedAt": 1767995202000,
+      "caption": "Great night to be hosting the state throwing championships. Good luck athletes.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18105770623709170-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 141217,
+      "srcset": [
+        {
+          "src": "/img/18105770623709170-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 141217
+        },
+        {
+          "src": "/img/18105770623709170-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 51103
+        }
+      ]
+    },
+    {
+      "id": "18306982807248500",
+      "permalink": "https://www.instagram.com/p/DTQ7Uilkju6/",
+      "postedAt": 1767907044000,
+      "caption": "Rising temperatures made it a perfect afternoon for snowman building after school.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18306982807248500-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 174674,
+      "srcset": [
+        {
+          "src": "/img/18306982807248500-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 174674
+        },
+        {
+          "src": "/img/18306982807248500-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 65054
+        }
+      ]
+    },
+    {
+      "id": "18097861963894693",
+      "permalink": "https://www.instagram.com/p/DTOqcs7kgEE/",
+      "postedAt": 1767831088000,
+      "caption": "Thank you to Hillary Gerardi ’04 for speaking to our winter athletes and answering their questions this afternoon. Now living in France, Hillary is a world-class endurance athlete and holds multiple race titles and Fastest Known Times in the mountains around her home. In addition to participating in field hockey and lacrosse, Hillary was a member of the gymnastics team and posed for a photo with this year`s team and coach, Beverly McCarthy. Hillary will speak in Chapel tomorrow and visit students in their classrooms to share her experiences.\n@hillary_gerardi",
+      "type": "carousel",
+      "carousel": 2,
+      "image": "/img/18097861963894693-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 169305,
+      "srcset": [
+        {
+          "src": "/img/18097861963894693-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 169305
+        },
+        {
+          "src": "/img/18097861963894693-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 67637
+        }
+      ]
+    },
+    {
+      "id": "17849055471623948",
+      "permalink": "https://www.instagram.com/p/DTN9g4ekub4/",
+      "postedAt": 1767807530000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17849055471623948-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 192978,
+      "srcset": [
+        {
+          "src": "/img/17849055471623948-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 192978
+        },
+        {
+          "src": "/img/17849055471623948-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 92801
+        }
+      ]
+    },
+    {
+      "id": "18068564807452709",
+      "permalink": "https://www.instagram.com/p/DTNMk0TEqQl/",
+      "postedAt": 1767781872000,
+      "caption": "St. Johnsbury Academy will have a 2-hour delay today, Wednesday, January 7, 2026 due to the inclement weather. Students should report directly to their A block classes by 9:55am.\n\nAs always, if the weather/road conditions where a student lives are not safe to travel on, any absences or tardies will be considered excused if the family chooses not to send their student.\n\nStay safe and stay warm!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18068564807452709-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 45947,
+      "srcset": [
+        {
+          "src": "/img/18068564807452709-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 45947
+        },
+        {
+          "src": "/img/18068564807452709-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 27428
+        }
+      ]
+    },
+    {
+      "id": "18064885658215993",
+      "permalink": "https://www.instagram.com/p/DTLPbCVkhpn/",
+      "postedAt": 1767716256000,
+      "caption": "Students (l-r) Aliah Hale `26, Emily Lumbra `26, Sienna Serrano `27, Serenity Speaks `28, Jonah Raser `27, and Poppy Shattuck `27 participated in a Model United Nations conference at Middlebury High School. There were two committees, and the best delegate awards from each committee went to SJA students. Aliah Hale was named best delegate on the Artificial Intelligence committee, and Sienna Serrano was the best delegate on the Opening the Arctic committee.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18064885658215993-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 113381,
+      "srcset": [
+        {
+          "src": "/img/18064885658215993-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 113381
+        },
+        {
+          "src": "/img/18064885658215993-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 48665
+        }
+      ]
+    },
+    {
+      "id": "18106129927735388",
+      "permalink": "https://www.instagram.com/p/DS7QCHREvla/",
+      "postedAt": 1767179705000,
+      "caption": "Each year, the SJA community comes together during the holidays to support our neighbors through programs such as the Giving Tree, which provided 70 holiday gifts for local youth this year. Additional efforts include the Santa Fund and Locally Social Gives, which received nearly 50 donated presents (shown here) to help further their work serving the community.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18106129927735388-1080.jpg",
+      "width": 1080,
+      "height": 1194,
+      "bytes": 311248,
+      "srcset": [
+        {
+          "src": "/img/18106129927735388-1080.jpg",
+          "width": 1080,
+          "height": 1194,
+          "bytes": 311248
+        },
+        {
+          "src": "/img/18106129927735388-640.jpg",
+          "width": 640,
+          "height": 707,
+          "bytes": 113299
+        }
+      ]
+    },
+    {
+      "id": "18067677452163122",
+      "permalink": "https://www.instagram.com/p/DS47VGdkvdR/",
+      "postedAt": 1767101741000,
+      "caption": "Congratulations to senior wrestler Jackson Ladd. This past Saturday (12/27/25), Jackson reached the \"100 Win\" milestone at the Shaddock Duals in Fair Haven when he defeated Sylar Hathaway from Mechanicsville-Stillwater, NY by pin in 1:26.",
+      "type": "carousel",
+      "carousel": 3,
+      "image": "/img/18067677452163122-1080.jpg",
+      "width": 1080,
+      "height": 945,
+      "bytes": 135394,
+      "srcset": [
+        {
+          "src": "/img/18067677452163122-1080.jpg",
+          "width": 1080,
+          "height": 945,
+          "bytes": 135394
+        },
+        {
+          "src": "/img/18067677452163122-640.jpg",
+          "width": 640,
+          "height": 560,
+          "bytes": 59035
         }
       ]
     }
