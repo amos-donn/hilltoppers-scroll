@@ -3,9 +3,18 @@
   "account": "stjacademy",
   "accountPosts": 3316,
   "count": 12,
-  "readAt": "2026-12-10T03:42:19.324Z",
+  "ceiling": 2000,
+  "complete": false,
+  "limited": false,
+  "readAt": "2026-12-10T05:07:37.777Z",
   "stale": false,
   "staleReason": null,
+  "stopped": null,
+  "progress": {
+    "page": 2,
+    "offset": 12,
+    "tip": "18110840948367053"
+  },
   "posts": [
     {
       "id": "18110840948367053",
@@ -319,5 +328,6 @@
         }
       ]
     }
-  ]
+  ],
+  "walking": true
 }
