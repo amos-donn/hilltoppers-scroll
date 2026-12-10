@@ -49,6 +49,9 @@ body {
   overflow-y: auto;
   overflow-x: hidden;
   scroll-snap-type: y mandatory;
+  /* The browser's own scroll follows the finger; we only settle after it. */
+  scroll-behavior: auto;
+  touch-action: pan-y;
   overscroll-behavior: contain;
   /* Posts are placed at their own screen offset in this scroller, so only the
      ones near the screen have to exist in the page. */
