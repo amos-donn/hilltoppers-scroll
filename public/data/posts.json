@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 240,
+  "count": 252,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:11:05.041Z",
+  "readAt": "2026-12-10T05:11:21.693Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 21,
-    "offset": 240,
+    "page": 22,
+    "offset": 252,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -6181,6 +6181,318 @@
           "width": 640,
           "height": 560,
           "bytes": 59035
+        }
+      ]
+    },
+    {
+      "id": "17912162763260327",
+      "permalink": "https://www.instagram.com/p/DS2SeLfkrfG/",
+      "postedAt": 1767013212000,
+      "caption": "ATHLETICS: Due to the weather and the road conditions, there will be no athletic games or practices today, December 29, 2025. Stay safe!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17912162763260327-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 50608,
+      "srcset": [
+        {
+          "src": "/img/17912162763260327-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 50608
+        },
+        {
+          "src": "/img/17912162763260327-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 30458
+        }
+      ]
+    },
+    {
+      "id": "18085229597079226",
+      "permalink": "https://www.instagram.com/p/DSqOljxgbta/",
+      "postedAt": 1766608522000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18085229597079226-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 177227,
+      "srcset": [
+        {
+          "src": "/img/18085229597079226-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 177227
+        },
+        {
+          "src": "/img/18085229597079226-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 75625
+        }
+      ]
+    },
+    {
+      "id": "18204828751318369",
+      "permalink": "https://www.instagram.com/p/DSkn_VRkj9s/",
+      "postedAt": 1766420513000,
+      "caption": "One of Santa`s helpers has been busy in the Facilities office.",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/18204828751318369-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 112759,
+      "srcset": [
+        {
+          "src": "/img/18204828751318369-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 112759
+        },
+        {
+          "src": "/img/18204828751318369-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 40173
+        }
+      ]
+    },
+    {
+      "id": "18088609736282406",
+      "permalink": "https://www.instagram.com/p/DSic-eTElGw/",
+      "postedAt": 1766347630000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18088609736282406-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 173479,
+      "srcset": [
+        {
+          "src": "/img/18088609736282406-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 173479
+        },
+        {
+          "src": "/img/18088609736282406-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 83858
+        }
+      ]
+    },
+    {
+      "id": "17920781370208870",
+      "permalink": "https://www.instagram.com/p/DSa5QllARa9/",
+      "postedAt": 1766094023000,
+      "caption": "What a fun way to end the first semester: ugly sweaters, outdoor science projects, and a couple of elves who kept an eye on the students during Chapel.",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/17920781370208870-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 143722,
+      "srcset": [
+        {
+          "src": "/img/17920781370208870-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 143722
+        },
+        {
+          "src": "/img/17920781370208870-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 59183
+        }
+      ]
+    },
+    {
+      "id": "18137652031464689",
+      "permalink": "https://www.instagram.com/p/DSYI4dqEsVP/",
+      "postedAt": 1766001551000,
+      "caption": "The Student Diversity Council and Jewish Student Union hosted a Hanukkah Party on Monday to celebrate the Festival of Lights. Students enjoyed playing a round of dreidel with Dr. Howell and eating latkes and other seasonal treats.",
+      "type": "carousel",
+      "carousel": 3,
+      "image": "/img/18137652031464689-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 98879,
+      "srcset": [
+        {
+          "src": "/img/18137652031464689-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 98879
+        },
+        {
+          "src": "/img/18137652031464689-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 43102
+        }
+      ]
+    },
+    {
+      "id": "18079143320271623",
+      "permalink": "https://www.instagram.com/p/DSX0jCekhVB/",
+      "postedAt": 1765990890000,
+      "caption": "The Chess Team took second place in the high school team division at the Northern Vermont Scholastic Chess Tournament in Stowe. Presenting their trophy to the school are (l-r): Mariia Korol `29, Merrick Williams `27, Dr. Howell, Isaac Lenzini `26, Micha Chirkov `27, and Russell DesJardins `29. Misha and Mariia tied for fourth individually.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18079143320271623-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 94587,
+      "srcset": [
+        {
+          "src": "/img/18079143320271623-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 94587
+        },
+        {
+          "src": "/img/18079143320271623-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 40214
+        }
+      ]
+    },
+    {
+      "id": "18138266680473043",
+      "permalink": "https://www.instagram.com/p/DSSSoKFksLo/",
+      "postedAt": 1765805333000,
+      "caption": "We just learned that today is National Cupcake Day, so now we will focus on the stars of Friday`s birthday celebration, the cupcakes. Thank you again to Chef B and her students for making it happen.",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/18138266680473043-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 120001,
+      "srcset": [
+        {
+          "src": "/img/18138266680473043-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 120001
+        },
+        {
+          "src": "/img/18138266680473043-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 56228
+        }
+      ]
+    },
+    {
+      "id": "18058694315308257",
+      "permalink": "https://www.instagram.com/p/DSP5eGoEg-q/",
+      "postedAt": 1765725035000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18058694315308257-1080.jpg",
+      "width": 1080,
+      "height": 762,
+      "bytes": 84120,
+      "srcset": [
+        {
+          "src": "/img/18058694315308257-1080.jpg",
+          "width": 1080,
+          "height": 762,
+          "bytes": 84120
+        },
+        {
+          "src": "/img/18058694315308257-640.jpg",
+          "width": 640,
+          "height": 452,
+          "bytes": 42755
+        }
+      ]
+    },
+    {
+      "id": "18037446071516065",
+      "permalink": "https://www.instagram.com/p/DSNUCy5EU7n/",
+      "postedAt": 1765638304000,
+      "caption": "Getting ready for the Sandy Murray Early Bird Tournament. Good luck to all of the wrestlers.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18037446071516065-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 176373,
+      "srcset": [
+        {
+          "src": "/img/18037446071516065-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 176373
+        },
+        {
+          "src": "/img/18037446071516065-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 70809
+        }
+      ]
+    },
+    {
+      "id": "17963115467861583",
+      "permalink": "https://www.instagram.com/reel/DSLXbJGkSof/",
+      "postedAt": 1765572996000,
+      "caption": "Celebrating St. Johnsbury Academy`s 183rd birthday!",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17963115467861583-988.jpg",
+      "width": 988,
+      "height": 1280,
+      "bytes": 95925,
+      "srcset": [
+        {
+          "src": "/img/17963115467861583-988.jpg",
+          "width": 988,
+          "height": 1280,
+          "bytes": 95925
+        },
+        {
+          "src": "/img/17963115467861583-640.jpg",
+          "width": 640,
+          "height": 829,
+          "bytes": 53026
+        }
+      ]
+    },
+    {
+      "id": "18102337468708049",
+      "permalink": "https://www.instagram.com/p/DSLL0PmEqT4/",
+      "postedAt": 1765566882000,
+      "caption": "Thank you to Chef B and her students, who worked over the weekend to provide enough cupcakes for the whole school as SJA celebrates its 183rd birthday.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18102337468708049-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 142082,
+      "srcset": [
+        {
+          "src": "/img/18102337468708049-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 142082
+        },
+        {
+          "src": "/img/18102337468708049-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 61719
         }
       ]
     }
