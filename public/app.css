@@ -43,19 +43,27 @@ body {
 }
 
 .track {
+  position: relative;
   flex: 1 1 auto;
   min-height: 0;
   overflow-y: auto;
   overflow-x: hidden;
   scroll-snap-type: y mandatory;
   overscroll-behavior: contain;
-  /* Column, so posts stack vertically and the phone-width column is centred. */
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  /* Posts are placed at their own screen offset in this scroller, so only the
+     ones near the screen have to exist in the page. */
+  display: block;
   scrollbar-width: none;
   -ms-overflow-style: none;
   outline: none;
+}
+
+/* Holds the full height of the feed (one screen per post). */
+.space {
+  display: block;
+  width: 1px;
+  height: 0;
+  pointer-events: none;
 }
 
 .track::-webkit-scrollbar {
@@ -63,7 +71,11 @@ body {
 }
 
 .status {
-  margin: auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
   padding: 24px 20px;
   max-width: 32ch;
   color: var(--muted);
@@ -72,9 +84,12 @@ body {
 }
 
 .post {
-  flex: 0 0 auto;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  margin-left: calc(var(--col) / -2);
   width: var(--col);
-  height: 100%;
+  height: var(--deck-h);
   scroll-snap-align: start;
   scroll-snap-stop: always;
   display: flex;
@@ -248,6 +263,10 @@ body {
 .credit__note {
   color: var(--ink-soft);
   flex: 1 0 100%;
+}
+
+#credit-limit {
+  color: var(--muted);
 }
 
 .credit__button {

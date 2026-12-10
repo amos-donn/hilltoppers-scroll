@@ -4,24 +4,27 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Hilltoppers Scroll</title>
-    <meta name="description" content="The latest Instagram posts from Saint Johnsbury Academy, one post per screen." />
+    <meta name="description" content="Saint Johnsbury Academy's Instagram posts, one post per screen." />
     <meta name="color-scheme" content="light" />
     <link rel="stylesheet" href="./app.css" />
   </head>
   <body>
     <div class="app" data-topping-content>
       <div class="deck" id="deck">
-        <div class="track" id="track" tabindex="0" role="region" aria-label="Latest posts from @stjacademy">
-          <p class="status" id="status">Reading the latest posts.</p>
+        <div class="track" id="track" tabindex="0" role="region" aria-label="Posts from @stjacademy">
+          <div class="space" id="space" aria-hidden="true"></div>
         </div>
+        <p class="status" id="status">Reading the posts.</p>
         <div class="credit" id="credit" hidden>
           <p class="credit__line">
             <span class="credit__about">
-              Latest <strong id="credit-count">0</strong> posts, photos and words from
+              Showing <strong id="credit-count">0</strong>
+              <span id="credit-total-wrap">of <strong id="credit-total">0</strong></span> posts from
               <a href="https://www.instagram.com/stjacademy/" target="_blank" rel="noopener">@stjacademy</a>.
             </span>
-            <span class="credit__read">Read <time id="credit-read"></time>.</span>
+            <span class="credit__read">Last checked <time id="credit-read"></time>.</span>
           </p>
+          <p class="credit__note" id="credit-limit" hidden></p>
           <p class="credit__note" id="credit-note" hidden></p>
           <button type="button" class="credit__button" id="refresh">Check for new posts</button>
         </div>

@@ -19,7 +19,9 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # The first run walks the whole feed and can take a long while. Later runs
+    # read only the new pages, and a run that stops early saves its place.
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
 
