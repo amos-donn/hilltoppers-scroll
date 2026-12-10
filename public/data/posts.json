@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 180,
+  "count": 192,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:09:49.190Z",
+  "readAt": "2026-12-10T05:10:02.728Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 16,
-    "offset": 180,
+    "page": 17,
+    "offset": 192,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -4657,6 +4657,312 @@
           "width": 640,
           "height": 426,
           "bytes": 44922
+        }
+      ]
+    },
+    {
+      "id": "17864343975590170",
+      "permalink": "https://www.instagram.com/p/DVB1CCcEqEx/",
+      "postedAt": 1771695397000,
+      "caption": "Good luck today to the Competitive Cheer team as they compete at the state championships in Vergennes. Go Hilltoppers!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17864343975590170-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 113043,
+      "srcset": [
+        {
+          "src": "/img/17864343975590170-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 113043
+        },
+        {
+          "src": "/img/17864343975590170-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 47567
+        }
+      ]
+    },
+    {
+      "id": "18107806771704040",
+      "permalink": "https://www.instagram.com/p/DU_WnDZEonT/",
+      "postedAt": 1771612339000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18107806771704040-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 174534,
+      "srcset": [
+        {
+          "src": "/img/18107806771704040-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 174534
+        },
+        {
+          "src": "/img/18107806771704040-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 83509
+        }
+      ]
+    },
+    {
+      "id": "18091044521042804",
+      "permalink": "https://www.instagram.com/reel/DU9Y-BGD1lK/",
+      "postedAt": 1771546481000,
+      "caption": "Game time!",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18091044521042804-640.jpg",
+      "width": 640,
+      "height": 1136,
+      "bytes": 67647,
+      "srcset": [
+        {
+          "src": "/img/18091044521042804-640.jpg",
+          "width": 640,
+          "height": 1136,
+          "bytes": 67647
+        }
+      ]
+    },
+    {
+      "id": "18112026196588867",
+      "permalink": "https://www.instagram.com/p/DU9Deo-DsjN/",
+      "postedAt": 1771535199000,
+      "caption": "Mr. Deming shows his automotive students how to remove a tire from the rim.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18112026196588867-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 120062,
+      "srcset": [
+        {
+          "src": "/img/18112026196588867-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 120062
+        },
+        {
+          "src": "/img/18112026196588867-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 53859
+        }
+      ]
+    },
+    {
+      "id": "18103916872840491",
+      "permalink": "https://www.instagram.com/p/DU6LAMiAfGL/",
+      "postedAt": 1771438481000,
+      "caption": "Congratulations to senior Marcus Burns on his win in the state Poetry Out Loud semi-finals in Barre. Marcus will be one of 10 finalists to compete at The Flynn Center in Burlington on March 5.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18103916872840491-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 152320,
+      "srcset": [
+        {
+          "src": "/img/18103916872840491-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 152320
+        },
+        {
+          "src": "/img/18103916872840491-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 55429
+        }
+      ]
+    },
+    {
+      "id": "18061269497667479",
+      "permalink": "https://www.instagram.com/p/DU106uMEspK/",
+      "postedAt": 1771292684000,
+      "caption": "Unfortunately, as of 8:30 pm, the Academy campus is still without water. In order to ensure that our facilities team and our food service team have time to prepare for the school day, we will be having a delayed start schedule tomorrow, Tuesday, February 17, 2026. Students should report directly to their A block class by 9:55 am. If the water is not restored by morning, we will communicate any changes to the schedule by 7:00 am. Thank you for your continued patience!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18061269497667479-1080.jpg",
+      "width": 1080,
+      "height": 567,
+      "bytes": 52643,
+      "srcset": [
+        {
+          "src": "/img/18061269497667479-1080.jpg",
+          "width": 1080,
+          "height": 567,
+          "bytes": 52643
+        },
+        {
+          "src": "/img/18061269497667479-640.jpg",
+          "width": 640,
+          "height": 336,
+          "bytes": 25510
+        }
+      ]
+    },
+    {
+      "id": "18367921366160216",
+      "permalink": "https://www.instagram.com/p/DU0jOwzEjmk/",
+      "postedAt": 1771249857000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18367921366160216-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 202338,
+      "srcset": [
+        {
+          "src": "/img/18367921366160216-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 202338
+        },
+        {
+          "src": "/img/18367921366160216-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 96107
+        }
+      ]
+    },
+    {
+      "id": "18154629433435180",
+      "permalink": "https://www.instagram.com/p/DU0UZEAkpXQ/",
+      "postedAt": 1771242077000,
+      "caption": "St. Johnsbury Academy will now be closed today, Monday, February 16, 2026.  Unfortunately, we still do not have water due to a major water main break in St. Johnsbury.  We will communicate any other necessary information later in the day.\n\nThank you for your continued patience as we navigate this unexpected event.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18154629433435180-1080.jpg",
+      "width": 1080,
+      "height": 567,
+      "bytes": 54776,
+      "srcset": [
+        {
+          "src": "/img/18154629433435180-1080.jpg",
+          "width": 1080,
+          "height": 567,
+          "bytes": 54776
+        },
+        {
+          "src": "/img/18154629433435180-640.jpg",
+          "width": 640,
+          "height": 336,
+          "bytes": 26541
+        }
+      ]
+    },
+    {
+      "id": "17874799377526823",
+      "permalink": "https://www.instagram.com/p/DUzGN1HEhRJ/",
+      "postedAt": 1771201090000,
+      "caption": "St. Johnsbury Academy will have a delayed start tomorrow (students report to A Block by 9:55) on Monday, February 16, 2026, due to a major water main break in St. Johnsbury.  The town crew is working hard to fix the break, but we suspect it won`t be restored until tomorrow.  We will communicate more in the morning by 7:00am if we need to move to a cancellation.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17874799377526823-1080.jpg",
+      "width": 1080,
+      "height": 567,
+      "bytes": 52643,
+      "srcset": [
+        {
+          "src": "/img/17874799377526823-1080.jpg",
+          "width": 1080,
+          "height": 567,
+          "bytes": 52643
+        },
+        {
+          "src": "/img/17874799377526823-640.jpg",
+          "width": 640,
+          "height": 336,
+          "bytes": 25510
+        }
+      ]
+    },
+    {
+      "id": "18083626487332210",
+      "permalink": "https://www.instagram.com/p/DUtormADpWp/",
+      "postedAt": 1771017833000,
+      "caption": "What a great day for Hot Cocoa and cookies. Thank you to the Student Life office for organizing the event.",
+      "type": "carousel",
+      "carousel": 8,
+      "image": "/img/18083626487332210-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 115426,
+      "srcset": [
+        {
+          "src": "/img/18083626487332210-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 115426
+        },
+        {
+          "src": "/img/18083626487332210-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 53683
+        }
+      ]
+    },
+    {
+      "id": "17999197994895981",
+      "permalink": "https://www.instagram.com/p/DUtTSZ0kubH/",
+      "postedAt": 1771006617000,
+      "caption": "Last night, we celebrated our Game Day Cheer seniors. Congratulations, Pepe and Riley!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17999197994895981-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 131765,
+      "srcset": [
+        {
+          "src": "/img/17999197994895981-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 131765
+        },
+        {
+          "src": "/img/17999197994895981-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 54903
+        }
+      ]
+    },
+    {
+      "id": "18339538828210206",
+      "permalink": "https://www.instagram.com/p/DUs2aS9klVQ/",
+      "postedAt": 1770991477000,
+      "caption": "For the sixth year, SJA has partnered with the Northeast Kingdom Council on Aging`s Valentine`s Day outreach project. Hilltoppers made hundreds of valentines that will be mailed or delivered to local elderly community members to celebrate love and connectedness to one another.",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/18339538828210206-1080.jpg",
+      "width": 1080,
+      "height": 819,
+      "bytes": 158045,
+      "srcset": [
+        {
+          "src": "/img/18339538828210206-1080.jpg",
+          "width": 1080,
+          "height": 819,
+          "bytes": 158045
+        },
+        {
+          "src": "/img/18339538828210206-640.jpg",
+          "width": 640,
+          "height": 485,
+          "bytes": 64601
         }
       ]
     }
