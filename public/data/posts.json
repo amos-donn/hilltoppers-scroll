@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 60,
+  "count": 72,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:08:02.450Z",
+  "readAt": "2026-12-10T05:08:09.843Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 6,
-    "offset": 60,
+    "page": 7,
+    "offset": 72,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -1573,6 +1573,312 @@
           "width": 640,
           "height": 427,
           "bytes": 47566
+        }
+      ]
+    },
+    {
+      "id": "17916286173266092",
+      "permalink": "https://www.instagram.com/p/DePIzH_F9DI/",
+      "postedAt": 1791469321000,
+      "caption": "Tonight, our football team will take the field against the Seawolves wearing special shirts in support of the Northeast Kingdom Cancer Action Network.\n\nLed by senior Logan Farnsworth (#78) as part of his capstone project, 100% of donations will go to support the organization’s important work in our community.\n\nCome out, support the team, and help make a difference!\n\nKickoff is at 7:00 PM on Fairbanks Field.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17916286173266092-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 154755,
+      "srcset": [
+        {
+          "src": "/img/17916286173266092-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 154755
+        },
+        {
+          "src": "/img/17916286173266092-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 65098
+        }
+      ]
+    },
+    {
+      "id": "18097678403533020",
+      "permalink": "https://www.instagram.com/p/DeO-Fawl6je/",
+      "postedAt": 1791463704000,
+      "caption": "Congratulations to Alexey, Jonah, Raine, and Charlie. This is a great honor.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18097678403533020-576.jpg",
+      "width": 576,
+      "height": 720,
+      "bytes": 48389,
+      "srcset": [
+        {
+          "src": "/img/18097678403533020-576.jpg",
+          "width": 576,
+          "height": 720,
+          "bytes": 48389
+        }
+      ]
+    },
+    {
+      "id": "18123324019870125",
+      "permalink": "https://www.instagram.com/p/DeM70SBl3Kr/",
+      "postedAt": 1791395406000,
+      "caption": "Mr. Stark`s woodworking students have been busy with a number of projects.",
+      "type": "carousel",
+      "carousel": 5,
+      "image": "/img/18123324019870125-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 77921,
+      "srcset": [
+        {
+          "src": "/img/18123324019870125-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 77921
+        },
+        {
+          "src": "/img/18123324019870125-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 35346
+        }
+      ]
+    },
+    {
+      "id": "18119177885283932",
+      "permalink": "https://www.instagram.com/p/DeMX5rWlyrK/",
+      "postedAt": 1791376576000,
+      "caption": "Students work on their art projects on a recent warm fall afternoon.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18119177885283932-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 88017,
+      "srcset": [
+        {
+          "src": "/img/18119177885283932-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 88017
+        },
+        {
+          "src": "/img/18119177885283932-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 38243
+        }
+      ]
+    },
+    {
+      "id": "18118179037904411",
+      "permalink": "https://www.instagram.com/p/DeH7e_uDDho/",
+      "postedAt": 1791227460000,
+      "caption": "A beautiful rainbow to end a beautiful fall day.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18118179037904411-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 228318,
+      "srcset": [
+        {
+          "src": "/img/18118179037904411-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 228318
+        },
+        {
+          "src": "/img/18118179037904411-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 85310
+        }
+      ]
+    },
+    {
+      "id": "18127748866839670",
+      "permalink": "https://www.instagram.com/p/DeHWiIVjPY_/",
+      "postedAt": 1791208086000,
+      "caption": "Cast members for She Kills Monsters, this fall`s play to be performed by the SJA Theatre program, have been busy working on their lines. Performances will be November 12-15.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18127748866839670-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 113852,
+      "srcset": [
+        {
+          "src": "/img/18127748866839670-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 113852
+        },
+        {
+          "src": "/img/18127748866839670-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 47606
+        }
+      ]
+    },
+    {
+      "id": "18204288643373405",
+      "permalink": "https://www.instagram.com/p/Dd9rdLWPv7k/",
+      "postedAt": 1790883570000,
+      "caption": "After a day of classes, it is nice to unwind with friends and a game of chess in the amphitheater.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18204288643373405-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 347219,
+      "srcset": [
+        {
+          "src": "/img/18204288643373405-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 347219
+        },
+        {
+          "src": "/img/18204288643373405-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 146366
+        }
+      ]
+    },
+    {
+      "id": "18110712425608470",
+      "permalink": "https://www.instagram.com/p/Dd4FbgEl6QH/",
+      "postedAt": 1790695803000,
+      "caption": "Students in Mr. McKinnon`s AP Physics 1 class are using a pendulum to experimentally determine and calculate the acceleration of gravity in the classroom. As part of the project, students debated the quality of the data based on the coefficient of determination (r2), the precision of their data, and the accuracy of their results.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18110712425608470-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 104660,
+      "srcset": [
+        {
+          "src": "/img/18110712425608470-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 104660
+        },
+        {
+          "src": "/img/18110712425608470-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 45378
+        }
+      ]
+    },
+    {
+      "id": "18135335773645963",
+      "permalink": "https://www.instagram.com/p/Dd1XIJoly2r/",
+      "postedAt": 1790604418000,
+      "caption": "Students in Ms. Darling`s Introduction to Fashion + Design completed a flock of soft-toy ducks constructed from offcuts and remnants from last year`s fashion show designs. The project was an \"introDUCKtion\" to using printed sewing templates and fabric grainlines.",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/18135335773645963-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 95507,
+      "srcset": [
+        {
+          "src": "/img/18135335773645963-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 95507
+        },
+        {
+          "src": "/img/18135335773645963-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 38800
+        }
+      ]
+    },
+    {
+      "id": "18177983620447863",
+      "permalink": "https://www.instagram.com/p/DdyinqkF72B/",
+      "postedAt": 1790509780000,
+      "caption": "Friday was also a great day for sidewalk art on campus.",
+      "type": "carousel",
+      "carousel": 6,
+      "image": "/img/18177983620447863-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 176300,
+      "srcset": [
+        {
+          "src": "/img/18177983620447863-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 176300
+        },
+        {
+          "src": "/img/18177983620447863-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 66188
+        }
+      ]
+    },
+    {
+      "id": "18000457295806435",
+      "permalink": "https://www.instagram.com/p/DduoV4LF5U9/",
+      "postedAt": 1790378563000,
+      "caption": "A beautiful sunset over Fairbanks Field. Thank you for the photo, Mrs. Higgs!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18000457295806435-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 107196,
+      "srcset": [
+        {
+          "src": "/img/18000457295806435-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 107196
+        },
+        {
+          "src": "/img/18000457295806435-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 44317
+        }
+      ]
+    },
+    {
+      "id": "18111758525115596",
+      "permalink": "https://www.instagram.com/p/DduJkuJF8MC/",
+      "postedAt": 1790362431000,
+      "caption": "What a great day for a walk!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18111758525115596-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 211289,
+      "srcset": [
+        {
+          "src": "/img/18111758525115596-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 211289
+        },
+        {
+          "src": "/img/18111758525115596-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 76372
         }
       ]
     }
