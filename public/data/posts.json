@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 108,
+  "count": 120,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:08:35.825Z",
+  "readAt": "2026-12-10T05:08:46.288Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 10,
-    "offset": 108,
+    "page": 11,
+    "offset": 120,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -2815,6 +2815,312 @@
           "width": 640,
           "height": 426,
           "bytes": 72467
+        }
+      ]
+    },
+    {
+      "id": "18099549632156338",
+      "permalink": "https://www.instagram.com/p/DY7PrYAkihm/",
+      "postedAt": 1780064421000,
+      "caption": "We may have had a few sprinkles during last night`s prom, but it made for this beautiful rainbow over Brantview, caught by Mrs. Higgs.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18099549632156338-1080.jpg",
+      "width": 1080,
+      "height": 608,
+      "bytes": 124486,
+      "srcset": [
+        {
+          "src": "/img/18099549632156338-1080.jpg",
+          "width": 1080,
+          "height": 608,
+          "bytes": 124486
+        },
+        {
+          "src": "/img/18099549632156338-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 47310
+        }
+      ]
+    },
+    {
+      "id": "18105434569950100",
+      "permalink": "https://www.instagram.com/reel/DY5DQ2mCIfy/",
+      "postedAt": 1779990833000,
+      "caption": "After one final bop around campus …SJA is officially bouncing into summer🏖️☀️🏝️😎!\nCan’t wait to see you in the fall Hilltoppers!!",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18105434569950100-1080.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 209702,
+      "srcset": [
+        {
+          "src": "/img/18105434569950100-1080.jpg",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 209702
+        },
+        {
+          "src": "/img/18105434569950100-640.jpg",
+          "width": 640,
+          "height": 1138,
+          "bytes": 103264
+        }
+      ]
+    },
+    {
+      "id": "18331932934180245",
+      "permalink": "https://www.instagram.com/p/DY5C6evEo6J/",
+      "postedAt": 1779990620000,
+      "caption": "It won`t be long. Faculty and staff are busy getting the tent ready for tonight`s prom.\nHere`s some additional information from our website for tonight`s prom: Our Senior Prom will take place in front of Brantview Hall under the tent from 7:30 – 11:00 PM, but students are welcome to begin arriving at 7:00 PM to see their friends arrive. Valet parking will be available for Seniors at the circle in front of Brantview, or they can park in any student parking space and walk up. Families are welcome to line Stowe Green to await the arrival of their senior!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18331932934180245-1080.jpg",
+      "width": 1080,
+      "height": 608,
+      "bytes": 89127,
+      "srcset": [
+        {
+          "src": "/img/18331932934180245-1080.jpg",
+          "width": 1080,
+          "height": 608,
+          "bytes": 89127
+        },
+        {
+          "src": "/img/18331932934180245-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 35559
+        }
+      ]
+    },
+    {
+      "id": "17877637101599941",
+      "permalink": "https://www.instagram.com/reel/DY2u65mP4WG/",
+      "postedAt": 1779913072000,
+      "caption": "The Class of 2026 rocks the Alma Mater for the last time in Fuller Hall.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17877637101599941-640.jpg",
+      "width": 640,
+      "height": 360,
+      "bytes": 37782,
+      "srcset": [
+        {
+          "src": "/img/17877637101599941-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 37782
+        }
+      ]
+    },
+    {
+      "id": "18116664925762090",
+      "permalink": "https://www.instagram.com/p/DY1_0SbRFFr/",
+      "postedAt": 1779888401000,
+      "caption": "The Class of 2026 is gathered in the field house for marching practice.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18116664925762090-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 162719,
+      "srcset": [
+        {
+          "src": "/img/18116664925762090-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 162719
+        },
+        {
+          "src": "/img/18116664925762090-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 61558
+        }
+      ]
+    },
+    {
+      "id": "18052629365753964",
+      "permalink": "https://www.instagram.com/p/DYz_QA7khN4/",
+      "postedAt": 1779820927000,
+      "caption": "Culinary students lent a hand at last week`s Athenaeum Galla Dinner. Helping out were: (front row) Frankie Roy `27 and Cole Miller `28. Back row: Alexander Broderick `26, Ellie Murdock `26, Ava Smith `28, Molly Groft `27, Kaitlyn Dodge `28, Burke Donovan `28, Josie Royer `28, Abby Badore `28, and Ayla Brown `27.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18052629365753964-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 139196,
+      "srcset": [
+        {
+          "src": "/img/18052629365753964-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 139196
+        },
+        {
+          "src": "/img/18052629365753964-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 57124
+        }
+      ]
+    },
+    {
+      "id": "17857965744642015",
+      "permalink": "https://www.instagram.com/p/DYzhkHmRAit/",
+      "postedAt": 1779805387000,
+      "caption": "Ready for prom!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17857965744642015-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 243009,
+      "srcset": [
+        {
+          "src": "/img/17857965744642015-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 243009
+        },
+        {
+          "src": "/img/17857965744642015-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 95174
+        }
+      ]
+    },
+    {
+      "id": "18098015708150658",
+      "permalink": "https://www.instagram.com/p/DYo-XEcHY12/",
+      "postedAt": 1779451362000,
+      "caption": "Junior Jacob Witter was recently awarded the Golden Wrench Award by Gary Olney, at left, and Phil Drake (center) of the Vermont Automotive Enthusiasts. In the back is Mr. Deming, SJA`s automotive instructor. This award is given every year to the top junior automotive technician in each Tech Center in the state.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18098015708150658-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 100864,
+      "srcset": [
+        {
+          "src": "/img/18098015708150658-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 100864
+        },
+        {
+          "src": "/img/18098015708150658-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 44840
+        }
+      ]
+    },
+    {
+      "id": "17934188706256056",
+      "permalink": "https://www.instagram.com/p/DYnG1PBEhnS/",
+      "postedAt": 1779388695000,
+      "caption": "Students were recognized for their achievements in the Visual Arts classes at a special Gallery Night. Posing for a photo are faculty members (front row): Mr. Kilgore, Mr. Chatterley, Mrs. Fox, Ms. Darling, Ms. Beckwith, and Mr. Shea. Back row: Nurel Hajibeyli `28 (Digital Design), Allison Schmidt `29 (Foundations of Drawing), Hannah White `26 (Art Capstone), Jacob Kension-Prue `26 (Clay), Colin Randall `26 (Printmaking), and Ace Irwin `26 (Film). Unable to attend were Rylie Johnston `26 (Photography), Revi Fagans `28 (Water-Based Painting), and Eve LeBlanc `26 (Oil Painting).",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17934188706256056-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 136054,
+      "srcset": [
+        {
+          "src": "/img/17934188706256056-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 136054
+        },
+        {
+          "src": "/img/17934188706256056-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 52199
+        }
+      ]
+    },
+    {
+      "id": "17888704149378389",
+      "permalink": "https://www.instagram.com/p/DYkkJ9Ykujc/",
+      "postedAt": 1779303405000,
+      "caption": "The Stark and Kenndall advisories took advantage of the blossoms to take a beautiful group photo this morning.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17888704149378389-1080.jpg",
+      "width": 1080,
+      "height": 1198,
+      "bytes": 432160,
+      "srcset": [
+        {
+          "src": "/img/17888704149378389-1080.jpg",
+          "width": 1080,
+          "height": 1198,
+          "bytes": 432160
+        },
+        {
+          "src": "/img/17888704149378389-640.jpg",
+          "width": 640,
+          "height": 710,
+          "bytes": 154996
+        }
+      ]
+    },
+    {
+      "id": "17914739634184336",
+      "permalink": "https://www.instagram.com/p/DYiUZWQjV-S/",
+      "postedAt": 1779228034000,
+      "caption": "St. Johnsbury Academy Golf Benefit\n\nJoin us June 11th at the St. Johnsbury Country Club for the afternoon. Register using the code or link below:\n\nhttps://secure.qgiv.com/.../202.../event/2026sjagolfbenefit/",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17914739634184336-1080.jpg",
+      "width": 1080,
+      "height": 1397,
+      "bytes": 234483,
+      "srcset": [
+        {
+          "src": "/img/17914739634184336-1080.jpg",
+          "width": 1080,
+          "height": 1397,
+          "bytes": 234483
+        },
+        {
+          "src": "/img/17914739634184336-640.jpg",
+          "width": 640,
+          "height": 828,
+          "bytes": 108156
+        }
+      ]
+    },
+    {
+      "id": "18138038053535820",
+      "permalink": "https://www.instagram.com/p/DYhpcv3IHCt/",
+      "postedAt": 1779205517000,
+      "caption": "Thank you, Student Life! It is a great day for ice cream sandwiches and ice pops.",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/18138038053535820-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 168829,
+      "srcset": [
+        {
+          "src": "/img/18138038053535820-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 168829
+        },
+        {
+          "src": "/img/18138038053535820-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 63449
         }
       ]
     }
