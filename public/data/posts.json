@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 264,
+  "count": 276,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:11:38.062Z",
+  "readAt": "2026-12-10T05:11:55.342Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 23,
-    "offset": 264,
+    "page": 24,
+    "offset": 276,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -6805,6 +6805,318 @@
           "width": 640,
           "height": 426,
           "bytes": 43101
+        }
+      ]
+    },
+    {
+      "id": "18076664275971234",
+      "permalink": "https://www.instagram.com/p/DRjustemLbp/",
+      "postedAt": 1764242993000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18076664275971234-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 149564,
+      "srcset": [
+        {
+          "src": "/img/18076664275971234-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 149564
+        },
+        {
+          "src": "/img/18076664275971234-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 57996
+        }
+      ]
+    },
+    {
+      "id": "18088294933783986",
+      "permalink": "https://www.instagram.com/p/DRdBtyygezF/",
+      "postedAt": 1764018082000,
+      "caption": "Members of the Sophomore Class completed an 8-mile fundraiser walk on the track Friday evening, raising vital funds for NEKCA. We appreciate their teamwork and impressive commitment to supporting our community!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18088294933783986-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 130819,
+      "srcset": [
+        {
+          "src": "/img/18088294933783986-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 130819
+        },
+        {
+          "src": "/img/18088294933783986-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 50214
+        }
+      ]
+    },
+    {
+      "id": "17999816738830277",
+      "permalink": "https://www.instagram.com/p/DRVLDiTkmky/",
+      "postedAt": 1763754543000,
+      "caption": "The sunshine is gone, but it made a perfect day for hot chocolate! Thank you to everyone who made sure the students had a warm drink between classes.",
+      "type": "carousel",
+      "carousel": 6,
+      "image": "/img/17999816738830277-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 112905,
+      "srcset": [
+        {
+          "src": "/img/17999816738830277-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 112905
+        },
+        {
+          "src": "/img/17999816738830277-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 47861
+        }
+      ]
+    },
+    {
+      "id": "18081492113026208",
+      "permalink": "https://www.instagram.com/p/DRUkdv7DoAM/",
+      "postedAt": 1763734310000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18081492113026208-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 381158,
+      "srcset": [
+        {
+          "src": "/img/18081492113026208-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 381158
+        },
+        {
+          "src": "/img/18081492113026208-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 126075
+        }
+      ]
+    },
+    {
+      "id": "18549749542050763",
+      "permalink": "https://www.instagram.com/p/DRUbbckEjdR/",
+      "postedAt": 1763729573000,
+      "caption": "Busy day in the CTE classrooms.",
+      "type": "carousel",
+      "carousel": 5,
+      "image": "/img/18549749542050763-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 85778,
+      "srcset": [
+        {
+          "src": "/img/18549749542050763-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 85778
+        },
+        {
+          "src": "/img/18549749542050763-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 39160
+        }
+      ]
+    },
+    {
+      "id": "18029501672554736",
+      "permalink": "https://www.instagram.com/p/DRSqP3JEjou/",
+      "postedAt": 1763670234000,
+      "caption": "The sunshine this week has been great for getting outside for some photos.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18029501672554736-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 172356,
+      "srcset": [
+        {
+          "src": "/img/18029501672554736-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 172356
+        },
+        {
+          "src": "/img/18029501672554736-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 65898
+        }
+      ]
+    },
+    {
+      "id": "17864886036435805",
+      "permalink": "https://www.instagram.com/p/DRRoLzYDGFO/",
+      "postedAt": 1763635598000,
+      "caption": "Students attended a Model United Nations conference hosted by Boston Latin School, the oldest school in the United States. More than 200 students from Massachusetts, New Hampshire, and Vermont participated. The event offered ten committees, and our delegates served on seven of them, exploring topics ranging from environmental policy in the European Union and a historical simulation of the Bretton Woods Conference to a fictional crisis titled The Famine of 2099. Delegates researched their topics and country positions in advance, then worked together to build consensus and vote on resolutions. Sienna Serrano was recognized as the outstanding delegate on her committee.\n\nFrom left to right in the group photo: Angela Lumbra `26, Aoife Warner `27, Brooke Wells `28, Sienna Serrano `27, Aliah Hale `26, Madilyn Lavely `29, Charlotte Rhodes `29, and Serenity Speaks `28.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17864886036435805-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 123750,
+      "srcset": [
+        {
+          "src": "/img/17864886036435805-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 123750
+        },
+        {
+          "src": "/img/17864886036435805-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 52101
+        }
+      ]
+    },
+    {
+      "id": "18085528498816287",
+      "permalink": "https://www.instagram.com/p/DRM_s2BieXV/",
+      "postedAt": 1763480155000,
+      "caption": "Members of the Outing Club braved the weather and headed to Nebraska Notch in Stowe on Sunday for a hiking adventure.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18085528498816287-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 197076,
+      "srcset": [
+        {
+          "src": "/img/18085528498816287-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 197076
+        },
+        {
+          "src": "/img/18085528498816287-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 73579
+        }
+      ]
+    },
+    {
+      "id": "18088572455492982",
+      "permalink": "https://www.instagram.com/p/DRKP8wQj2BP/",
+      "postedAt": 1763388011000,
+      "caption": "Mr. Jeff Roberts and his plumbing and heating students took a break from their usual projects to help remove ceiling tiles in the future co-op building on Railroad Street. SJA students will play a large role in the remodeling and construction of the new site.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18088572455492982-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 120220,
+      "srcset": [
+        {
+          "src": "/img/18088572455492982-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 120220
+        },
+        {
+          "src": "/img/18088572455492982-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 49485
+        }
+      ]
+    },
+    {
+      "id": "17998635065835384",
+      "permalink": "https://www.instagram.com/p/DRH5rWfjR5U/",
+      "postedAt": 1763309225000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17998635065835384-1063.jpg",
+      "width": 1063,
+      "height": 750,
+      "bytes": 85932,
+      "srcset": [
+        {
+          "src": "/img/17998635065835384-1063.jpg",
+          "width": 1063,
+          "height": 750,
+          "bytes": 85932
+        },
+        {
+          "src": "/img/17998635065835384-640.jpg",
+          "width": 640,
+          "height": 452,
+          "bytes": 43915
+        }
+      ]
+    },
+    {
+      "id": "17869129938393867",
+      "permalink": "https://www.instagram.com/p/DRFGYIPAZKy/",
+      "postedAt": 1763215220000,
+      "caption": "Good luck to the football team as they face Middlebury tonight at South Burlington High School in the DI State Championship game. Game time is 5:00 PM. Go Hilltoppers!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17869129938393867-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 214409,
+      "srcset": [
+        {
+          "src": "/img/17869129938393867-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 214409
+        },
+        {
+          "src": "/img/17869129938393867-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 83846
+        }
+      ]
+    },
+    {
+      "id": "17941091154085845",
+      "permalink": "https://www.instagram.com/p/DRE109eDQbp/",
+      "postedAt": 1763206543000,
+      "caption": "SJA Theatre presents Midsummer Jersey tonight at 7:00 and concludes with tomorrow`s 2:00 matinee. Tickets will be available at the door or through this link:  https://www.catamountarts.org/show/details/midsummer-jersey/",
+      "type": "carousel",
+      "carousel": 8,
+      "image": "/img/17941091154085845-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 153209,
+      "srcset": [
+        {
+          "src": "/img/17941091154085845-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 153209
+        },
+        {
+          "src": "/img/17941091154085845-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 65606
         }
       ]
     }
