@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 12,
+  "count": 24,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:07:37.777Z",
+  "readAt": "2026-12-10T05:07:42.878Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 2,
-    "offset": 12,
+    "page": 3,
+    "offset": 24,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -325,6 +325,318 @@
           "width": 640,
           "height": 426,
           "bytes": 72577
+        }
+      ]
+    },
+    {
+      "id": "17940836880125070",
+      "permalink": "https://www.instagram.com/p/DgLXnbnF9cC/",
+      "postedAt": 1795637839000,
+      "caption": "Last month, we welcomed a Netflix camera crew to campus to shoot a complete practice of our football team as they prepared for their next game. Once the crew finished, they began combining that footage with footage from other teams across the country. From youth football in New Jersey to the pros, and with every level in between, they put together a fantastic segment titled \"Thankful for Football,\" which will debut tonight on Netflix`s coverage of the game between the Packers and the Rams. Kickoff is at 8:00 PM, with the pre-game show beginning at 6:00 PM. Go Hilltoppers!",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/17940836880125070-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 105678,
+      "srcset": [
+        {
+          "src": "/img/17940836880125070-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 105678
+        },
+        {
+          "src": "/img/17940836880125070-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 46231
+        }
+      ]
+    },
+    {
+      "id": "18073780154780379",
+      "permalink": "https://www.instagram.com/p/DgF0BrfAso0/",
+      "postedAt": 1795451409000,
+      "caption": "Shop your Hilltoppers Sideline Store!\n\nBlack Friday just got better with 20% OFF Hilltoppers gear sitewide. Use code BLKFRI20 at checkout. Save on spirit apparel and accessories and customize for the perfect gift this holiday season—valid 11/23 through 11/28 at 11:59 PM PST.\n\nThis is a great time to purchase gear for the winter season, or maybe for a holiday gift! BSN now has Yeti drinkware for your favorite hot or cold beverage.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18073780154780379-1080.jpg",
+      "width": 1080,
+      "height": 567,
+      "bytes": 91476,
+      "srcset": [
+        {
+          "src": "/img/18073780154780379-1080.jpg",
+          "width": 1080,
+          "height": 567,
+          "bytes": 91476
+        },
+        {
+          "src": "/img/18073780154780379-640.jpg",
+          "width": 640,
+          "height": 336,
+          "bytes": 42933
+        }
+      ]
+    },
+    {
+      "id": "18130363159878556",
+      "permalink": "https://www.instagram.com/p/DgFlNUxl77A/",
+      "postedAt": 1795443639000,
+      "caption": "Chef Andre and Mrs. Libbey, with help from Mr. Macedonci, took a group of culinary students to White Mountain Community College last week to tour its classrooms and, on the way home, stopped at Super Secret Ice Cream for a treat.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18130363159878556-1080.jpg",
+      "width": 1080,
+      "height": 731,
+      "bytes": 136170,
+      "srcset": [
+        {
+          "src": "/img/18130363159878556-1080.jpg",
+          "width": 1080,
+          "height": 731,
+          "bytes": 136170
+        },
+        {
+          "src": "/img/18130363159878556-640.jpg",
+          "width": 640,
+          "height": 433,
+          "bytes": 56142
+        }
+      ]
+    },
+    {
+      "id": "18070049192795717",
+      "permalink": "https://www.instagram.com/p/Df8FcgCFyMi/",
+      "postedAt": 1795124996000,
+      "caption": "Exciting things are hatching in Mrs. Saraf’s Biology class! 🐣 Students are experiencing the science of life firsthand as they welcome their new chicks!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18070049192795717-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 129372,
+      "srcset": [
+        {
+          "src": "/img/18070049192795717-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 129372
+        },
+        {
+          "src": "/img/18070049192795717-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 55253
+        }
+      ]
+    },
+    {
+      "id": "18108809654368143",
+      "permalink": "https://www.instagram.com/p/Df7WS0UF9WK/",
+      "postedAt": 1795100276000,
+      "caption": "The Outing Club headed to the North Country Climbing Center this week with Mr. Holden and Dr. Vorhies.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18108809654368143-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 153730,
+      "srcset": [
+        {
+          "src": "/img/18108809654368143-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 153730
+        },
+        {
+          "src": "/img/18108809654368143-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 57785
+        }
+      ]
+    },
+    {
+      "id": "17900534811680989",
+      "permalink": "https://www.instagram.com/p/Df2r2y7l2AF/",
+      "postedAt": 1794943808000,
+      "caption": "Kevin Adams, Health Careers Instructor at the Northern Vermont Area Health Education Center, visited students in Mrs. McGarvin`s Human Services Professional Services 1 class. AHEC`s mission includes providing health career exploration and preparation for students. After a brief presentation on the variety of post-secondary health pathways, students learned \"stop the bleed\" techniques, including packing wounds and applying tourniquets.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17900534811680989-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 91429,
+      "srcset": [
+        {
+          "src": "/img/17900534811680989-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 91429
+        },
+        {
+          "src": "/img/17900534811680989-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 41085
+        }
+      ]
+    },
+    {
+      "id": "18140381788710980",
+      "permalink": "https://www.instagram.com/p/Df1vRS7FyVk/",
+      "postedAt": 1794912043000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18140381788710980-1050.jpg",
+      "width": 1050,
+      "height": 750,
+      "bytes": 55583,
+      "srcset": [
+        {
+          "src": "/img/18140381788710980-1050.jpg",
+          "width": 1050,
+          "height": 750,
+          "bytes": 55583
+        },
+        {
+          "src": "/img/18140381788710980-640.jpg",
+          "width": 640,
+          "height": 457,
+          "bytes": 32329
+        }
+      ]
+    },
+    {
+      "id": "18100072991407919",
+      "permalink": "https://www.instagram.com/p/Dfvku_eu4N3/",
+      "postedAt": 1794705244000,
+      "caption": "Final score from Burlington High School, BBA 35, SJA 14.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18100072991407919-1080.jpg",
+      "width": 1080,
+      "height": 1334,
+      "bytes": 242209,
+      "srcset": [
+        {
+          "src": "/img/18100072991407919-1080.jpg",
+          "width": 1080,
+          "height": 1334,
+          "bytes": 242209
+        },
+        {
+          "src": "/img/18100072991407919-640.jpg",
+          "width": 640,
+          "height": 791,
+          "bytes": 98985
+        }
+      ]
+    },
+    {
+      "id": "18118048799121859",
+      "permalink": "https://www.instagram.com/p/DfvhCZJOX18/",
+      "postedAt": 1794703301000,
+      "caption": "After 3, SJA trails 21-7.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18118048799121859-1080.jpg",
+      "width": 1080,
+      "height": 1334,
+      "bytes": 228748,
+      "srcset": [
+        {
+          "src": "/img/18118048799121859-1080.jpg",
+          "width": 1080,
+          "height": 1334,
+          "bytes": 228748
+        },
+        {
+          "src": "/img/18118048799121859-640.jpg",
+          "width": 640,
+          "height": 791,
+          "bytes": 91854
+        }
+      ]
+    },
+    {
+      "id": "18110397242203685",
+      "permalink": "https://www.instagram.com/p/DfvcRGQOhuc/",
+      "postedAt": 1794700792000,
+      "caption": "At the half, SJA trails BBA 14-0.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18110397242203685-1080.jpg",
+      "width": 1080,
+      "height": 1334,
+      "bytes": 148832,
+      "srcset": [
+        {
+          "src": "/img/18110397242203685-1080.jpg",
+          "width": 1080,
+          "height": 1334,
+          "bytes": 148832
+        },
+        {
+          "src": "/img/18110397242203685-640.jpg",
+          "width": 640,
+          "height": 791,
+          "bytes": 68425
+        }
+      ]
+    },
+    {
+      "id": "18096419756164097",
+      "permalink": "https://www.instagram.com/p/DfuGVYQlxxC/",
+      "postedAt": 1794655699000,
+      "caption": "The cheerleaders got everyone on their feet in Chapel on Friday morning as we celebrated our community. From the cross-country runners competing at New England`s today in Maine to the Football and Cheer teams heading to Burlington tonight for the DI title game to the cast and crew of She Kills Monsters performing tonight and tomorrow in Fuller Hall, it is a great time to be a Hilltopper!",
+      "type": "carousel",
+      "carousel": 5,
+      "image": "/img/18096419756164097-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 95803,
+      "srcset": [
+        {
+          "src": "/img/18096419756164097-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 95803
+        },
+        {
+          "src": "/img/18096419756164097-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 42009
+        }
+      ]
+    },
+    {
+      "id": "18101072960408075",
+      "permalink": "https://www.instagram.com/p/DfsX85PF-V0/",
+      "postedAt": 1794597828000,
+      "caption": "She Kills Monsters opened last night and was fantastic. The show runs tonight and tomorrow at 7:00 PM, and on Sunday at 2:00 PM.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18101072960408075-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 125755,
+      "srcset": [
+        {
+          "src": "/img/18101072960408075-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 125755
+        },
+        {
+          "src": "/img/18101072960408075-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 51327
         }
       ]
     }
