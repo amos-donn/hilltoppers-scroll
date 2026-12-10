@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 276,
+  "count": 288,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:11:55.342Z",
+  "readAt": "2026-12-10T05:12:13.310Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 24,
-    "offset": 276,
+    "page": 25,
+    "offset": 288,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -7117,6 +7117,318 @@
           "width": 640,
           "height": 427,
           "bytes": 65606
+        }
+      ]
+    },
+    {
+      "id": "18065036672145825",
+      "permalink": "https://www.instagram.com/p/DRDCr3AEmYZ/",
+      "postedAt": 1763146175000,
+      "caption": "Mr. Deming and his automotive students proudly show off their new work shirts.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18065036672145825-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 160060,
+      "srcset": [
+        {
+          "src": "/img/18065036672145825-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 160060
+        },
+        {
+          "src": "/img/18065036672145825-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 63463
+        }
+      ]
+    },
+    {
+      "id": "18133644133475662",
+      "permalink": "https://www.instagram.com/p/DRAq7EWESuO/",
+      "postedAt": 1763066608000,
+      "caption": "Congratulations to seniors Sydney Schoenbeck and Isaac Lenzini, who signed their college commitment letters yesterday. Sydney will attend the University of Rhode Island, and Isaac will attend Holy Cross.",
+      "type": "carousel",
+      "carousel": 8,
+      "image": "/img/18133644133475662-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 86746,
+      "srcset": [
+        {
+          "src": "/img/18133644133475662-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 86746
+        },
+        {
+          "src": "/img/18133644133475662-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 40775
+        }
+      ]
+    },
+    {
+      "id": "18106160665622511",
+      "permalink": "https://www.instagram.com/p/DRAN34HEme6/",
+      "postedAt": 1763051377000,
+      "caption": "SJA Theatre presents Midsummer Jersey beginning tonight and running through Sunday`s 2:00 matinee. Showtimes for tonight, Friday, and Saturday are 7:00 PM. Tickets will be available at the door or through this link: Advance ticket sales: https://www.catamountarts.org/show/details/midsummer-jersey/",
+      "type": "carousel",
+      "carousel": 7,
+      "image": "/img/18106160665622511-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 130673,
+      "srcset": [
+        {
+          "src": "/img/18106160665622511-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 130673
+        },
+        {
+          "src": "/img/18106160665622511-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 56013
+        }
+      ]
+    },
+    {
+      "id": "18045425168438322",
+      "permalink": "https://www.instagram.com/p/DQ90YiPEvQq/",
+      "postedAt": 1762970905000,
+      "caption": "Students are perfecting new techniques in Mr. Mitchell`s welding classes.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18045425168438322-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 91930,
+      "srcset": [
+        {
+          "src": "/img/18045425168438322-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 91930
+        },
+        {
+          "src": "/img/18045425168438322-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 42666
+        }
+      ]
+    },
+    {
+      "id": "18112611907519796",
+      "permalink": "https://www.instagram.com/p/DQ9QA7NDlnu/",
+      "postedAt": 1762951837000,
+      "caption": "Students in Mr. Buhner`s Accelerated Physics class are using a motion sensor to track the conservation of mechanical energy in a Hot Wheels roller coaster system.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18112611907519796-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 114015,
+      "srcset": [
+        {
+          "src": "/img/18112611907519796-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 114015
+        },
+        {
+          "src": "/img/18112611907519796-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 50388
+        }
+      ]
+    },
+    {
+      "id": "18023822714781351",
+      "permalink": "https://www.instagram.com/p/DQ741zejzEY/",
+      "postedAt": 1762906132000,
+      "caption": "Go Hilltoppers!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18023822714781351-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 83033,
+      "srcset": [
+        {
+          "src": "/img/18023822714781351-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 83033
+        },
+        {
+          "src": "/img/18023822714781351-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 28006
+        }
+      ]
+    },
+    {
+      "id": "18209026369314354",
+      "permalink": "https://www.instagram.com/p/DQ7joYwkqJu/",
+      "postedAt": 1762895013000,
+      "caption": "Senior Ruby Tillotson has been named St. Johnsbury Academy`s representative in the Daughters of the American Revolution (DAR) Good Citizens Award and Scholarship Contest. The contest is designed to encourage and honor the qualities of exemplary citizenship. It recognizes students who demonstrate dependability, service, leadership, and patriotism in their homes, schools, and communities. Nominees are selected by their teachers and peers for consistently exemplifying these traits at an outstanding level.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18209026369314354-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 156804,
+      "srcset": [
+        {
+          "src": "/img/18209026369314354-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 156804
+        },
+        {
+          "src": "/img/18209026369314354-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 56120
+        }
+      ]
+    },
+    {
+      "id": "18031287416742062",
+      "permalink": "https://www.instagram.com/p/DQ7F771ki4o/",
+      "postedAt": 1762879445000,
+      "caption": "Mr. Rowe and the band pass in front of Colby Hall on their way to the Veterans` Day Parade.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18031287416742062-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 150648,
+      "srcset": [
+        {
+          "src": "/img/18031287416742062-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 150648
+        },
+        {
+          "src": "/img/18031287416742062-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 56751
+        }
+      ]
+    },
+    {
+      "id": "18351774250163588",
+      "permalink": "https://www.instagram.com/p/DQ4rU_Uklot/",
+      "postedAt": 1762798385000,
+      "caption": "Last weekend, members of the St Johnsbury Academy Scholars Bowl Community traveled to Hanover High School to participate in the GHOST Tournament. The team won six matches during the day. Attending were (l-r) Jonah Raser `27, Raine Rashid `27, Poppy Shattuck `27, and Charlie Peralez `27. Jonah out-scored all 56 participants in the competition and earned a spot on the All-Star Team.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18351774250163588-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 99952,
+      "srcset": [
+        {
+          "src": "/img/18351774250163588-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 99952
+        },
+        {
+          "src": "/img/18351774250163588-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 43283
+        }
+      ]
+    },
+    {
+      "id": "18012554249802608",
+      "permalink": "https://www.instagram.com/reel/DQuCz9sFC1-/",
+      "postedAt": 1762441619000,
+      "caption": "Join us for our Open House on Thursday, November 6. To learn more and register, visit www.stjacademy.org.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18012554249802608-1080.jpg",
+      "width": 1080,
+      "height": 608,
+      "bytes": 61650,
+      "srcset": [
+        {
+          "src": "/img/18012554249802608-1080.jpg",
+          "width": 1080,
+          "height": 608,
+          "bytes": 61650
+        },
+        {
+          "src": "/img/18012554249802608-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 30951
+        }
+      ]
+    },
+    {
+      "id": "18093392821863351",
+      "permalink": "https://www.instagram.com/p/DQrpJdvEmkE/",
+      "postedAt": 1762361035000,
+      "caption": "Join us for our Open House on Thursday, November 6. To learn more and register, visit www.stjacademy.org.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18093392821863351-1075.jpg",
+      "width": 1075,
+      "height": 1600,
+      "bytes": 222745,
+      "srcset": [
+        {
+          "src": "/img/18093392821863351-1075.jpg",
+          "width": 1075,
+          "height": 1600,
+          "bytes": 222745
+        },
+        {
+          "src": "/img/18093392821863351-640.jpg",
+          "width": 640,
+          "height": 953,
+          "bytes": 113195
+        }
+      ]
+    },
+    {
+      "id": "18064087283624460",
+      "permalink": "https://www.instagram.com/reel/DQpJ3q2DjOF/",
+      "postedAt": 1762277545000,
+      "caption": "Join us for our Open House on Thursday, November 6. To learn more and register, visit www.stjacademy.org.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18064087283624460-1080.jpg",
+      "width": 1080,
+      "height": 608,
+      "bytes": 77099,
+      "srcset": [
+        {
+          "src": "/img/18064087283624460-1080.jpg",
+          "width": 1080,
+          "height": 608,
+          "bytes": 77099
+        },
+        {
+          "src": "/img/18064087283624460-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 36237
         }
       ]
     }
