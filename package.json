@@ -1,0 +1,20 @@
+{
+  "name": "hilltoppers-scroll",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Saint Johnsbury Academy's Instagram posts as one-post-per-screen scroll, for the Hilltoppers shell.",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "fetch-page": "node scripts/fetch-page.mjs",
+    "test": "node --test test/*.test.mjs",
+    "dev": "wrangler dev",
+    "bundle": "esbuild src/worker.js --bundle --format=esm --target=es2022 --outfile=dist/worker.js",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "sharp": "^0.34.5",
+    "wrangler": "^4.172.1"
+  }
+}
