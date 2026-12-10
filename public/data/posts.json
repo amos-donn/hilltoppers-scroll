@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 96,
+  "count": 108,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:08:25.962Z",
+  "readAt": "2026-12-10T05:08:35.825Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 9,
-    "offset": 96,
+    "page": 10,
+    "offset": 108,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -2503,6 +2503,318 @@
           "width": 640,
           "height": 853,
           "bytes": 155002
+        }
+      ]
+    },
+    {
+      "id": "17978018016103729",
+      "permalink": "https://www.instagram.com/p/DainQCpn6PY/",
+      "postedAt": 1783532887000,
+      "caption": "In addition to Davis, Vincent, and Jamal, Memphis Mastine was selected for the team, but will be unable to participate in the game in August.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17978018016103729-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 131022,
+      "srcset": [
+        {
+          "src": "/img/17978018016103729-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 131022
+        },
+        {
+          "src": "/img/17978018016103729-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 61410
+        }
+      ]
+    },
+    {
+      "id": "18254787568307174",
+      "permalink": "https://www.instagram.com/p/DagEVWzHyxO/",
+      "postedAt": 1783447472000,
+      "caption": "We are excited to kick off the first of three weeks of the AP Summer Institute this week. Participants collaborate with College Board-endorsed consultants, explore the latest AP curriculum and instructional strategies, and leave with new ideas to inspire their students.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18254787568307174-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 223977,
+      "srcset": [
+        {
+          "src": "/img/18254787568307174-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 223977
+        },
+        {
+          "src": "/img/18254787568307174-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 77030
+        }
+      ]
+    },
+    {
+      "id": "17910909558241449",
+      "permalink": "https://www.instagram.com/p/DaXgUb_knwy/",
+      "postedAt": 1783160154000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17910909558241449-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 90119,
+      "srcset": [
+        {
+          "src": "/img/17910909558241449-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 90119
+        },
+        {
+          "src": "/img/17910909558241449-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 39139
+        }
+      ]
+    },
+    {
+      "id": "18121134142775650",
+      "permalink": "https://www.instagram.com/p/DZ-Arcykod-/",
+      "postedAt": 1782304704000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18121134142775650-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 178869,
+      "srcset": [
+        {
+          "src": "/img/18121134142775650-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 178869
+        },
+        {
+          "src": "/img/18121134142775650-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 88497
+        }
+      ]
+    },
+    {
+      "id": "18009817475873712",
+      "permalink": "https://www.instagram.com/p/DZ48FehEqYv/",
+      "postedAt": 1782134524000,
+      "caption": "Grady Davis `28 and Hannah Wood `28 participated in the Rotary Youth Leadership Academy Conference at NVU-Lyndon this past weekend.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18009817475873712-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 104390,
+      "srcset": [
+        {
+          "src": "/img/18009817475873712-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 104390
+        },
+        {
+          "src": "/img/18009817475873712-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 44536
+        }
+      ]
+    },
+    {
+      "id": "18051418016766549",
+      "permalink": "https://www.instagram.com/p/DZp-fPektju/",
+      "postedAt": 1781632467000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18051418016766549-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 190165,
+      "srcset": [
+        {
+          "src": "/img/18051418016766549-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 190165
+        },
+        {
+          "src": "/img/18051418016766549-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 93547
+        }
+      ]
+    },
+    {
+      "id": "17869591425683663",
+      "permalink": "https://www.instagram.com/p/DZaWS_DEod9/",
+      "postedAt": 1781108078000,
+      "caption": "Students in our CTE programs put their skills to work by giving back to the Academy, designing and building new podiums for use across campus as well as a custom pole vault pole holder for the track and field program. Thank you!",
+      "type": "carousel",
+      "carousel": 2,
+      "image": "/img/17869591425683663-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 108588,
+      "srcset": [
+        {
+          "src": "/img/17869591425683663-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 108588
+        },
+        {
+          "src": "/img/17869591425683663-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 43025
+        }
+      ]
+    },
+    {
+      "id": "17892242097521370",
+      "permalink": "https://www.instagram.com/p/DZVC17Cmpv4/",
+      "postedAt": 1780930106000,
+      "caption": "Last week during June Review, we celebrated three special teachers who have been teaching at SJA for 25 years. Thank you to English teachers Jenny Mackenzie and Chris Dussault, and science teacher Admira Macedonci.",
+      "type": "carousel",
+      "carousel": 3,
+      "image": "/img/17892242097521370-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 122818,
+      "srcset": [
+        {
+          "src": "/img/17892242097521370-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 122818
+        },
+        {
+          "src": "/img/17892242097521370-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 51384
+        }
+      ]
+    },
+    {
+      "id": "18328638292268486",
+      "permalink": "https://www.instagram.com/p/DZLIIlskiZh/",
+      "postedAt": 1780597337000,
+      "caption": "The National SkillsUSA Conference is happening this week in Atlanta, and the SJA team is ready to go. Posing for a photo in Olympic Park are Mr. Guckin, Mr. Stark, Mrs. Bystrzycki, Eliana Murdoch `26 (competing in Baking and Pastry Arts), Deedra Roy `28 (competing in Welding Sculpture), and Mr. Mitchell. Good Luck!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18328638292268486-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 196351,
+      "srcset": [
+        {
+          "src": "/img/18328638292268486-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 196351
+        },
+        {
+          "src": "/img/18328638292268486-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 71505
+        }
+      ]
+    },
+    {
+      "id": "17863697946584320",
+      "permalink": "https://www.instagram.com/reel/DZKtLVgjch4/",
+      "postedAt": 1780583238000,
+      "caption": "Celebrating the Class of 2026!",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17863697946584320-1080.jpg",
+      "width": 1080,
+      "height": 608,
+      "bytes": 78790,
+      "srcset": [
+        {
+          "src": "/img/17863697946584320-1080.jpg",
+          "width": 1080,
+          "height": 608,
+          "bytes": 78790
+        },
+        {
+          "src": "/img/17863697946584320-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 38127
+        }
+      ]
+    },
+    {
+      "id": "17884374159570954",
+      "permalink": "https://www.instagram.com/p/DZIaaNdkmOD/",
+      "postedAt": 1780506255000,
+      "caption": "Photo II and Photo III students enjoyed a day exploring coastal Maine while studying composition, texture, movement, and (for the first time) color! After 2-3 semesters of producing black and white photographs, advanced photo students navigated the challenges of using color film with the freedom to explore the unique and beautiful coastline along Ogunquit’s Marginal Way. Sharing lunch with the seagulls in Perkins Cove was the perfect ending to a fun day of photography! Film forever!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17884374159570954-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 111041,
+      "srcset": [
+        {
+          "src": "/img/17884374159570954-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 111041
+        },
+        {
+          "src": "/img/17884374159570954-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 41596
+        }
+      ]
+    },
+    {
+      "id": "18441844123184150",
+      "permalink": "https://www.instagram.com/p/DZDxskEkk5l/",
+      "postedAt": 1780350691000,
+      "caption": "Congratulations to the Class of 2026!",
+      "type": "carousel",
+      "carousel": 9,
+      "image": "/img/18441844123184150-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 194233,
+      "srcset": [
+        {
+          "src": "/img/18441844123184150-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 194233
+        },
+        {
+          "src": "/img/18441844123184150-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 72467
         }
       ]
     }
