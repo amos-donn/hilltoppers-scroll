@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 324,
+  "count": 336,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:13:09.521Z",
+  "readAt": "2026-12-10T05:13:29.683Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 28,
-    "offset": 324,
+    "page": 29,
+    "offset": 336,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -8317,6 +8317,318 @@
           "width": 640,
           "height": 426,
           "bytes": 47914
+        }
+      ]
+    },
+    {
+      "id": "18023771903758029",
+      "permalink": "https://www.instagram.com/p/DPjuMBHCcYL/",
+      "postedAt": 1759947758000,
+      "caption": "Thank you to Mr. Hansen for sharing this great sunrise photo of the Streeter Bridge.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18023771903758029-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 140716,
+      "srcset": [
+        {
+          "src": "/img/18023771903758029-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 140716
+        },
+        {
+          "src": "/img/18023771903758029-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 65470
+        }
+      ]
+    },
+    {
+      "id": "17884260825386156",
+      "permalink": "https://www.instagram.com/p/DPgu0NUjSM5/",
+      "postedAt": 1759847423000,
+      "caption": "Another beautiful day on campus.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17884260825386156-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 326263,
+      "srcset": [
+        {
+          "src": "/img/17884260825386156-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 326263
+        },
+        {
+          "src": "/img/17884260825386156-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 110080
+        }
+      ]
+    },
+    {
+      "id": "18025069400685032",
+      "permalink": "https://www.instagram.com/p/DPWYHU2Ey-1/",
+      "postedAt": 1759499977000,
+      "caption": "Mr. Roberts` first-year electrical students became the teachers as they instructed Mrs. McGarvin`s career exploration students on the basics. Some of the other students in the program visited the St. Johnsbury Fire Department last week. Trips like this allow students to connect classroom skills and discussions to real-world careers.",
+      "type": "carousel",
+      "carousel": 2,
+      "image": "/img/18025069400685032-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 143486,
+      "srcset": [
+        {
+          "src": "/img/18025069400685032-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 143486
+        },
+        {
+          "src": "/img/18025069400685032-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 57723
+        }
+      ]
+    },
+    {
+      "id": "18152000299362680",
+      "permalink": "https://www.instagram.com/p/DPRvPwkAXg0/",
+      "postedAt": 1759344333000,
+      "caption": "Seniors Ella Romero and Donley Johnson, both members of the Student Diversity Council and the Jewish Student Union, spoke in Chapel this week to share information with their classmates about Rosh Hashanah, which took place last week, and Yom Kippur, which will be observed on October 2. Their message focused on tying the holidays` themes of forgiveness with a hope for respect and conscientiousness within the SJA community.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18152000299362680-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 82607,
+      "srcset": [
+        {
+          "src": "/img/18152000299362680-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 82607
+        },
+        {
+          "src": "/img/18152000299362680-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 35002
+        }
+      ]
+    },
+    {
+      "id": "18150521704405432",
+      "permalink": "https://www.instagram.com/p/DPPVsqGD4Qq/",
+      "postedAt": 1759263829000,
+      "caption": "Members of the senior class are selling mac and cheese and apple crisp at the field hockey and varsity soccer game!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18150521704405432-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 189738,
+      "srcset": [
+        {
+          "src": "/img/18150521704405432-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 189738
+        },
+        {
+          "src": "/img/18150521704405432-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 74795
+        }
+      ]
+    },
+    {
+      "id": "18118450339504755",
+      "permalink": "https://www.instagram.com/p/DPMk-tvD2Ji/",
+      "postedAt": 1759171178000,
+      "caption": "Beautiful colors on campus.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18118450339504755-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 285965,
+      "srcset": [
+        {
+          "src": "/img/18118450339504755-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 285965
+        },
+        {
+          "src": "/img/18118450339504755-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 100534
+        }
+      ]
+    },
+    {
+      "id": "17947698051043811",
+      "permalink": "https://www.instagram.com/p/DPE9_F4kQ77/",
+      "postedAt": 1758915853000,
+      "caption": "A great day for the Walk For A Healthy Community. Thank you to everyone who participated.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17947698051043811-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 202822,
+      "srcset": [
+        {
+          "src": "/img/17947698051043811-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 202822
+        },
+        {
+          "src": "/img/17947698051043811-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 74637
+        }
+      ]
+    },
+    {
+      "id": "17955553671005271",
+      "permalink": "https://www.instagram.com/p/DPCVXVLjGFZ/",
+      "postedAt": 1758827447000,
+      "caption": "Mrs. Labounty`s Dance I students have been studying site-specific dance and its significance in Modern Dance. For their final unit project, they had to create a group choreography based on the site around them.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17955553671005271-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 176365,
+      "srcset": [
+        {
+          "src": "/img/17955553671005271-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 176365
+        },
+        {
+          "src": "/img/17955553671005271-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 60847
+        }
+      ]
+    },
+    {
+      "id": "17992490870696905",
+      "permalink": "https://www.instagram.com/p/DPBy92ADOHo/",
+      "postedAt": 1758809412000,
+      "caption": "Student government officers for this year are (l-r) Raine Rashid `27 (Secretary), Isaac Lenzini `26 (Treasurer), Charleigh Moriarty `26 (President), Sophia Montague `26 (Vice-President), and Ailee Stratton `27 (Secretary).",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17992490870696905-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 130470,
+      "srcset": [
+        {
+          "src": "/img/17992490870696905-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 130470
+        },
+        {
+          "src": "/img/17992490870696905-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 51381
+        }
+      ]
+    },
+    {
+      "id": "18149113525408325",
+      "permalink": "https://www.instagram.com/p/DO_B1TciSmr/",
+      "postedAt": 1758716543000,
+      "caption": "New University of Vermont President Marlene Tromp (far left) met with a group of NEK Legislators for lunch at the St. Johnsbury Academy Hilltopper Café on Friday. Culinary Arts students prepared a three-course meal with local ingredients.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18149113525408325-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 131553,
+      "srcset": [
+        {
+          "src": "/img/18149113525408325-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 131553
+        },
+        {
+          "src": "/img/18149113525408325-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 54579
+        }
+      ]
+    },
+    {
+      "id": "18546363880032659",
+      "permalink": "https://www.instagram.com/reel/DO8oNgYkb7n/",
+      "postedAt": 1758636030000,
+      "caption": "The Class of 2029 made the trip over to Fuller Hall to sing the Alma Mater this morning. They did a great job and received a loud ovation, but they`ll be back to try again after a little more practice.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18546363880032659-1080.jpg",
+      "width": 1080,
+      "height": 607,
+      "bytes": 75677,
+      "srcset": [
+        {
+          "src": "/img/18546363880032659-1080.jpg",
+          "width": 1080,
+          "height": 607,
+          "bytes": 75677
+        },
+        {
+          "src": "/img/18546363880032659-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 32729
+        }
+      ]
+    },
+    {
+      "id": "18364524052153577",
+      "permalink": "https://www.instagram.com/p/DOrMa_VDBj3/",
+      "postedAt": 1758051006000,
+      "caption": "🏈 Teacher Appreciation Night 🏈\n\nDear Educators,\nWe invite you to Teacher Appreciation Night at this Friday`s football game! This event is our way of saying thank you for the incredible work you do every day to inspire, educate, and support our students.\n\n📅 Date: September 19\n🕕 Time: 7:00 PM\n📍 Location: Fairbanks Field, St. Johnsbury Academy\n🎟️ Admission: Free for all area teachers with your school ID\n\nJoin us for an evening of community spirit, recognition, and fun!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18364524052153577-1080.jpg",
+      "width": 1080,
+      "height": 834,
+      "bytes": 126450,
+      "srcset": [
+        {
+          "src": "/img/18364524052153577-1080.jpg",
+          "width": 1080,
+          "height": 834,
+          "bytes": 126450
+        },
+        {
+          "src": "/img/18364524052153577-640.jpg",
+          "width": 640,
+          "height": 494,
+          "bytes": 55946
         }
       ]
     }
