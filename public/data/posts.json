@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 312,
+  "count": 324,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:12:49.872Z",
+  "readAt": "2026-12-10T05:13:09.521Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 27,
-    "offset": 312,
+    "page": 28,
+    "offset": 324,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -8011,6 +8011,312 @@
           "width": 640,
           "height": 640,
           "bytes": 46416
+        }
+      ]
+    },
+    {
+      "id": "17995622942836767",
+      "permalink": "https://www.instagram.com/p/DP7dvLNj3i-/",
+      "postedAt": 1760744439000,
+      "caption": "Tonight we honored our Veterans and members of our community on Active Duty. Thank you all.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17995622942836767-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 132594,
+      "srcset": [
+        {
+          "src": "/img/17995622942836767-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 132594
+        },
+        {
+          "src": "/img/17995622942836767-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 46586
+        }
+      ]
+    },
+    {
+      "id": "18430435597097845",
+      "permalink": "https://www.instagram.com/p/DP36iTsEcho/",
+      "postedAt": 1760625320000,
+      "caption": "Congratulations to the CTE Students of the Quarter!\n\nFront Row (l:r): Molly Roberts `29 (Career Exploration), Taylor Powers `26 (Human Services 1), Everett Blake `26 (Entrepreneurship 1), Tillie Lange `27 (Elec. 1), Josie Royer `28 (Intro. to Electricity), Ayla Brown `27 (Entrepreneurship 2), Teagan Berquist `27 (Culinary Arts)\nMiddle Row: Peyton LaPete `27 (Intro. to Culinary), Simon Churchill `27 (Woodworking); Ezra Steele `27 (Intro. to Human Svcs), William Yarosh `29 (Career Exploration), Liam Bresnahan `28 (Intro. to Heating & Plumbing),\nEthan Knights `26 (Automotive Technology), Anasofia Perez `26 (Sales & Marketing)\nBack Row: Bryce Gordon `26 (Heating & Plumbing 2), Lucas Kierstead `26 (Work-Based Learning), Owen Marcotte `26 (Electricity 2); Quinn Amidon `28 (Intro. to Auto Tech.), Levi Thompson (Heating & Plumbing 1), Parker Thompson `27 (Intro. to Construction), Matthew Gamble `28 (Intro. to Welding)\nMissing from photo: Leilani Depina-Bailey `27 (Intro. to Business), Syklar Jones `28 (Intro. to Culinary), Drago Dozzi `27 (Intro. to Culinary), Hannah Wigger `27 (Finance)",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18430435597097845-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 165186,
+      "srcset": [
+        {
+          "src": "/img/18430435597097845-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 165186
+        },
+        {
+          "src": "/img/18430435597097845-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 64572
+        }
+      ]
+    },
+    {
+      "id": "18046043819372098",
+      "permalink": "https://www.instagram.com/p/DP19eR0D4OZ/",
+      "postedAt": 1760559751000,
+      "caption": "The Senior Class is selling carrot cake ($5) and hot apple cider ($2) at today’s soccer games. Stop by and purchase some delicious treats. The JV game is going right now and the varsity game begins at 6:00.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18046043819372098-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 184143,
+      "srcset": [
+        {
+          "src": "/img/18046043819372098-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 184143
+        },
+        {
+          "src": "/img/18046043819372098-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 66079
+        }
+      ]
+    },
+    {
+      "id": "17897535096328552",
+      "permalink": "https://www.instagram.com/p/DP13ee4jwB-/",
+      "postedAt": 1760556607000,
+      "caption": "Friday Night Football\n\nJoin us Friday evening at Fairbanks Field as we honor our Veterans and Active Military.  A local military Honor Guard will display the American Flag during the National Anthem.\n\nFree admission to all Veterans and Active Military.\n\nGame time is 7:00 p.m.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17897535096328552-1080.jpg",
+      "width": 1080,
+      "height": 721,
+      "bytes": 223188,
+      "srcset": [
+        {
+          "src": "/img/17897535096328552-1080.jpg",
+          "width": 1080,
+          "height": 721,
+          "bytes": 223188
+        },
+        {
+          "src": "/img/17897535096328552-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 77874
+        }
+      ]
+    },
+    {
+      "id": "18063571424610853",
+      "permalink": "https://www.instagram.com/p/DPzO3iqjZwl/",
+      "postedAt": 1760468208000,
+      "caption": "Mr. Roberts works with Heating & Plumbing I students on the placement of pipes during an installation project in the school`s shop.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18063571424610853-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 102380,
+      "srcset": [
+        {
+          "src": "/img/18063571424610853-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 102380
+        },
+        {
+          "src": "/img/18063571424610853-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 45711
+        }
+      ]
+    },
+    {
+      "id": "18028361585684940",
+      "permalink": "https://www.instagram.com/p/DPv8H7WDsk0/",
+      "postedAt": 1760357717000,
+      "caption": "From soil sampling to harvesting—students have been busy in the greenhouse! Ms. Angell`s biology class grew microgreens that made their way to the dining hall salad bar, a true farm-to-table experience. Along the way, they explored how ecosystems work and connected their learning to larger issues like community health and local food insecurity.",
+      "type": "carousel",
+      "carousel": 6,
+      "image": "/img/18028361585684940-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 141839,
+      "srcset": [
+        {
+          "src": "/img/18028361585684940-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 141839
+        },
+        {
+          "src": "/img/18028361585684940-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 56447
+        }
+      ]
+    },
+    {
+      "id": "17935105944091504",
+      "permalink": "https://www.instagram.com/p/DPoQyALjGj2/",
+      "postedAt": 1760100112000,
+      "caption": "Enjoy these photos taken by Paulie Xin `27 during last week`s hike up Devil`s Hill in Peacham.",
+      "type": "carousel",
+      "carousel": 2,
+      "image": "/img/17935105944091504-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 151372,
+      "srcset": [
+        {
+          "src": "/img/17935105944091504-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 151372
+        },
+        {
+          "src": "/img/17935105944091504-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 63527
+        }
+      ]
+    },
+    {
+      "id": "18082849819768161",
+      "permalink": "https://www.instagram.com/p/DPmQIl_Dd4i/",
+      "postedAt": 1760032664000,
+      "caption": "Students are participating and presenting at the Women Can Do Conference today. Every year, hundreds of students attend Women Can Do to meet local employers, learn to use a variety of tools and equipment, and expand their sense of what’s possible in education and career pathways. Demonstrating welding at the conference are Avery Miller, Molly Larrabee, Sydney Gilman, Mollie Gray, and Sarah Roy. Tillie Lange spent some time running an excavator.",
+      "type": "carousel",
+      "carousel": 2,
+      "image": "/img/18082849819768161-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 187348,
+      "srcset": [
+        {
+          "src": "/img/18082849819768161-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 187348
+        },
+        {
+          "src": "/img/18082849819768161-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 70416
+        }
+      ]
+    },
+    {
+      "id": "18067456772035449",
+      "permalink": "https://www.instagram.com/p/DPl_BnxErpo/",
+      "postedAt": 1760023694000,
+      "caption": "Students participated in the Outing Club`s hiking trip to Mount Moosilauke, a 4802-foot peak in Benton, NH, and stayed overnight at the Dartmouth Moosilauke Ravine Lodge.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18067456772035449-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 153022,
+      "srcset": [
+        {
+          "src": "/img/18067456772035449-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 153022
+        },
+        {
+          "src": "/img/18067456772035449-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 59469
+        }
+      ]
+    },
+    {
+      "id": "17887752609368335",
+      "permalink": "https://www.instagram.com/p/DPkEZpRD75S/",
+      "postedAt": 1759959403000,
+      "caption": "Thank you to everyone for supporting Breast Cancer Awareness prior to tonight’s varsity volleyball game with Mount Mansfield Union. #breastcancerawarenessmonth🎀",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17887752609368335-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 177272,
+      "srcset": [
+        {
+          "src": "/img/17887752609368335-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 177272
+        },
+        {
+          "src": "/img/17887752609368335-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 65873
+        }
+      ]
+    },
+    {
+      "id": "17986383728857285",
+      "permalink": "https://www.instagram.com/p/DPj0IGNEnmq/",
+      "postedAt": 1759950871000,
+      "caption": "Thank you to everyone who wore pink today to support our Breast Cancer Awareness Variety Day.",
+      "type": "carousel",
+      "carousel": 2,
+      "image": "/img/17986383728857285-549.jpg",
+      "width": 549,
+      "height": 366,
+      "bytes": 39019,
+      "srcset": [
+        {
+          "src": "/img/17986383728857285-549.jpg",
+          "width": 549,
+          "height": 366,
+          "bytes": 39019
+        }
+      ]
+    },
+    {
+      "id": "18081475750956496",
+      "permalink": "https://www.instagram.com/p/DPjvm-rEWOC/",
+      "postedAt": 1759948503000,
+      "caption": "Students took over Fairbanks Field Saturday night for SJA After Dark. The student-organized event featured a variety of games, food trucks, and an opportunity to socialize with friends on the turf field under the lights. (Photo by Burke Donovan `28)",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18081475750956496-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 108646,
+      "srcset": [
+        {
+          "src": "/img/18081475750956496-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 108646
+        },
+        {
+          "src": "/img/18081475750956496-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 47914
         }
       ]
     }
