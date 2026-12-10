@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 144,
+  "count": 156,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:09:11.171Z",
+  "readAt": "2026-12-10T05:09:23.197Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 13,
-    "offset": 144,
+    "page": 14,
+    "offset": 156,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -3739,6 +3739,312 @@
           "width": 640,
           "height": 426,
           "bytes": 62559
+        }
+      ]
+    },
+    {
+      "id": "18002410445864551",
+      "permalink": "https://www.instagram.com/p/DWq6-KmF1F4/",
+      "postedAt": 1775221727000,
+      "caption": "The robotics team has been busy. Last week, they competed at UNH, and they are competing at the New England District UVM Event in Burlington.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18002410445864551-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 135736,
+      "srcset": [
+        {
+          "src": "/img/18002410445864551-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 135736
+        },
+        {
+          "src": "/img/18002410445864551-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 56097
+        }
+      ]
+    },
+    {
+      "id": "17977708751989439",
+      "permalink": "https://www.instagram.com/p/DWob4xlkko0/",
+      "postedAt": 1775138321000,
+      "caption": "Mr. Rowe and a group of students participated in the New England Music Festival last week in Gilford, NH. Four hundred students from around the region attended the event.\n\nAttending the festival were Mr. Rowe, Claudia Canuto `26, Riley Washington `26, Sophia Montague `26, Gray Cashin `27, Owen Gregoricus `27, Raine Rashid `27, Rory Nott `27, Ben Wood `26, Donley Johnson `26",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17977708751989439-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 138434,
+      "srcset": [
+        {
+          "src": "/img/17977708751989439-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 138434
+        },
+        {
+          "src": "/img/17977708751989439-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 58452
+        }
+      ]
+    },
+    {
+      "id": "17923393149273383",
+      "permalink": "https://www.instagram.com/p/DWm5xjVkrhi/",
+      "postedAt": 1775086881000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17923393149273383-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 138757,
+      "srcset": [
+        {
+          "src": "/img/17923393149273383-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 138757
+        },
+        {
+          "src": "/img/17923393149273383-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 74265
+        }
+      ]
+    },
+    {
+      "id": "18002560511883920",
+      "permalink": "https://www.instagram.com/p/DWmNELHElNW/",
+      "postedAt": 1775063441000,
+      "caption": "Congratulations to our Career and Technical Education Students of the Quarter.  Front row: Riley Mathews `26 (Work-Based Learning), Jacob Witter `27 (Intro. to Automotive), Tyler Noyes `27 (Woodworking), Holden Brigham `27 (Heating & Plumbing 1), Toby Gilbert `27 (Electricity 1)\nMiddle row:  Chloe Johnson `29 (Career Exploration), Alexander Jensen `28 (Intro. to Electricity), Zuri Douglas `26 (Intro. to Culinary), Samuel Bearce `26 (Intro. to Construction), Olivia Forest `28 (Intro. to Business), Thomas Letourneau `29 (Career Exploration)\nBack row: Bryce Gordon `26 (Heating & Plumbing 2), Andrew Edwards `26 (Sales & Marketing 2), Kailyn Neurath `26 (Intro. to Culinary), Meadow Schneider `27 (Advanced Welding), Josephine Royer `28 (Intro. to Welding)\nMissing from photo: Alexander Curtis `28 (Auto Tech), Elliott Marceau `26 (Electricity 2); Taylor Powers `26 (Human Services 1), Vivienne Gammell `27 (Intro. to Human Services), Ava Smith `28 (Intro. to Culinary), Mark Fortier `27 (Culinary), Cecilia Robinson `28 (Intro. to Culinary), Emilee Bunnell `26 (Sales & Marketing 1), Adrian Mitchell `26 (Intro. to Heating & Plumbing), Kalliope Augsberger-Skala ‘26 (Business Management)",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18002560511883920-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 136843,
+      "srcset": [
+        {
+          "src": "/img/18002560511883920-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 136843
+        },
+        {
+          "src": "/img/18002560511883920-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 57780
+        }
+      ]
+    },
+    {
+      "id": "17991308240779079",
+      "permalink": "https://www.instagram.com/reel/DWj7oQej11U/",
+      "postedAt": 1774987254000,
+      "caption": "The Robotics team is busy fine tuning their robot before this weekend’s competition at UVM.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17991308240779079-640.jpg",
+      "width": 640,
+      "height": 1136,
+      "bytes": 92004,
+      "srcset": [
+        {
+          "src": "/img/17991308240779079-640.jpg",
+          "width": 640,
+          "height": 1136,
+          "bytes": 92004
+        }
+      ]
+    },
+    {
+      "id": "18357924496238954",
+      "permalink": "https://www.instagram.com/p/DWgqPoQkelz/",
+      "postedAt": 1774877459000,
+      "caption": "Lots of great artwork on display in Morse.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18357924496238954-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 157582,
+      "srcset": [
+        {
+          "src": "/img/18357924496238954-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 157582
+        },
+        {
+          "src": "/img/18357924496238954-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 67762
+        }
+      ]
+    },
+    {
+      "id": "18043805900771825",
+      "permalink": "https://www.instagram.com/p/DWfMtdPDYBX/",
+      "postedAt": 1774828373000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18043805900771825-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 138757,
+      "srcset": [
+        {
+          "src": "/img/18043805900771825-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 138757
+        },
+        {
+          "src": "/img/18043805900771825-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 74265
+        }
+      ]
+    },
+    {
+      "id": "18073025258404906",
+      "permalink": "https://www.instagram.com/reel/DWZhJjaiq9U/",
+      "postedAt": 1774637803000,
+      "caption": "Good luck this weekend to Team 2523 - Tech Storm, as they head to the New England District UNH Event in Durham, NH.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18073025258404906-1080.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 208599,
+      "srcset": [
+        {
+          "src": "/img/18073025258404906-1080.jpg",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 208599
+        },
+        {
+          "src": "/img/18073025258404906-640.jpg",
+          "width": 640,
+          "height": 1138,
+          "bytes": 101652
+        }
+      ]
+    },
+    {
+      "id": "18139335835503522",
+      "permalink": "https://www.instagram.com/p/DWUfi4yDyf5/",
+      "postedAt": 1774469323000,
+      "caption": "Today’s Open Mic event featured poetry, songs and one acts plays.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18139335835503522-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 182757,
+      "srcset": [
+        {
+          "src": "/img/18139335835503522-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 182757
+        },
+        {
+          "src": "/img/18139335835503522-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 75868
+        }
+      ]
+    },
+    {
+      "id": "17864830203657592",
+      "permalink": "https://www.instagram.com/p/DWUKNcekmcU/",
+      "postedAt": 1774457964000,
+      "caption": "Mr. Rowe and the band are warming up for tonight. See you at 7:00 for the Spring Concert!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17864830203657592-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 136233,
+      "srcset": [
+        {
+          "src": "/img/17864830203657592-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 136233
+        },
+        {
+          "src": "/img/17864830203657592-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 54417
+        }
+      ]
+    },
+    {
+      "id": "18334724152175033",
+      "permalink": "https://www.instagram.com/p/DWPJjvqka9t/",
+      "postedAt": 1774289889000,
+      "caption": "Learning new skills in the welding shop.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18334724152175033-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 194724,
+      "srcset": [
+        {
+          "src": "/img/18334724152175033-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 194724
+        },
+        {
+          "src": "/img/18334724152175033-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 82305
+        }
+      ]
+    },
+    {
+      "id": "18083182046594670",
+      "permalink": "https://www.instagram.com/p/DWHnKu_j3wt/",
+      "postedAt": 1774036991000,
+      "caption": "Great afternoon for 3v3 basketball in Alumni Gym.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18083182046594670-1080.jpg",
+      "width": 1080,
+      "height": 719,
+      "bytes": 121819,
+      "srcset": [
+        {
+          "src": "/img/18083182046594670-1080.jpg",
+          "width": 1080,
+          "height": 719,
+          "bytes": 121819
+        },
+        {
+          "src": "/img/18083182046594670-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 53201
         }
       ]
     }
