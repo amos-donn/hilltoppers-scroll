@@ -6,6 +6,8 @@ import {
   parseMashup,
   parseInstagram,
   parseFacebook,
+  parseFeedMeta,
+  parseLoadMore,
   readJpegSize,
   captionFromHtml,
   decodeEntities,
@@ -109,6 +111,33 @@ test('the parser finds nothing in an empty or unrelated page', () => {
   assert.deepEqual(parseInstagram('<html><body>nothing</body></html>'), []);
   assert.deepEqual(parseInstagram(''), []);
   assert.equal(parseMashup('<html></html>').posts.length, 0);
+});
+
+test('a Load more answer is read, and says whether more follow', () => {
+  const html = `<div class="sbi_item sbi_type_image" role="listitem" id="sbi_900" data-date="1700000000">
+    <a class="sbi_photo" data-url="https://www.instagram.com/p/ZZZ/" data-img-src-set="{&quot;d&quot;:&quot;https://cdn.test/z.jpg&quot;}"><img></a>
+    <span class="sbi_caption">Older post</span></div>`;
+  const more = parseLoadMore({ success: true, data: { html, feedStatus: { shouldPaginate: true } } });
+  assert.equal(more.posts.length, 1);
+  assert.equal(more.posts[0].id, '900');
+  assert.equal(more.posts[0].caption, 'Older post');
+  assert.equal(more.posts[0].permalink, 'https://www.instagram.com/p/ZZZ/');
+  assert.match(more.posts[0].image, /^https:\/\//);
+  assert.equal(more.shouldPaginate, true);
+
+  assert.equal(parseLoadMore({ data: { html: '', feedStatus: {} } }).shouldPaginate, false);
+  assert.equal(parseLoadMore({ data: { html: '<p>not a feed</p>' } }).posts.length, 0);
+});
+
+test('the feed attributes needed to ask for more are read from the page', () => {
+  const meta = parseFeedMeta(`<div id="sb_instagram" data-postid="9359" data-feedid="*1" data-locatornonce="abc123" data-shortcode-atts="{&quot;feed&quot;:&quot;1&quot;}"></div><script>var sbiajaxurl = "https://example.test/admin-ajax.php";</script>`);
+  assert.deepEqual(meta, {
+    nonce: 'abc123',
+    postId: '9359',
+    feedId: '*1',
+    atts: '{"feed":"1"}',
+    ajaxUrl: 'https://example.test/admin-ajax.php',
+  });
 });
 
 test('entities and line breaks decode the way the page means them', () => {

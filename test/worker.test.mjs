@@ -6,6 +6,7 @@ import worker from '../src/worker.js';
 
 const root = path.resolve(import.meta.dirname, '..');
 const baked = await readFile(path.join(root, 'public/data/posts.json'), 'utf8');
+const bakedCount = JSON.parse(baked).posts.length;
 
 // The saved school page is optional. Without it, a page in the plugin's shape is
 // built here so the worker tests still run in a fresh clone.
@@ -16,14 +17,16 @@ try {
   page = '';
 }
 if (!page) {
-  const posts = Array.from({ length: 12 }, (_, index) => {
-    const date = 1796828713 - index * 3600;
-    return `<div class="sbi_item sbi_type_image sbi_new" role="listitem" id="sbi_${100 + index}" data-date="${date}" data-likes="1" data-comments="0">
-      <a class="sbi_photo" href="https://www.instagram.com/p/T${index}/" data-img-src-set="{&quot;d&quot;:&quot;https://images.test/${index}.jpg&quot;}" data-url="https://www.instagram.com/p/T${index}/"><img></a>
-      <span class="sbi_caption">Post ${index}</span>
+  // Build the page from the baked copy, so the same posts are known here.
+  const saved = JSON.parse(baked).posts;
+  const posts = saved.map((post) => {
+    const date = Math.floor(post.postedAt / 1000);
+    return `<div class="sbi_item sbi_type_image sbi_new" role="listitem" id="sbi_${post.id}" data-date="${date}" data-likes="1" data-comments="0">
+      <a class="sbi_photo" href="${post.permalink}" data-img-src-set="{&quot;d&quot;:&quot;https://images.test/${post.id}.jpg&quot;}" data-url="${post.permalink}"><img></a>
+      <span class="sbi_caption">${post.caption}</span>
     </div>`;
   });
-  page = `<div id="sb_instagram"><span class="sbi_posts_count" aria-label="12 posts">12</span><div id="sbi_images" role="list">${posts.join('')}</div><div id="sbi_load"></div></div>`;
+  page = `<div id="sb_instagram" data-locatornonce="test"><span class="sbi_posts_count" aria-label="${saved.length} posts">${saved.length}</span><div id="sbi_images" role="list">${posts.join('')}</div><div id="sbi_load"></div></div>`;
 }
 
 // A tiny JPEG header the worker can measure (720 x 720).
@@ -93,7 +96,7 @@ test('a first visit is served the baked copy, with no school request', async () 
     assert.equal(response.status, 200);
     assert.equal(response.headers.get('x-feed-copy'), 'baked');
     const feed = await response.json();
-    assert.equal(feed.posts.length, 12);
+    assert.equal(feed.posts.length, bakedCount);
     assert.equal(feed.posts[0].permalink, 'https://www.instagram.com/p/Dgu3BqOl6nv/');
     assert.match(feed.posts[0].image, /^\/img\//);
     assert.equal(feed.stale, false);
@@ -117,12 +120,12 @@ test('a failed school read keeps the last good copy and says so quietly', async 
     assert.equal(result.refreshed, true);
     assert.equal(result.ok, false);
     assert.match(result.error, /403/);
-    assert.equal(result.feed.posts.length, 12, 'the copy must survive a failed read');
+    assert.equal(result.feed.posts.length, bakedCount, 'the copy must survive a failed read');
     assert.equal(result.feed.stale, true, 'the copy is served, and marked as a copy');
     assert.match(result.feed.staleReason, /could not be read/);
 
     const after = await (await get(env)).json();
-    assert.equal(after.posts.length, 12);
+    assert.equal(after.posts.length, bakedCount);
     assert.equal(after.stale, true);
     assert.match(after.staleReason, /could not be read/);
   } finally {
@@ -225,7 +228,7 @@ test('a page with no posts is treated as a failed read, not an empty feed', asyn
     const result = await response.json();
     assert.equal(result.ok, false);
     assert.match(result.error, /no posts/);
-    assert.equal(result.feed.posts.length, 12);
+    assert.equal(result.feed.posts.length, bakedCount);
   } finally {
     globalThis.fetch = realFetch;
   }
