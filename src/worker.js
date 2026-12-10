@@ -22,7 +22,9 @@ const HOUR = 60 * 60 * 1000;
 const DAY = 24 * HOUR;
 const AUTO_GAP = DAY;
 const MANUAL_GAP = 6 * HOUR;
-const MAX_POSTS = 24;
+// Same ceiling as the repo pipeline. New posts are added on top; nothing old is
+// dropped for being old.
+const MAX_POSTS = 2000;
 const MAX_NEW_IMAGES = 4;
 const MAX_IMAGE_BYTES = 3 * 1024 * 1024;
 
@@ -126,35 +128,48 @@ function postRecord(post, image) {
 
 async function mergeFeed(env, previous, parsed) {
   const known = new Map((previous?.posts || []).map((post) => [post.id, post]));
-  const posts = [];
+  const fresh = new Map(parsed.posts.map((post) => [post.id, post]));
+  const ids = new Set([...known.keys(), ...fresh.keys()]);
+  const records = new Map();
   let budget = MAX_NEW_IMAGES;
 
-  for (const post of parsed.posts.slice(0, MAX_POSTS)) {
-    const old = known.get(post.id);
+  for (const id of ids) {
+    const post = fresh.get(id) || known.get(id);
+    const old = known.get(id);
     if (old?.image) {
-      posts.push(postRecord(post, old));
+      records.set(id, postRecord(post, old));
       continue;
     }
-    if (budget > 0) {
+    if (fresh.has(id) && budget > 0) {
       budget -= 1;
       const stored = await storeImage(env, post, parsed.facebook);
       if (stored) {
-        posts.push(postRecord(post, stored));
+        records.set(id, postRecord(post, stored));
         continue;
       }
     }
     // A post whose photo could not be copied is still listed, without a photo
     // slot. An empty slot is honest; a broken image is not.
-    posts.push(postRecord(post, null));
+    records.set(id, postRecord(post, null));
   }
+
+  const posts = [...records.values()]
+    .sort((a, b) => b.postedAt - a.postedAt || String(b.id).localeCompare(String(a.id)))
+    .slice(0, MAX_POSTS);
 
   return {
     source: SOURCE,
     account: parsed.account,
-    accountPosts: parsed.accountPosts,
+    accountPosts: parsed.accountPosts ?? previous?.accountPosts ?? null,
     count: posts.length,
+    ceiling: MAX_POSTS,
+    complete: previous?.complete ?? true,
+    limited: posts.length >= MAX_POSTS ? true : previous?.limited ?? false,
     readAt: new Date().toISOString(),
     stale: false,
+    staleReason: null,
+    stopped: null,
+    progress: null,
     posts,
   };
 }
