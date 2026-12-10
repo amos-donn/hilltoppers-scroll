@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 120,
+  "count": 132,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:08:46.288Z",
+  "readAt": "2026-12-10T05:08:57.751Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 11,
-    "offset": 120,
+    "page": 12,
+    "offset": 132,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -3121,6 +3121,318 @@
           "width": 640,
           "height": 480,
           "bytes": 63449
+        }
+      ]
+    },
+    {
+      "id": "18116650192774696",
+      "permalink": "https://www.instagram.com/p/DYhdo26kXYL/",
+      "postedAt": 1779199325000,
+      "caption": "Career and Technical Education Students of the Quarter\n\nFront Row: Noah Miller `27 (Culinary Arts), Kenyon Sorrell `27 (Woodworking), Brooke Bogle `26 (Business Management)\nSecond row: Lea Dodge `27 (Human Services); Meadow Schneider `27 (Intro to Culinary), Michelle Roy `26 (Work-Based Learning), Ryley Johnson `28 (Intro to Electricity), Brandon Sheldon `27 (Heating & Plumbing 1)\nThird Row (L-R): Kailyn Neurath `26 (Intro. to Business), Matthew Gamble `28 (Intro. to Auto), Caleb Impey `28 (Sales & Marketing 1), Mariano Vera Gabilondo `29 (Career Exploration), Trevor Lemieux `28 (Advanced Welding)\nFourth Row (L-R): Ashton Switser `29 (Career Exploration), Alexander Gendron `26 (Intro. to Heating & Plumbing), Gunnar Ward `27 (Electricity 1), Gracie Patrick `28 (Intro. to Human Services), Burke Donovan `28 (Intro. to Culinary), Emma Hakala `28 (Intro. to Culinary), Ayla Brown `27 (Sales & Marketing 2)\nBack Row (L-R): Owen Kittredge `27 (Intro. to Construction), Jordan Platt `26 (Automotive Tech), Gracie Stratton `28 (Intro. to Welding)\nMissing from photo: Collin Pelletier `12 (Heating & Plumbing 2), Ashley Villeneuve `26 (Electricity 2)",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18116650192774696-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 145140,
+      "srcset": [
+        {
+          "src": "/img/18116650192774696-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 145140
+        },
+        {
+          "src": "/img/18116650192774696-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 57836
+        }
+      ]
+    },
+    {
+      "id": "18352307077242701",
+      "permalink": "https://www.instagram.com/p/DYfPlDEkvP8/",
+      "postedAt": 1779124846000,
+      "caption": "The All-State Music Festival was held at Missisquoi Valley Union High School. Participating in the All-State Band were (top photo, l-r) Ben Wood `26, Raine Rashi `27, Ivanna Mullins `29, Gray Cashin `27, Zoe Bartlett `28, Moxie Stahler `27, Sophia Montague `26, Mr. Rowe, and Lila Mackenzie `27.\nDonley Johnson `26 (bottom, left) and Marcus Burns (bottom, right) performed with the A Cappella Ensemble, and Sawyer Daffinrud (bottom, center) was the lead guitarist in the All-State Modern Band.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18352307077242701-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 131385,
+      "srcset": [
+        {
+          "src": "/img/18352307077242701-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 131385
+        },
+        {
+          "src": "/img/18352307077242701-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 56711
+        }
+      ]
+    },
+    {
+      "id": "18053131919741212",
+      "permalink": "https://www.instagram.com/p/DYZVxvTkopC/",
+      "postedAt": 1778926768000,
+      "caption": "Friday night’s performance of Into the Woods was spectacular — and there’s still time to experience the magic this weekend.\n\nJoin us in Fuller Hall as the curtain rises again Saturday at 7:00 PM, with a final matinee performance Sunday at 2:00 PM. Don’t miss this talented cast as they bring the beloved musical to life on stage.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18053131919741212-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 133167,
+      "srcset": [
+        {
+          "src": "/img/18053131919741212-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 133167
+        },
+        {
+          "src": "/img/18053131919741212-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 53038
+        }
+      ]
+    },
+    {
+      "id": "18461423761109829",
+      "permalink": "https://www.instagram.com/p/DYUbZGzn0Uy/",
+      "postedAt": 1778761940000,
+      "caption": "The curtain goes up at 7:00 PM tonight in Fuller Hall for the opening night of Into the Woods. There are shows on Friday and Saturday at 7:00 and a 2:00 PM matinee on Sunday. See you there!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18461423761109829-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 118144,
+      "srcset": [
+        {
+          "src": "/img/18461423761109829-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 118144
+        },
+        {
+          "src": "/img/18461423761109829-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 49980
+        }
+      ]
+    },
+    {
+      "id": "17917171236166461",
+      "permalink": "https://www.instagram.com/p/DYP0c-wkmyI/",
+      "postedAt": 1778607306000,
+      "caption": "It is a clear sign that the spring musical is right around the corner when you start noticing plywood trees and papier-mache heads making their way from the art center to Fuller Stage. St. Johnsbury Theatre presents Into the Woods with four shows, beginning Thursday night.",
+      "type": "carousel",
+      "carousel": 3,
+      "image": "/img/17917171236166461-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 153766,
+      "srcset": [
+        {
+          "src": "/img/17917171236166461-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 153766
+        },
+        {
+          "src": "/img/17917171236166461-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 62774
+        }
+      ]
+    },
+    {
+      "id": "17976898037860199",
+      "permalink": "https://www.instagram.com/p/DYNSwQvktu5/",
+      "postedAt": 1778522530000,
+      "caption": "Congratulations to Amelie Baker `27, whose one-act play has won a first-place accolade at the Vermont Young Playwrights` Festival. Her play will be acted out by professional actors in a public performance. Marshall May `29 received second place, and his play will receive a cold reading by professional actors. Raine Rashid `27 and Mylo Robertson `26 have received Honorable Mention. (l-r) Raine, Marshall, Amelie, and Mylo gathered for a photo on Tuesday morning.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17976898037860199-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 133865,
+      "srcset": [
+        {
+          "src": "/img/17976898037860199-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 133865
+        },
+        {
+          "src": "/img/17976898037860199-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 51747
+        }
+      ]
+    },
+    {
+      "id": "17908786041222397",
+      "permalink": "https://www.instagram.com/p/DYMyEI5kfTJ/",
+      "postedAt": 1778505410000,
+      "caption": "Happy Monday!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17908786041222397-1080.jpg",
+      "width": 1080,
+      "height": 809,
+      "bytes": 231191,
+      "srcset": [
+        {
+          "src": "/img/17908786041222397-1080.jpg",
+          "width": 1080,
+          "height": 809,
+          "bytes": 231191
+        },
+        {
+          "src": "/img/17908786041222397-640.jpg",
+          "width": 640,
+          "height": 479,
+          "bytes": 87126
+        }
+      ]
+    },
+    {
+      "id": "17996500379944665",
+      "permalink": "https://www.instagram.com/p/DYH-P8PkYk4/",
+      "postedAt": 1778344134000,
+      "caption": "Congratulations to Devlin Murphy on scoring her 100th goal in this morning’s game versus Rice.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17996500379944665-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 239744,
+      "srcset": [
+        {
+          "src": "/img/17996500379944665-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 239744
+        },
+        {
+          "src": "/img/17996500379944665-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 104051
+        }
+      ]
+    },
+    {
+      "id": "18150707002426257",
+      "permalink": "https://www.instagram.com/p/DYFSJfsEoOY/",
+      "postedAt": 1778253777000,
+      "caption": "During Thursday’s Chapel, we recognized our substitute teachers for all they do to support our classrooms and students throughout the year. We also thanked Mr. McGurn (second from right), our Substitute Coordinator, who helps keep everyone organized and classes running smoothly each day.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18150707002426257-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 101482,
+      "srcset": [
+        {
+          "src": "/img/18150707002426257-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 101482
+        },
+        {
+          "src": "/img/18150707002426257-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 42206
+        }
+      ]
+    },
+    {
+      "id": "18090492431204398",
+      "permalink": "https://www.instagram.com/p/DYCg8THH5Ks/",
+      "postedAt": 1778160869000,
+      "caption": "Cupcake Wars!",
+      "type": "carousel",
+      "carousel": 10,
+      "image": "/img/18090492431204398-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 169446,
+      "srcset": [
+        {
+          "src": "/img/18090492431204398-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 169446
+        },
+        {
+          "src": "/img/18090492431204398-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 62398
+        }
+      ]
+    },
+    {
+      "id": "17901619632265687",
+      "permalink": "https://www.instagram.com/p/DXy-CCIEaEt/",
+      "postedAt": 1777639334000,
+      "caption": "Some Family Feud fun with the faculty and staff as we kick off Capstone Day.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17901619632265687-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 73499,
+      "srcset": [
+        {
+          "src": "/img/17901619632265687-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 73499
+        },
+        {
+          "src": "/img/17901619632265687-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 34142
+        }
+      ]
+    },
+    {
+      "id": "18114664678690562",
+      "permalink": "https://www.instagram.com/p/DXw6RnTEoS0/",
+      "postedAt": 1777570171000,
+      "caption": "As part of her capstone, senior Sydney Gilman introduced 8th-graders at the Lyndon Town School to welding this week. With help from her classmates and Mr. Mitchell, Sydney showed the students how to properly dress for the work and how to safely operate the equipment. Each LTS student had the opportunity to do Gas Metal Arc Welding (MIG) to weld their initials into a steel plate.",
+      "type": "carousel",
+      "carousel": 6,
+      "image": "/img/18114664678690562-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 132755,
+      "srcset": [
+        {
+          "src": "/img/18114664678690562-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 132755
+        },
+        {
+          "src": "/img/18114664678690562-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 55785
         }
       ]
     }
