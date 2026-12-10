@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 36,
+  "count": 48,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:07:48.384Z",
+  "readAt": "2026-12-10T05:07:54.697Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 4,
-    "offset": 36,
+    "page": 5,
+    "offset": 48,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -949,6 +949,318 @@
           "width": 640,
           "height": 480,
           "bytes": 85164
+        }
+      ]
+    },
+    {
+      "id": "17894175762615330",
+      "permalink": "https://www.instagram.com/p/De4A6t1F6dz/",
+      "postedAt": 1792840920000,
+      "caption": "Good luck today to our Cross Country teams competing in the DI State Championships in Thetford this morning. Speedwork with Coach Legendgre and Pep Chapel-inspired posing during yesterday`s practice kept both teams loose and ready to run. Go Hilltoppers!",
+      "type": "carousel",
+      "carousel": 2,
+      "image": "/img/17894175762615330-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 263711,
+      "srcset": [
+        {
+          "src": "/img/17894175762615330-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 263711
+        },
+        {
+          "src": "/img/17894175762615330-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 89786
+        }
+      ]
+    },
+    {
+      "id": "18124029958914129",
+      "permalink": "https://www.instagram.com/p/De2r3mpO--m/",
+      "postedAt": 1792796333000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18124029958914129-1080.jpg",
+      "width": 1080,
+      "height": 1334,
+      "bytes": 39717,
+      "srcset": [
+        {
+          "src": "/img/18124029958914129-1080.jpg",
+          "width": 1080,
+          "height": 1334,
+          "bytes": 39717
+        },
+        {
+          "src": "/img/18124029958914129-640.jpg",
+          "width": 640,
+          "height": 791,
+          "bytes": 18627
+        }
+      ]
+    },
+    {
+      "id": "18452398768121597",
+      "permalink": "https://www.instagram.com/reel/De2bAJ-P4v6/",
+      "postedAt": 1792787540000,
+      "caption": "The Class of 2027 Hallway",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18452398768121597-1080.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 159059,
+      "srcset": [
+        {
+          "src": "/img/18452398768121597-1080.jpg",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 159059
+        },
+        {
+          "src": "/img/18452398768121597-640.jpg",
+          "width": 640,
+          "height": 1138,
+          "bytes": 81306
+        }
+      ]
+    },
+    {
+      "id": "18110401861920239",
+      "permalink": "https://www.instagram.com/p/De2aR3hFwUr/",
+      "postedAt": 1792787109000,
+      "caption": "This year`s Homecoming Spirit Squad was announced in Pep Chapel today. L-R: Spirit Meisters Ayla Brown and Raine Rashid, Spirit Influencers Zane Faherty and Una McKinnon, and Top Toppers Peyton LaPete and Dominic Robinson-Jimenez.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18110401861920239-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 120851,
+      "srcset": [
+        {
+          "src": "/img/18110401861920239-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 120851
+        },
+        {
+          "src": "/img/18110401861920239-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 50381
+        }
+      ]
+    },
+    {
+      "id": "17996121234051873",
+      "permalink": "https://www.instagram.com/p/De2XMRSj3Q2/",
+      "postedAt": 1792785490000,
+      "caption": "Each year before The Game, the Hilltoppers and the Rollins Raiders get together for a practice.",
+      "type": "carousel",
+      "carousel": 3,
+      "image": "/img/17996121234051873-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 368894,
+      "srcset": [
+        {
+          "src": "/img/17996121234051873-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 368894
+        },
+        {
+          "src": "/img/17996121234051873-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 139800
+        }
+      ]
+    },
+    {
+      "id": "17925988278429605",
+      "permalink": "https://www.instagram.com/reel/De2SnbIvQ-3/",
+      "postedAt": 1792783136000,
+      "caption": "The Class of 2028 Hallway",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17925988278429605-1080.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 174069,
+      "srcset": [
+        {
+          "src": "/img/17925988278429605-1080.jpg",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 174069
+        },
+        {
+          "src": "/img/17925988278429605-640.jpg",
+          "width": 640,
+          "height": 1138,
+          "bytes": 87464
+        }
+      ]
+    },
+    {
+      "id": "17966157794983421",
+      "permalink": "https://www.instagram.com/reel/De13Xc6xcBt/",
+      "postedAt": 1792769150000,
+      "caption": "The Class of 2029 Hallway",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17966157794983421-1080.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 139995,
+      "srcset": [
+        {
+          "src": "/img/17966157794983421-1080.jpg",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 139995
+        },
+        {
+          "src": "/img/17966157794983421-640.jpg",
+          "width": 640,
+          "height": 1138,
+          "bytes": 69016
+        }
+      ]
+    },
+    {
+      "id": "18106615712283723",
+      "permalink": "https://www.instagram.com/reel/De1yzbjRah9/",
+      "postedAt": 1792766439000,
+      "caption": "The Class of 2030 Hallway",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18106615712283723-1080.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 178942,
+      "srcset": [
+        {
+          "src": "/img/18106615712283723-1080.jpg",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 178942
+        },
+        {
+          "src": "/img/18106615712283723-640.jpg",
+          "width": 640,
+          "height": 1138,
+          "bytes": 89902
+        }
+      ]
+    },
+    {
+      "id": "18062960162551526",
+      "permalink": "https://www.instagram.com/p/De1yijxF7Y2/",
+      "postedAt": 1792766274000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18062960162551526-1080.jpg",
+      "width": 1080,
+      "height": 1397,
+      "bytes": 150124,
+      "srcset": [
+        {
+          "src": "/img/18062960162551526-1080.jpg",
+          "width": 1080,
+          "height": 1397,
+          "bytes": 150124
+        },
+        {
+          "src": "/img/18062960162551526-640.jpg",
+          "width": 640,
+          "height": 828,
+          "bytes": 71067
+        }
+      ]
+    },
+    {
+      "id": "18180811732438920",
+      "permalink": "https://www.instagram.com/p/Deznlj-F3O5/",
+      "postedAt": 1792693422000,
+      "caption": "Great job by the classes for theme day.",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/18180811732438920-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 133364,
+      "srcset": [
+        {
+          "src": "/img/18180811732438920-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 133364
+        },
+        {
+          "src": "/img/18180811732438920-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 53457
+        }
+      ]
+    },
+    {
+      "id": "17921625792445945",
+      "permalink": "https://www.instagram.com/p/DezO8d8F6me/",
+      "postedAt": 1792680503000,
+      "caption": "Almost time for The Game! We`re posting student-created artwork to get us ready. Tickets are $5 for adults and $3 for seniors and students. You can buy them at the game or in advance at the field house through Friday",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17921625792445945-1080.jpg",
+      "width": 1080,
+      "height": 1397,
+      "bytes": 296730,
+      "srcset": [
+        {
+          "src": "/img/17921625792445945-1080.jpg",
+          "width": 1080,
+          "height": 1397,
+          "bytes": 296730
+        },
+        {
+          "src": "/img/17921625792445945-640.jpg",
+          "width": 640,
+          "height": 828,
+          "bytes": 132415
+        }
+      ]
+    },
+    {
+      "id": "18103545734272251",
+      "permalink": "https://www.instagram.com/p/Dey8JSnxur2/",
+      "postedAt": 1792670700000,
+      "caption": "It was standing room only in the Fuller Hall lobby this morning for Chapel.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18103545734272251-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 104510,
+      "srcset": [
+        {
+          "src": "/img/18103545734272251-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 104510
+        },
+        {
+          "src": "/img/18103545734272251-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 44131
         }
       ]
     }
