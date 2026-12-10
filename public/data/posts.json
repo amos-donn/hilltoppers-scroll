@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 360,
+  "count": 372,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:14:11.947Z",
+  "readAt": "2026-12-10T05:14:34.408Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 31,
-    "offset": 360,
+    "page": 32,
+    "offset": 372,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -9247,6 +9247,300 @@
           "width": 640,
           "height": 426,
           "bytes": 20483
+        }
+      ]
+    },
+    {
+      "id": "18046499645228586",
+      "permalink": "https://www.instagram.com/p/DLdSdYMyRYz/",
+      "postedAt": 1751141959000,
+      "caption": "Congratulations to Justin, Casey, Ernie, Connor, and all the faculty members (Mr. Roberts and Mr. Guckin!) and staff who helped along the way to the team`s 5th place finish out of 34 teams in the TeamWorks category at the SkillsUSA National Leadership and Skills Conference in Atlanta, GA, this week.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18046499645228586-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 123036,
+      "srcset": [
+        {
+          "src": "/img/18046499645228586-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 123036
+        },
+        {
+          "src": "/img/18046499645228586-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 53665
+        }
+      ]
+    },
+    {
+      "id": "17978669255850687",
+      "permalink": "https://www.instagram.com/p/DLdR41pujUF/",
+      "postedAt": 1751141659000,
+      "caption": "After two days of building, everything had to be taken apart on Friday. The team even let Mr. Guckin and Mr. Roberts help!",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/17978669255850687-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 137678,
+      "srcset": [
+        {
+          "src": "/img/17978669255850687-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 137678
+        },
+        {
+          "src": "/img/17978669255850687-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 56196
+        }
+      ]
+    },
+    {
+      "id": "18136575049420547",
+      "permalink": "https://www.instagram.com/p/DLXqKpWPSEO/",
+      "postedAt": 1750953061000,
+      "caption": "A little fun at SkillsUSA in Atlanta.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18136575049420547-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 129611,
+      "srcset": [
+        {
+          "src": "/img/18136575049420547-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 129611
+        },
+        {
+          "src": "/img/18136575049420547-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 62078
+        }
+      ]
+    },
+    {
+      "id": "18048208517425727",
+      "permalink": "https://www.instagram.com/p/DLPld1AvsNr/",
+      "postedAt": 1750682161000,
+      "caption": "They`re off. After weeks of final preparations, Justin Louis, Connor Brigham, Casey Prue, and Ernie Roy are headed to the SkillsUSA national event in Atlanta, Georgia, to compete in the TeamWorks competition. Mr. Guckin and Mr. Roberts are also on the trip as chaperones. Good luck!",
+      "type": "carousel",
+      "carousel": 6,
+      "image": "/img/18048208517425727-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 149929,
+      "srcset": [
+        {
+          "src": "/img/18048208517425727-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 149929
+        },
+        {
+          "src": "/img/18048208517425727-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 58884
+        }
+      ]
+    },
+    {
+      "id": "18086861782662886",
+      "permalink": "https://www.instagram.com/p/DLPkOstvj4D/",
+      "postedAt": 1750681513000,
+      "caption": "The Hilltoppers 4 x Mile Relay Team of Joel Thornton-Sherman, Andrew Thornton Sherman, Emmett Johnson, and Charlie Kehler finished 11th out of 35 teams across the US!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18086861782662886-603.jpg",
+      "width": 603,
+      "height": 720,
+      "bytes": 92210,
+      "srcset": [
+        {
+          "src": "/img/18086861782662886-603.jpg",
+          "width": 603,
+          "height": 720,
+          "bytes": 92210
+        }
+      ]
+    },
+    {
+      "id": "18514040707031595",
+      "permalink": "https://www.instagram.com/reel/DLOAreAtMpL/",
+      "postedAt": 1750629341000,
+      "caption": "Register now for the SJA Golf Benefit taking place July 24th at Maplewood Golf Club.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18514040707031595-640.jpg",
+      "width": 640,
+      "height": 1066,
+      "bytes": 25689,
+      "srcset": [
+        {
+          "src": "/img/18514040707031595-640.jpg",
+          "width": 640,
+          "height": 1066,
+          "bytes": 25689
+        }
+      ]
+    },
+    {
+      "id": "18077325661810051",
+      "permalink": "https://www.instagram.com/reel/DLIq6VmtSC-/",
+      "postedAt": 1750450173000,
+      "caption": "A recap of the 2025 Prom and Commencement events on campus.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18077325661810051-1080.jpg",
+      "width": 1080,
+      "height": 608,
+      "bytes": 95824,
+      "srcset": [
+        {
+          "src": "/img/18077325661810051-1080.jpg",
+          "width": 1080,
+          "height": 608,
+          "bytes": 95824
+        },
+        {
+          "src": "/img/18077325661810051-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 42333
+        }
+      ]
+    },
+    {
+      "id": "17968584581870317",
+      "permalink": "https://www.instagram.com/p/DLFbOoLv7B2/",
+      "postedAt": 1750341251000,
+      "caption": "Good luck to the following Track & Field athletes as they prepare to compete at the New Balance Nationals in Philadelphia this week (l-r): Sydney Schoenbeck, Eihlis Murphy, James Hatch, Andrew Thornton-Sherman, Evan Windrow, Emmett Johnson, Charlie Kehler, Isaac Lenzini, Koji Ebbet, Joel Thornton-Sherman, Bryan Stoker, Hunter Moore, Wilder Thomas. Head Coach Jessica Thornton-Sherman reports that this group is the largest ever sent to Nationals by SJA. In addition to the NB Nationals, Sydney Schoenbeck will also be competing at the Nike Nationals in Oregon before joining the team in Philadelphia.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17968584581870317-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 214926,
+      "srcset": [
+        {
+          "src": "/img/17968584581870317-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 214926
+        },
+        {
+          "src": "/img/17968584581870317-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 78594
+        }
+      ]
+    },
+    {
+      "id": "18060847495967454",
+      "permalink": "https://www.instagram.com/p/DLFWVE4Psw3/",
+      "postedAt": 1750338681000,
+      "caption": "Good luck to the following Track & Field athletes as they prepare to compete at the New Balance Nationals in Philadelphia this week (l-r): Sydney Schoenbeck, Eihlis Murphy, James Hatch, Andrew Thornton-Sherman, Evan Windrow, Emmett Johnson, Charlie Kehler, Isaac Lenzini, Koji Ebbet, Joel Thornton-Sherman, Bryan Stoker, Hunter Moore, Wilder Thomas. Head Coach Jessica Thornton-Sherman reports that this group is the largest ever sent to Nationals by SJA. In addition to the NB Nationals, Sydney Schoenbeck will also be competing at the Nike Nationals in Oregon before joining the team in Philadelphia.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18060847495967454-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 214926,
+      "srcset": [
+        {
+          "src": "/img/18060847495967454-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 214926
+        },
+        {
+          "src": "/img/18060847495967454-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 78594
+        }
+      ]
+    },
+    {
+      "id": "18183987835317152",
+      "permalink": "https://www.instagram.com/p/DKxX2L0PnXX/",
+      "postedAt": 1749668388000,
+      "caption": "South Church Hall.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18183987835317152-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 176300,
+      "srcset": [
+        {
+          "src": "/img/18183987835317152-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 176300
+        },
+        {
+          "src": "/img/18183987835317152-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 69917
+        }
+      ]
+    },
+    {
+      "id": "18127370677441217",
+      "permalink": "https://www.instagram.com/p/DKreaFZRRi2/",
+      "postedAt": 1749470501000,
+      "caption": "Seniors in Mr. Weiss` AP Government and Politics class traveled to the Vermont Supreme Court, where they presented on constitutional issues to a panel of legal professionals. From left to right: Addison Heath, Ari Levin, Moses Andrews, Alia Davis, Zoe Buhner, Zackary Alamuddin, Rosemary Gimler, Adeline Hetzelt, Aiden McLean, Mr. Weiss.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18127370677441217-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 119446,
+      "srcset": [
+        {
+          "src": "/img/18127370677441217-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 119446
+        },
+        {
+          "src": "/img/18127370677441217-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 49088
+        }
+      ]
+    },
+    {
+      "id": "17908363272163818",
+      "permalink": "https://www.instagram.com/reel/DKNj_hhPMFm/",
+      "postedAt": 1748466857000,
+      "caption": "The Class of 2025 sings the Alma Mater for the last time in Fuller Hall.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17908363272163818-640.jpg",
+      "width": 640,
+      "height": 360,
+      "bytes": 42364,
+      "srcset": [
+        {
+          "src": "/img/17908363272163818-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 42364
         }
       ]
     }
