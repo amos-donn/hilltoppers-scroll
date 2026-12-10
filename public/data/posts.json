@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 192,
+  "count": 204,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:10:02.728Z",
+  "readAt": "2026-12-10T05:10:16.994Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 17,
-    "offset": 192,
+    "page": 18,
+    "offset": 204,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -4963,6 +4963,312 @@
           "width": 640,
           "height": 485,
           "bytes": 64601
+        }
+      ]
+    },
+    {
+      "id": "18214527451315869",
+      "permalink": "https://www.instagram.com/p/DUskK2BknAl/",
+      "postedAt": 1770981913000,
+      "caption": "Mr. Keffer joined Mrs. Mackenzie and her Literary Perspectives class to visit the Jewett Brook Natural Area in Barnet on Tuesday for an afternoon snowshoe in conjunction with their survival literature unit.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18214527451315869-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 184871,
+      "srcset": [
+        {
+          "src": "/img/18214527451315869-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 184871
+        },
+        {
+          "src": "/img/18214527451315869-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 68286
+        }
+      ]
+    },
+    {
+      "id": "18098854354905071",
+      "permalink": "https://www.instagram.com/p/DUqQEO1Ej-x/",
+      "postedAt": 1770904265000,
+      "caption": "Good luck to senior Marcus Burns, who is competing today in the state semi-finals of the 2026 Poetry Out Loud competition in Barre. On Monday, Marcus had one more practice in Fuller Hall.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18098854354905071-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 56885,
+      "srcset": [
+        {
+          "src": "/img/18098854354905071-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 56885
+        },
+        {
+          "src": "/img/18098854354905071-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 26135
+        }
+      ]
+    },
+    {
+      "id": "17909743797331685",
+      "permalink": "https://www.instagram.com/p/DUlzOLCAefb/",
+      "postedAt": 1770754924000,
+      "caption": "Boarding students from Japan recently shared their culture and travel tips with students preparing for the Japanese Travel Program. From chopstick skills to cultural etiquette and must-see destinations, the conversation helped travelers better understand what to expect as respectful visitors. This fully funded opportunity—supported by the Freeman Foundation—will send eight students and two chaperones to Japan in April and has enriched SJA students’ learning for 32 years",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17909743797331685-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 83074,
+      "srcset": [
+        {
+          "src": "/img/17909743797331685-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 83074
+        },
+        {
+          "src": "/img/17909743797331685-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 36838
+        }
+      ]
+    },
+    {
+      "id": "18004285559696536",
+      "permalink": "https://www.instagram.com/p/DUinu-Dkoo9/",
+      "postedAt": 1770648238000,
+      "caption": "Students are busy preparing for tomorrow`s opening of the Hilltopper Restaurant.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18004285559696536-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 81663,
+      "srcset": [
+        {
+          "src": "/img/18004285559696536-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 81663
+        },
+        {
+          "src": "/img/18004285559696536-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 38943
+        }
+      ]
+    },
+    {
+      "id": "17967782360863101",
+      "permalink": "https://www.instagram.com/reel/DUY5vjUD3hC/",
+      "postedAt": 1770322157000,
+      "caption": "Some Winter Carnival Chapel fun!",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17967782360863101-640.jpg",
+      "width": 640,
+      "height": 360,
+      "bytes": 41287,
+      "srcset": [
+        {
+          "src": "/img/17967782360863101-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 41287
+        }
+      ]
+    },
+    {
+      "id": "18142219141476001",
+      "permalink": "https://www.instagram.com/p/DUYuTAqj_Hn/",
+      "postedAt": 1770316201000,
+      "caption": "Winter Carnival Chapel has begun!!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18142219141476001-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 149229,
+      "srcset": [
+        {
+          "src": "/img/18142219141476001-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 149229
+        },
+        {
+          "src": "/img/18142219141476001-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 61315
+        }
+      ]
+    },
+    {
+      "id": "18105861679795160",
+      "permalink": "https://www.instagram.com/p/DUWU2vFkkiZ/",
+      "postedAt": 1770235686000,
+      "caption": "The rules are simple: you have to use something other than a backpack on  Anything But a Backpack Day. Challenge accepted!",
+      "type": "carousel",
+      "carousel": 10,
+      "image": "/img/18105861679795160-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 131248,
+      "srcset": [
+        {
+          "src": "/img/18105861679795160-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 131248
+        },
+        {
+          "src": "/img/18105861679795160-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 56278
+        }
+      ]
+    },
+    {
+      "id": "18089961740017318",
+      "permalink": "https://www.instagram.com/p/DUT0OXqj5i2/",
+      "postedAt": 1770151470000,
+      "caption": "Today`s Team Pride Day was a big success.",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/18089961740017318-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 135650,
+      "srcset": [
+        {
+          "src": "/img/18089961740017318-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 135650
+        },
+        {
+          "src": "/img/18089961740017318-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 55745
+        }
+      ]
+    },
+    {
+      "id": "18097696976508405",
+      "permalink": "https://www.instagram.com/p/DUTHfh7jSE5/",
+      "postedAt": 1770128020000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18097696976508405-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 226910,
+      "srcset": [
+        {
+          "src": "/img/18097696976508405-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 226910
+        },
+        {
+          "src": "/img/18097696976508405-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 112594
+        }
+      ]
+    },
+    {
+      "id": "17883886218442424",
+      "permalink": "https://www.instagram.com/p/DUTFNonkj7H/",
+      "postedAt": 1770126823000,
+      "caption": "Playwright Shoshannah Boray, has been working with students in Mrs. MacKenzie`s creative writing classes to create their one-act plays, which they will submit to the Young Playwrights` Festival. The students will attend the festival in Burlington this May. Some of the plays will be performed by Mr. Kane`s acting classes at school later this spring",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17883886218442424-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 87303,
+      "srcset": [
+        {
+          "src": "/img/17883886218442424-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 87303
+        },
+        {
+          "src": "/img/17883886218442424-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 38429
+        }
+      ]
+    },
+    {
+      "id": "18087758614891933",
+      "permalink": "https://www.instagram.com/p/DUQ0fNNEsTn/",
+      "postedAt": 1770050945000,
+      "caption": "The Winter Carnival Spirit Squad was announced in Chapel this morning.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18087758614891933-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 85189,
+      "srcset": [
+        {
+          "src": "/img/18087758614891933-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 85189
+        },
+        {
+          "src": "/img/18087758614891933-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 36049
+        }
+      ]
+    },
+    {
+      "id": "18105446698696909",
+      "permalink": "https://www.instagram.com/p/DUQix6Kkuxg/",
+      "postedAt": 1770041661000,
+      "caption": "Thank you to Mr. Ford for capturing this beautiful photo of Fuller Hall.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18105446698696909-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 230292,
+      "srcset": [
+        {
+          "src": "/img/18105446698696909-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 230292
+        },
+        {
+          "src": "/img/18105446698696909-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 87200
         }
       ]
     }
