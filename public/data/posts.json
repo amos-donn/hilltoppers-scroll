@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 336,
+  "count": 348,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:13:29.683Z",
+  "readAt": "2026-12-10T05:13:50.375Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 29,
-    "offset": 336,
+    "page": 30,
+    "offset": 348,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -8629,6 +8629,318 @@
           "width": 640,
           "height": 494,
           "bytes": 55946
+        }
+      ]
+    },
+    {
+      "id": "18075138842018846",
+      "permalink": "https://www.instagram.com/p/DOgRZoCjRCG/",
+      "postedAt": 1757684517000,
+      "caption": "Another beautiful day on campus.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18075138842018846-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 421293,
+      "srcset": [
+        {
+          "src": "/img/18075138842018846-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 421293
+        },
+        {
+          "src": "/img/18075138842018846-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 161530
+        }
+      ]
+    },
+    {
+      "id": "18474293797079465",
+      "permalink": "https://www.instagram.com/p/DOeGOf3FGlE/",
+      "postedAt": 1757611550000,
+      "caption": "A fun portrait taken down at the river.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18474293797079465-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 160659,
+      "srcset": [
+        {
+          "src": "/img/18474293797079465-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 160659
+        },
+        {
+          "src": "/img/18474293797079465-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 58741
+        }
+      ]
+    },
+    {
+      "id": "18079208113981853",
+      "permalink": "https://www.instagram.com/p/DObO_IVicdl/",
+      "postedAt": 1757515480000,
+      "caption": "Mr. Shea and his Film I students took advantage of the sunshine to shoot a scene on Stowe Green on Tuesday.",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/18079208113981853-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 155932,
+      "srcset": [
+        {
+          "src": "/img/18079208113981853-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 155932
+        },
+        {
+          "src": "/img/18079208113981853-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 59457
+        }
+      ]
+    },
+    {
+      "id": "17882812308372612",
+      "permalink": "https://www.instagram.com/p/DOPWzvxDwQb/",
+      "postedAt": 1757116927000,
+      "caption": "Thank you Cheerleaders!!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17882812308372612-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 172877,
+      "srcset": [
+        {
+          "src": "/img/17882812308372612-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 172877
+        },
+        {
+          "src": "/img/17882812308372612-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 61203
+        }
+      ]
+    },
+    {
+      "id": "18062838377199336",
+      "permalink": "https://www.instagram.com/p/DOPTRQOD-1B/",
+      "postedAt": 1757115072000,
+      "caption": "Friday Night Lights are back! Go Hilltoppers!!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18062838377199336-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 150288,
+      "srcset": [
+        {
+          "src": "/img/18062838377199336-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 150288
+        },
+        {
+          "src": "/img/18062838377199336-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 48558
+        }
+      ]
+    },
+    {
+      "id": "18096299365643014",
+      "permalink": "https://www.instagram.com/p/DOObKX7j-r4/",
+      "postedAt": 1757085656000,
+      "caption": "The Class of 2026 finally got to sign their names to the class mural in the parking lot thanks to today`s beautiful weather.",
+      "type": "carousel",
+      "carousel": 7,
+      "image": "/img/18096299365643014-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 134717,
+      "srcset": [
+        {
+          "src": "/img/18096299365643014-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 134717
+        },
+        {
+          "src": "/img/18096299365643014-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 55852
+        }
+      ]
+    },
+    {
+      "id": "18052011356238921",
+      "permalink": "https://www.instagram.com/p/DOJOj_Pjkgx/",
+      "postedAt": 1756911278000,
+      "caption": "Mrs. Fox and her students created a camera obscura in the lobby of Fuller Hall on Tuesday. The light, which comes through a small aperture in the covered window, shows the view from the front porch, including Mr. Bickford, who was outside to make sure students didn`t open the door from outside. The projected image is rendered upside down on the wall.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18052011356238921-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 89602,
+      "srcset": [
+        {
+          "src": "/img/18052011356238921-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 89602
+        },
+        {
+          "src": "/img/18052011356238921-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 36401
+        }
+      ]
+    },
+    {
+      "id": "18155222503382295",
+      "permalink": "https://www.instagram.com/p/DN87jQPDemL/",
+      "postedAt": 1756498657000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18155222503382295-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 194746,
+      "srcset": [
+        {
+          "src": "/img/18155222503382295-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 194746
+        },
+        {
+          "src": "/img/18155222503382295-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 73342
+        }
+      ]
+    },
+    {
+      "id": "18071825222122946",
+      "permalink": "https://www.instagram.com/p/DN5jnc9DVYH/",
+      "postedAt": 1756385458000,
+      "caption": "Second day of school and the first Chapel - School is back!",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18071825222122946-1080.jpg",
+      "width": 1080,
+      "height": 607,
+      "bytes": 95470,
+      "srcset": [
+        {
+          "src": "/img/18071825222122946-1080.jpg",
+          "width": 1080,
+          "height": 607,
+          "bytes": 95470
+        },
+        {
+          "src": "/img/18071825222122946-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 40528
+        }
+      ]
+    },
+    {
+      "id": "17907444306088254",
+      "permalink": "https://www.instagram.com/p/DN4FO2CD-t6/",
+      "postedAt": 1756335960000,
+      "caption": "Class of 2026 enjoying the sunset.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17907444306088254-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 186885,
+      "srcset": [
+        {
+          "src": "/img/17907444306088254-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 186885
+        },
+        {
+          "src": "/img/17907444306088254-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 70247
+        }
+      ]
+    },
+    {
+      "id": "18077854312948810",
+      "permalink": "https://www.instagram.com/p/DN3xxoj5GRY/",
+      "postedAt": 1756325760000,
+      "caption": "Good to be back with friends! Have a great year, everyone.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18077854312948810-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 108891,
+      "srcset": [
+        {
+          "src": "/img/18077854312948810-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 108891
+        },
+        {
+          "src": "/img/18077854312948810-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 48562
+        }
+      ]
+    },
+    {
+      "id": "17871193566422106",
+      "permalink": "https://www.instagram.com/p/DN1Bv8-0idM/",
+      "postedAt": 1756233471000,
+      "caption": "Dr. Howell welcomed students into Colby Hall this morning as we began the year with an All-Student Orientation today. Tomorrow will be the first day of classes. Good luck to everyone!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17871193566422106-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 146674,
+      "srcset": [
+        {
+          "src": "/img/17871193566422106-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 146674
+        },
+        {
+          "src": "/img/17871193566422106-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 61324
         }
       ]
     }
