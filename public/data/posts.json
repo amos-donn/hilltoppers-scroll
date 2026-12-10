@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 300,
+  "count": 312,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:12:31.637Z",
+  "readAt": "2026-12-10T05:12:49.872Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 26,
-    "offset": 300,
+    "page": 27,
+    "offset": 312,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -7729,6 +7729,288 @@
           "width": 640,
           "height": 426,
           "bytes": 57130
+        }
+      ]
+    },
+    {
+      "id": "18028671464534694",
+      "permalink": "https://www.instagram.com/reel/DQNMt7fjxXO/",
+      "postedAt": 1761339801000,
+      "caption": "Class of 2029 Hallway",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18028671464534694-640.jpg",
+      "width": 640,
+      "height": 1136,
+      "bytes": 62376,
+      "srcset": [
+        {
+          "src": "/img/18028671464534694-640.jpg",
+          "width": 640,
+          "height": 1136,
+          "bytes": 62376
+        }
+      ]
+    },
+    {
+      "id": "18134862349413833",
+      "permalink": "https://www.instagram.com/p/DQNMRoIgD36/",
+      "postedAt": 1761339263000,
+      "caption": "Every year, on the day before The Game, members of the Rodliff Raiders, St. Johnsbury`s youth football team, join the Hilltoppers for practice. This year, the St. Johnsbury Rec. Dept. Flag Football team joined the practice.",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/18134862349413833-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 144951,
+      "srcset": [
+        {
+          "src": "/img/18134862349413833-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 144951
+        },
+        {
+          "src": "/img/18134862349413833-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 55071
+        }
+      ]
+    },
+    {
+      "id": "18129685636468082",
+      "permalink": "https://www.instagram.com/reel/DQMxdIakdqC/",
+      "postedAt": 1761325222000,
+      "caption": "We’ve got spirit!",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18129685636468082-640.jpg",
+      "width": 640,
+      "height": 360,
+      "bytes": 25936,
+      "srcset": [
+        {
+          "src": "/img/18129685636468082-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 25936
+        }
+      ]
+    },
+    {
+      "id": "17864239335484679",
+      "permalink": "https://www.instagram.com/reel/DQMn9tjEWiJ/",
+      "postedAt": 1761320261000,
+      "caption": "Class of 2028 Hallway",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17864239335484679-640.jpg",
+      "width": 640,
+      "height": 1136,
+      "bytes": 90805,
+      "srcset": [
+        {
+          "src": "/img/17864239335484679-640.jpg",
+          "width": 640,
+          "height": 1136,
+          "bytes": 90805
+        }
+      ]
+    },
+    {
+      "id": "18093645766874565",
+      "permalink": "https://www.instagram.com/reel/DQMbgCtEW96/",
+      "postedAt": 1761313734000,
+      "caption": "Class of 2027 Hallway",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18093645766874565-640.jpg",
+      "width": 640,
+      "height": 1136,
+      "bytes": 125815,
+      "srcset": [
+        {
+          "src": "/img/18093645766874565-640.jpg",
+          "width": 640,
+          "height": 1136,
+          "bytes": 125815
+        }
+      ]
+    },
+    {
+      "id": "18047409029372649",
+      "permalink": "https://www.instagram.com/reel/DQMUKBAEZbB/",
+      "postedAt": 1761309932000,
+      "caption": "2026 Hallway",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18047409029372649-640.jpg",
+      "width": 640,
+      "height": 1136,
+      "bytes": 29772,
+      "srcset": [
+        {
+          "src": "/img/18047409029372649-640.jpg",
+          "width": 640,
+          "height": 1136,
+          "bytes": 29772
+        }
+      ]
+    },
+    {
+      "id": "18530598580041400",
+      "permalink": "https://www.instagram.com/p/DQJ__8CgAXQ/",
+      "postedAt": 1761232164000,
+      "caption": "Math teacher Shari Larocque was recently honored as a 2025 Outstanding Educator by the University of Vermont. She received a commemorative plaque from Dr. Howell and Dean of Faculty Steve Jolliffe during a faculty-staff meeting. This prestigious award recognizes exceptional teachers across the state who demonstrate unwavering dedication to their students and make a lasting impact on their school communities.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18530598580041400-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 79391,
+      "srcset": [
+        {
+          "src": "/img/18530598580041400-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 79391
+        },
+        {
+          "src": "/img/18530598580041400-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 35348
+        }
+      ]
+    },
+    {
+      "id": "18062129756161691",
+      "permalink": "https://www.instagram.com/p/DQFSs1iE51C/",
+      "postedAt": 1761074197000,
+      "caption": "The 120th Edition of The Game is this Saturday, October 25, at 5pm, on Fairbanks Field.\n\nPurchase your tickets in advance at the St. Johnsbury Academy Field House.\n\nAdult Ticket - $5\nStudent / Senior (62+) - $3\n\nGo Toppers!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18062129756161691-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 168308,
+      "srcset": [
+        {
+          "src": "/img/18062129756161691-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 168308
+        },
+        {
+          "src": "/img/18062129756161691-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 73878
+        }
+      ]
+    },
+    {
+      "id": "17858054526538068",
+      "permalink": "https://www.instagram.com/p/DQEwEu2D5DT/",
+      "postedAt": 1761056043000,
+      "caption": "Register for SJA Adult Education`s EMT class today - spots fill fast! Registration closes on 12/13! Don`t miss out! 🚑🚨\n\nYou can visit www.stjacademy.org/adult-education for more information",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17858054526538068-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 175043,
+      "srcset": [
+        {
+          "src": "/img/17858054526538068-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 175043
+        },
+        {
+          "src": "/img/17858054526538068-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 79485
+        }
+      ]
+    },
+    {
+      "id": "18536100169011513",
+      "permalink": "https://www.instagram.com/p/DQErKXfCWBE/",
+      "postedAt": 1761053467000,
+      "caption": "Spirit Week is underway. Today`s theme is Not Your Average Twin Day, and we`ve seen plenty of great costumes already.",
+      "type": "carousel",
+      "carousel": 3,
+      "image": "/img/18536100169011513-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 241841,
+      "srcset": [
+        {
+          "src": "/img/18536100169011513-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 241841
+        },
+        {
+          "src": "/img/18536100169011513-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 85602
+        }
+      ]
+    },
+    {
+      "id": "17929361289132289",
+      "permalink": "https://www.instagram.com/p/DQC2KZsDrD-/",
+      "postedAt": 1760992126000,
+      "caption": "Nominees for this year`s Spirit Squad took the stage in Fuller Hall this morning as we kicked off Spirit Week with Match or Mismatch Day. Go Hilltoppers!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17929361289132289-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 92337,
+      "srcset": [
+        {
+          "src": "/img/17929361289132289-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 92337
+        },
+        {
+          "src": "/img/17929361289132289-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 39235
+        }
+      ]
+    },
+    {
+      "id": "17983508891749056",
+      "permalink": "https://www.instagram.com/p/DQBw3BpDxGy/",
+      "postedAt": 1760955791000,
+      "caption": "Go Hilltoppers!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17983508891749056-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 93389,
+      "srcset": [
+        {
+          "src": "/img/17983508891749056-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 93389
+        },
+        {
+          "src": "/img/17983508891749056-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 46416
         }
       ]
     }
