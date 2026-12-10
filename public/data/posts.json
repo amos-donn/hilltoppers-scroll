@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 84,
+  "count": 96,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:08:17.486Z",
+  "readAt": "2026-12-10T05:08:25.962Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 8,
-    "offset": 84,
+    "page": 9,
+    "offset": 96,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -2191,6 +2191,318 @@
           "width": 640,
           "height": 800,
           "bytes": 83453
+        }
+      ]
+    },
+    {
+      "id": "18350621551219939",
+      "permalink": "https://www.instagram.com/p/DcwfWXyD6Jk/",
+      "postedAt": 1788293473000,
+      "caption": "Enjoying some time with friends after a day of classes.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18350621551219939-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 193051,
+      "srcset": [
+        {
+          "src": "/img/18350621551219939-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 193051
+        },
+        {
+          "src": "/img/18350621551219939-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 70747
+        }
+      ]
+    },
+    {
+      "id": "18174010759451594",
+      "permalink": "https://www.instagram.com/p/DcwfO75G1TC/",
+      "postedAt": 1788293412000,
+      "caption": "The boys` cross country team ran some strides before heading off-campus for their afternoon run.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18174010759451594-1080.jpg",
+      "width": 1080,
+      "height": 1619,
+      "bytes": 513164,
+      "srcset": [
+        {
+          "src": "/img/18174010759451594-1080.jpg",
+          "width": 1080,
+          "height": 1619,
+          "bytes": 513164
+        },
+        {
+          "src": "/img/18174010759451594-640.jpg",
+          "width": 640,
+          "height": 960,
+          "bytes": 178397
+        }
+      ]
+    },
+    {
+      "id": "18334882036275839",
+      "permalink": "https://www.instagram.com/p/DcloeI_n3sH/",
+      "postedAt": 1787929156000,
+      "caption": "You never know what will happen in Chapel. This morning, Mr. Larsen raised the bar with a backflip while still wearing his tie!",
+      "type": "carousel",
+      "carousel": 3,
+      "image": "/img/18334882036275839-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 84071,
+      "srcset": [
+        {
+          "src": "/img/18334882036275839-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 84071
+        },
+        {
+          "src": "/img/18334882036275839-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 32721
+        }
+      ]
+    },
+    {
+      "id": "18119105716698990",
+      "permalink": "https://www.instagram.com/p/DcjxXhGHwhM/",
+      "postedAt": 1787866713000,
+      "caption": "Senior Tillie Lange was interviewed this morning by WCAX for a story on SJA`s Mountain Biking team and their new varsity schedule. Stay tuned for the story next week.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18119105716698990-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 242208,
+      "srcset": [
+        {
+          "src": "/img/18119105716698990-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 242208
+        },
+        {
+          "src": "/img/18119105716698990-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 80819
+        }
+      ]
+    },
+    {
+      "id": "18154506556504915",
+      "permalink": "https://www.instagram.com/p/Dcgt8DZH6np/",
+      "postedAt": 1787764251000,
+      "caption": "It is wonderful to have students back on campus today as we begin the 2026-2027 school year. Let`s make it a great one!",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/18154506556504915-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 164862,
+      "srcset": [
+        {
+          "src": "/img/18154506556504915-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 164862
+        },
+        {
+          "src": "/img/18154506556504915-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 63381
+        }
+      ]
+    },
+    {
+      "id": "18018761501930583",
+      "permalink": "https://www.instagram.com/p/DcbCpWEx8pm/",
+      "postedAt": 1787573811000,
+      "caption": "Welcome to the Class of 2030!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18018761501930583-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 184470,
+      "srcset": [
+        {
+          "src": "/img/18018761501930583-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 184470
+        },
+        {
+          "src": "/img/18018761501930583-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 73161
+        }
+      ]
+    },
+    {
+      "id": "18166626994459407",
+      "permalink": "https://www.instagram.com/p/DcWDBRMH8Q-/",
+      "postedAt": 1787406205000,
+      "caption": "Thank you to all of our Student Leaders and Dorm Council members who were on hand this week to welcome our new boarding students and their families to campus.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18166626994459407-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 147747,
+      "srcset": [
+        {
+          "src": "/img/18166626994459407-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 147747
+        },
+        {
+          "src": "/img/18166626994459407-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 56387
+        }
+      ]
+    },
+    {
+      "id": "18637207483032656",
+      "permalink": "https://www.instagram.com/p/DboautuH617/",
+      "postedAt": 1785875133000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18637207483032656-709.jpg",
+      "width": 709,
+      "height": 500,
+      "bytes": 57817,
+      "srcset": [
+        {
+          "src": "/img/18637207483032656-709.jpg",
+          "width": 709,
+          "height": 500,
+          "bytes": 57817
+        },
+        {
+          "src": "/img/18637207483032656-640.jpg",
+          "width": 640,
+          "height": 451,
+          "bytes": 50368
+        }
+      ]
+    },
+    {
+      "id": "18125707840665762",
+      "permalink": "https://www.instagram.com/p/DbIzc2cktV2/",
+      "postedAt": 1784814351000,
+      "caption": "The St. Johnsbury Academy Athletic Department is pleased to announce the appointment of Hayden Bunnell `11 and Bruce Bunnell to new coaching positions.\n\nHayden Bunnell, who currently serves as head coach of the Hilltoppers` Indoor and Outdoor Track & Field teams, has been named head coach of the Girls` Cross Country Team.\n\nBruce Bunnell has been promoted to head coach of the Varsity Girls` Basketball Team after leading the JV Girls` Basketball Team.\n\nCongratulations to Hayden and Bruce as they take on these new leadership roles. We look forward to another exciting year of Hilltopper athletics!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18125707840665762-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 65588,
+      "srcset": [
+        {
+          "src": "/img/18125707840665762-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 65588
+        },
+        {
+          "src": "/img/18125707840665762-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 30589
+        }
+      ]
+    },
+    {
+      "id": "17897811504549826",
+      "permalink": "https://www.instagram.com/p/DbGdsMpn-on/",
+      "postedAt": 1784735833000,
+      "caption": "The first 0.5-mile section of Varsity, part of the Caledonia Trail Collaborative, is officially open!\n\nThis milestone was made possible through the hard work of volunteers during Sophomore Stewardship Day in April, a June workday with HilltopperMTB racers, two after-work Wednesday trail sessions, and two days of trail building with incoming ninth graders from Operation Creation.\n\nThe trail is named Varsity to celebrate HilltopperMTB becoming an official varsity sport at St. Johnsbury Academy for the 2026–27 school year.\n\nCongratulations to HilltopperMTB, and thank you to everyone who helped bring this project to life!",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/17897811504549826-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 229678,
+      "srcset": [
+        {
+          "src": "/img/17897811504549826-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 229678
+        },
+        {
+          "src": "/img/17897811504549826-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 92014
+        }
+      ]
+    },
+    {
+      "id": "18008865533747956",
+      "permalink": "https://www.instagram.com/p/Da23oSyR-Qh/",
+      "postedAt": 1784212682000,
+      "caption": "From 90 degrees to rain, our Hilltopper Soccer Camp has had plenty of different weather this week, but everyone is having a great time.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18008865533747956-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 173123,
+      "srcset": [
+        {
+          "src": "/img/18008865533747956-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 173123
+        },
+        {
+          "src": "/img/18008865533747956-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 57886
+        }
+      ]
+    },
+    {
+      "id": "17898907032488752",
+      "permalink": "https://www.instagram.com/p/Dau-nMZFhBP/",
+      "postedAt": 1783947788000,
+      "caption": "Charlotte Stone, 20, of Bradford and Katherine Levasseur, 35, a St. Johnsbury Academy graduate from Hinesburg, will compete in the ScotDance USA National Championship in Dallas, Texas, on July 25, 2026. The national championship, known as the United States Inter-Regional Championship (USIR), is the “Super Bowl” of Scottish highland dance.\n\nKatherine `08 is a student of Cathie Peitzsch-Gibbs of Hyattsville, Maryland and takes weekly classes with Ms. Gibbs via zoom. She started dancing at age 6 and Highland dancing at age 10 in St. Johnsbury. An active and competitive dancer throughout her teens, Levasseur was a runner-up in the 2007 and 2008 East Region Championships but never quite qualified for the national stage. She returned to dance in her 30s, opened Highland Dance Vermont in 2022, and started competing again as an adult dancer. She was a runner-up at the 2023 and 2025 regional championships. 2026 is the first year she’s broken into the top three in her age group, thus qualifying for the USIR.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17898907032488752-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 409535,
+      "srcset": [
+        {
+          "src": "/img/17898907032488752-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 409535
+        },
+        {
+          "src": "/img/17898907032488752-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 155002
         }
       ]
     }
