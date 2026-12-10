@@ -1,0 +1,294 @@
+:root {
+  --paper: #ffffff;
+  --ink: #16181d;
+  --ink-soft: #3b3f46;
+  --muted: #6b7280;
+  --hair: #e3e4e6;
+  --focus: #1a4f8a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  min-height: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+.app {
+  height: 100%;
+  min-height: 0;
+}
+
+.deck {
+  position: relative;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  --deck-h: 100dvh;
+  /* Phone-width column. The height factor keeps the tallest real photo aspect
+     (4:5 portrait) full bleed inside the column on a short laptop screen. */
+  --col: min(100vw, 640px, calc(var(--deck-h) * 0.68));
+  --col-edge: 1px;
+}
+
+.track {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-snap-type: y mandatory;
+  overscroll-behavior: contain;
+  /* Column, so posts stack vertically and the phone-width column is centred. */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  outline: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.status {
+  margin: auto;
+  padding: 24px 20px;
+  max-width: 32ch;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+.post {
+  flex: 0 0 auto;
+  width: var(--col);
+  height: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  display: flex;
+  flex-direction: column;
+  /* Photo at the top edge, caption band directly under it. A wide photo on a
+     tall screen leaves blank paper at the bottom: no crop, no stretch. */
+  justify-content: flex-start;
+  background: var(--paper);
+}
+
+/* The hairline frame is only drawn where the column is narrower than the
+   window, so a phone photo still runs exactly edge to edge. */
+@media (min-width: 641px) {
+  .post {
+    border-left: var(--col-edge) solid var(--hair);
+    border-right: var(--col-edge) solid var(--hair);
+    /* A wide photo leaves real paper below it. On a large screen the caption
+       band holds the bottom of the column instead of floating mid-page. */
+    justify-content: space-between;
+  }
+}
+
+.post__media {
+  /* The photo sits at the top of the screen at its real shape, with the caption
+     directly under it. Any space left over is blank paper at the bottom, never
+     a crop and never a stretched photo. */
+  flex: 0 1 auto;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--paper);
+  overflow: hidden;
+}
+
+.post__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.post__band {
+  flex: 0 0 auto;
+  max-height: 46%;
+  /* The fitted caption never overflows, so no scrollbar shows at rest. Only an
+     opened caption scrolls. */
+  overflow: hidden;
+  overscroll-behavior: contain;
+  border-top: 1px solid var(--hair);
+  padding: 12px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.post__caption {
+  /* Never let the flex band squeeze the text: a squeezed caption is cut through
+     the middle of a line. The band scrolls instead. */
+  flex: 0 0 auto;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.post__band[data-open="true"] {
+  overflow-y: auto;
+}
+
+.post__band[data-open="true"] .post__caption {
+  display: block;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+}
+
+.post__more {
+  flex: 0 0 auto;
+  align-self: flex-start;
+  border: 0;
+  background: none;
+  padding: 0;
+  font: inherit;
+  font-size: 13px;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.post__meta {
+  flex: 0 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  font-size: 12px;
+  color: var(--muted);
+  border-top: 1px solid var(--hair);
+  padding-top: 8px;
+  margin-top: 2px;
+}
+
+.post__account {
+  color: var(--muted);
+}
+
+.post__date {
+  color: var(--muted);
+}
+
+.post__link {
+  margin-left: auto;
+  color: var(--ink);
+  font-size: 13px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--hair);
+  padding-bottom: 1px;
+  white-space: nowrap;
+}
+
+.post__link:hover,
+.post__link:focus-visible {
+  border-bottom-color: var(--ink);
+}
+
+.credit {
+  flex: 0 0 auto;
+  border-top: 1px solid var(--hair);
+  padding: 4px 8px 5px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 1px 10px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+}
+
+.credit p {
+  margin: 0;
+  max-width: 62ch;
+}
+
+.credit__line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 8px;
+}
+
+.credit strong {
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.credit a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  border-bottom: 1px solid var(--hair);
+}
+
+.credit__note {
+  color: var(--ink-soft);
+  flex: 1 0 100%;
+}
+
+.credit__button {
+  border: 0;
+  background: none;
+  padding: 0;
+  font: inherit;
+  font-size: 11px;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.credit__button[disabled] {
+  cursor: default;
+  text-decoration: none;
+  color: var(--muted);
+  opacity: 0.7;
+}
+
+a:focus-visible,
+button:focus-visible,
+.track:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@media (max-width: 380px) {
+  .post__caption {
+    font-size: 14px;
+  }
+
+  .post__band {
+    padding: 10px 12px 12px;
+    gap: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    scroll-behavior: auto;
+  }
+}
