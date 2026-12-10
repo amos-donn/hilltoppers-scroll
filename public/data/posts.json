@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 216,
+  "count": 228,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:10:32.522Z",
+  "readAt": "2026-12-10T05:10:47.639Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 19,
-    "offset": 216,
+    "page": 20,
+    "offset": 228,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -5569,6 +5569,306 @@
           "width": 640,
           "height": 426,
           "bytes": 46466
+        }
+      ]
+    },
+    {
+      "id": "18071023340429291",
+      "permalink": "https://www.instagram.com/p/DT00ITyktW9/",
+      "postedAt": 1769111233000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18071023340429291-940.jpg",
+      "width": 940,
+      "height": 788,
+      "bytes": 98028,
+      "srcset": [
+        {
+          "src": "/img/18071023340429291-940.jpg",
+          "width": 940,
+          "height": 788,
+          "bytes": 98028
+        },
+        {
+          "src": "/img/18071023340429291-640.jpg",
+          "width": 640,
+          "height": 537,
+          "bytes": 61468
+        }
+      ]
+    },
+    {
+      "id": "18325164232169084",
+      "permalink": "https://www.instagram.com/p/DT0PWgIkojP/",
+      "postedAt": 1769091951000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18325164232169084-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 192978,
+      "srcset": [
+        {
+          "src": "/img/18325164232169084-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 192978
+        },
+        {
+          "src": "/img/18325164232169084-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 92801
+        }
+      ]
+    },
+    {
+      "id": "18010440986819037",
+      "permalink": "https://www.instagram.com/p/DTyh3K4irUD/",
+      "postedAt": 1769034547000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18010440986819037-1080.jpg",
+      "width": 1080,
+      "height": 608,
+      "bytes": 123421,
+      "srcset": [
+        {
+          "src": "/img/18010440986819037-1080.jpg",
+          "width": 1080,
+          "height": 608,
+          "bytes": 123421
+        },
+        {
+          "src": "/img/18010440986819037-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 55393
+        }
+      ]
+    },
+    {
+      "id": "17922049623229064",
+      "permalink": "https://www.instagram.com/p/DTx3rP5EuhI/",
+      "postedAt": 1769012429000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17922049623229064-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 239157,
+      "srcset": [
+        {
+          "src": "/img/17922049623229064-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 239157
+        },
+        {
+          "src": "/img/17922049623229064-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 84034
+        }
+      ]
+    },
+    {
+      "id": "17866500147550197",
+      "permalink": "https://www.instagram.com/reel/DTv0eGBAk__/",
+      "postedAt": 1768943664000,
+      "caption": "",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17866500147550197-1080.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 251621,
+      "srcset": [
+        {
+          "src": "/img/17866500147550197-1080.jpg",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 251621
+        },
+        {
+          "src": "/img/17866500147550197-640.jpg",
+          "width": 640,
+          "height": 1138,
+          "bytes": 118245
+        }
+      ]
+    },
+    {
+      "id": "18099163330873407",
+      "permalink": "https://www.instagram.com/p/DTnNVdzCNGT/",
+      "postedAt": 1768654686000,
+      "caption": "Happy birthday to Thaddeus Fairbanks, who, along with his brothers, Erastus and Joseph, founded St. Johnsbury Academy in 1842.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18099163330873407-612.jpg",
+      "width": 612,
+      "height": 765,
+      "bytes": 45605,
+      "srcset": [
+        {
+          "src": "/img/18099163330873407-612.jpg",
+          "width": 612,
+          "height": 765,
+          "bytes": 45605
+        }
+      ]
+    },
+    {
+      "id": "18155744914426225",
+      "permalink": "https://www.instagram.com/p/DTlWwHREg0X/",
+      "postedAt": 1768592513000,
+      "caption": "The Robotics Team, Tech Storm, received this year`s challenge specifications on Saturday and got right to work on fabricating and designing.",
+      "type": "carousel",
+      "carousel": 2,
+      "image": "/img/18155744914426225-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 117703,
+      "srcset": [
+        {
+          "src": "/img/18155744914426225-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 117703
+        },
+        {
+          "src": "/img/18155744914426225-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 49249
+        }
+      ]
+    },
+    {
+      "id": "17873535990491032",
+      "permalink": "https://www.instagram.com/p/DTi-xKtD5oU/",
+      "postedAt": 1768512830000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17873535990491032-942.jpg",
+      "width": 942,
+      "height": 931,
+      "bytes": 118317,
+      "srcset": [
+        {
+          "src": "/img/17873535990491032-942.jpg",
+          "width": 942,
+          "height": 931,
+          "bytes": 118317
+        },
+        {
+          "src": "/img/17873535990491032-640.jpg",
+          "width": 640,
+          "height": 633,
+          "bytes": 70721
+        }
+      ]
+    },
+    {
+      "id": "18306242041252381",
+      "permalink": "https://www.instagram.com/reel/DTi-AUlD9UI/",
+      "postedAt": 1768512483000,
+      "caption": "A great afternoon of bowling at Gold Crown Lanes.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18306242041252381-640.jpg",
+      "width": 640,
+      "height": 360,
+      "bytes": 29839,
+      "srcset": [
+        {
+          "src": "/img/18306242041252381-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 29839
+        }
+      ]
+    },
+    {
+      "id": "18110185642643911",
+      "permalink": "https://www.instagram.com/p/DTfljiSkmix/",
+      "postedAt": 1768398949000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18110185642643911-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 211353,
+      "srcset": [
+        {
+          "src": "/img/18110185642643911-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 211353
+        },
+        {
+          "src": "/img/18110185642643911-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 94076
+        }
+      ]
+    },
+    {
+      "id": "18089262491083698",
+      "permalink": "https://www.instagram.com/p/DTffz9Qkv-_/",
+      "postedAt": 1768395938000,
+      "caption": "Coach Bunnell and members of the Boys` Indoor Track and Field team presented their state title trophy to the school during Chapel on Tuesday.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18089262491083698-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 104614,
+      "srcset": [
+        {
+          "src": "/img/18089262491083698-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 104614
+        },
+        {
+          "src": "/img/18089262491083698-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 43517
+        }
+      ]
+    },
+    {
+      "id": "18059471633322031",
+      "permalink": "https://www.instagram.com/p/DTbLmOiEnRC/",
+      "postedAt": 1768251121000,
+      "caption": "As is tradition when our students win state titles, the Boys’ Indoor Track and Field team stopped by Colby Hall on Saturday evening with their Division I State Championship trophy to ring the bell. The only problem was that the rope snapped. As Dr. Howell noted in Chapel this morning, we must be winning too much. No worries—the rope will be repaired, and the team will soon get their well-earned chance to ring the bell.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18059471633322031-1080.jpg",
+      "width": 1080,
+      "height": 1439,
+      "bytes": 183424,
+      "srcset": [
+        {
+          "src": "/img/18059471633322031-1080.jpg",
+          "width": 1080,
+          "height": 1439,
+          "bytes": 183424
+        },
+        {
+          "src": "/img/18059471633322031-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 72900
         }
       ]
     }
