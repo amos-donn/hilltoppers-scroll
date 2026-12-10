@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 384,
+  "count": 396,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:14:55.927Z",
+  "readAt": "2026-12-10T05:15:02.395Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 33,
-    "offset": 384,
+    "page": 34,
+    "offset": 396,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -9853,6 +9853,318 @@
           "width": 640,
           "height": 426,
           "bytes": 50628
+        }
+      ]
+    },
+    {
+      "id": "18038437529248031",
+      "permalink": "https://www.instagram.com/p/DH-p5ePsCpy/",
+      "postedAt": 1743671609000,
+      "caption": "Due to the inclement weather, we will follow a delayed schedule today, 4/3/25.  Students should report to A block for 9:55am.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18038437529248031-1080.jpg",
+      "width": 1080,
+      "height": 567,
+      "bytes": 52643,
+      "srcset": [
+        {
+          "src": "/img/18038437529248031-1080.jpg",
+          "width": 1080,
+          "height": 567,
+          "bytes": 52643
+        },
+        {
+          "src": "/img/18038437529248031-640.jpg",
+          "width": 640,
+          "height": 336,
+          "bytes": 25510
+        }
+      ]
+    },
+    {
+      "id": "17960806247873564",
+      "permalink": "https://www.instagram.com/p/DH89hBsBwCc/",
+      "postedAt": 1743614786000,
+      "caption": "Students participating in SkillsUSA display some of the items that will be offered at Saturday night`s annual dinner/auction. Tickets to the dinner are sold out. However, the public is welcome to attend the auction, beginning at 7:00 PM in the Dining Hall.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17960806247873564-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 115275,
+      "srcset": [
+        {
+          "src": "/img/17960806247873564-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 115275
+        },
+        {
+          "src": "/img/17960806247873564-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 48667
+        }
+      ]
+    },
+    {
+      "id": "18086952730610039",
+      "permalink": "https://www.instagram.com/p/DH3xaHayonw/",
+      "postedAt": 1743440665000,
+      "caption": "Scholars` Bowl had four highly competitive matches on Saturday at the state tournament in Montpelier and finished 2-2. Attending the event were Chase Smith `26, Kaijo`s Seinosuke Shiraishi, the group`s newest fan, Aiden McLean `25, Jonah Raser `27, and Phoebe Donn `27.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18086952730610039-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 153967,
+      "srcset": [
+        {
+          "src": "/img/18086952730610039-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 153967
+        },
+        {
+          "src": "/img/18086952730610039-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 63424
+        }
+      ]
+    },
+    {
+      "id": "18119775490447687",
+      "permalink": "https://www.instagram.com/p/DH3F42MOono/",
+      "postedAt": 1743417849000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18119775490447687-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 167259,
+      "srcset": [
+        {
+          "src": "/img/18119775490447687-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 167259
+        },
+        {
+          "src": "/img/18119775490447687-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 58459
+        }
+      ]
+    },
+    {
+      "id": "17888039967230554",
+      "permalink": "https://www.instagram.com/p/DHzy9-6CvxM/",
+      "postedAt": 1743307266000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17888039967230554-1080.jpg",
+      "width": 1080,
+      "height": 928,
+      "bytes": 27076,
+      "srcset": [
+        {
+          "src": "/img/17888039967230554-1080.jpg",
+          "width": 1080,
+          "height": 928,
+          "bytes": 27076
+        },
+        {
+          "src": "/img/17888039967230554-640.jpg",
+          "width": 640,
+          "height": 549,
+          "bytes": 14029
+        }
+      ]
+    },
+    {
+      "id": "18088593604522157",
+      "permalink": "https://www.instagram.com/p/DHx4mjfOTSR/",
+      "postedAt": 1743243111000,
+      "caption": "With Senior Privileges starting, we were excited to welcome the Class of 2028 to Fuller Hall for Chapel.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18088593604522157-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 190491,
+      "srcset": [
+        {
+          "src": "/img/18088593604522157-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 190491
+        },
+        {
+          "src": "/img/18088593604522157-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 76677
+        }
+      ]
+    },
+    {
+      "id": "18351861985197042",
+      "permalink": "https://www.instagram.com/p/DHw0yVQvGPk/",
+      "postedAt": 1743207555000,
+      "caption": "Friday night lights, spring style!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18351861985197042-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 145547,
+      "srcset": [
+        {
+          "src": "/img/18351861985197042-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 145547
+        },
+        {
+          "src": "/img/18351861985197042-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 46477
+        }
+      ]
+    },
+    {
+      "id": "18066278191935084",
+      "permalink": "https://www.instagram.com/p/DHwO1j4S7HE/",
+      "postedAt": 1743187659000,
+      "caption": "Thank you to the volunteers and everyone who donated blood during last week`s blood drive.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18066278191935084-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 106661,
+      "srcset": [
+        {
+          "src": "/img/18066278191935084-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 106661
+        },
+        {
+          "src": "/img/18066278191935084-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 47531
+        }
+      ]
+    },
+    {
+      "id": "17962684682877848",
+      "permalink": "https://www.instagram.com/p/DHoYPtjSpAz/",
+      "postedAt": 1742924156000,
+      "caption": "Congratulations to senior Cassidy Kittredge, who signed to play basketball at Norwich University yesterday morning, surrounded by her family and Coach Huntington.",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/17962684682877848-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 93541,
+      "srcset": [
+        {
+          "src": "/img/17962684682877848-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 93541
+        },
+        {
+          "src": "/img/17962684682877848-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 43526
+        }
+      ]
+    },
+    {
+      "id": "18058001281887203",
+      "permalink": "https://www.instagram.com/p/DHlwf1pg9fV/",
+      "postedAt": 1742836208000,
+      "caption": "The ground looks a little different today, but last week was good for some frisbee on Stowe Green.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18058001281887203-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 320417,
+      "srcset": [
+        {
+          "src": "/img/18058001281887203-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 320417
+        },
+        {
+          "src": "/img/18058001281887203-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 108298
+        }
+      ]
+    },
+    {
+      "id": "18025474787418238",
+      "permalink": "https://www.instagram.com/p/DHeQpr7SZuV/",
+      "postedAt": 1742584631000,
+      "caption": "Mr. Rowe and a group of students attended the New England Music Festival last week in Middletown, CT. Posing for a photo before their departure are Sophia Montague `26, Claudia Canuto `26, Riley Washington `26, Lila Mackenzie `27, Benjamin Wood `26, and Mr. Rowe.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18025474787418238-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 124318,
+      "srcset": [
+        {
+          "src": "/img/18025474787418238-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 124318
+        },
+        {
+          "src": "/img/18025474787418238-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 50469
+        }
+      ]
+    },
+    {
+      "id": "17970982046836581",
+      "permalink": "https://www.instagram.com/p/DHMcsjQPptG/",
+      "postedAt": 1741986966000,
+      "caption": "The Hilltoppers` Playoff Journey Continues\n\nSaturday evening, the #1 St. Johnsbury Academy Hilltoppers will face the #3 Burlington Seahorses at Patrick Gymnasium. Game time is 5:00 p.m.\n\nThe game will be streamed live on the NFHS Network. If you wish to listen to the action, KIXX 105.5 will carry the audio of the game.\n\nGo Toppers!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17970982046836581-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 144209,
+      "srcset": [
+        {
+          "src": "/img/17970982046836581-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 144209
+        },
+        {
+          "src": "/img/17970982046836581-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 61461
         }
       ]
     }
