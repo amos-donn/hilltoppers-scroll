@@ -3,7 +3,7 @@ import {
   stepTarget,
   offsetFor,
   indexFromOffset,
-  acceptsStep,
+  settleTarget,
   innerCanScroll,
 } from './snap.js';
 
@@ -12,6 +12,9 @@ const track = document.getElementById('track');
 const space = document.getElementById('space');
 const status = document.getElementById('status');
 const credit = document.getElementById('credit');
+const creditWalking = document.getElementById('credit-walking');
+const creditWalkingCount = document.getElementById('credit-walking-count');
+const creditDone = document.getElementById('credit-done');
 const creditCount = document.getElementById('credit-count');
 const creditTotal = document.getElementById('credit-total');
 const creditTotalWrap = document.getElementById('credit-total-wrap');
@@ -41,15 +44,18 @@ let height = 0;
 let index = 0;
 let feedState = null;
 
-// How many posts to keep on each side of the one in view. A flick lands on the
-// next post before the one after it is built, so a small window is enough.
-const WINDOW = 3;
+// How many posts to keep on each side of the one in view. A native flick can
+// travel one post, so a small window is enough.
+const WINDOW = 4;
 const rendered = new Map();
 
-// One gesture, one post. `locked` holds a gesture that is still arriving (wheel
-// momentum, repeated swipes) so it cannot carry into a second post.
-const gesture = { locked: false, lastStepAt: 0 };
-let releaseTimer = 0;
+// The settle: after the input ends, the feed glides to the post in the
+// direction it was going. 300 ms, ease-out, the way a native feed settles.
+const SETTLE_MS = 300;
+const WHEEL_IDLE_MS = 140;
+let animating = 0;
+let gestureStart = 0;
+let gestureStartTop = 0;
 
 function measure() {
   // One post is exactly one screen of the scroller, not the whole deck: the
@@ -64,15 +70,60 @@ function setSpace() {
   space.style.height = `${posts.length * height}px`;
 }
 
+function cancelGlide() {
+  if (animating) cancelAnimationFrame(animating);
+  animating = 0;
+  track.style.scrollSnapType = '';
+}
+
+// Glide from where the feed is now to the post it should rest on. Snap is off
+// for the length of the glide, so the browser cannot pull it to another post
+// halfway, and is put back at the end.
+function glideTo(targetTop) {
+  cancelGlide();
+  const start = track.scrollTop;
+  const distance = targetTop - start;
+  if (Math.abs(distance) < 1) {
+    track.scrollTop = targetTop;
+    track.style.scrollSnapType = '';
+    return;
+  }
+  if (reducedMotion) {
+    track.scrollTop = targetTop;
+    index = indexFromOffset(targetTop, height, posts.length);
+    renderWindow();
+    return;
+  }
+  track.style.scrollSnapType = 'none';
+  const started = performance.now();
+  const frame = (now) => {
+    const t = Math.min(1, (now - started) / SETTLE_MS);
+    const eased = 1 - Math.pow(1 - t, 3);
+    track.scrollTop = start + distance * eased;
+    if (t < 1) {
+      animating = requestAnimationFrame(frame);
+      return;
+    }
+    animating = 0;
+    track.scrollTop = targetTop;
+    track.style.scrollSnapType = '';
+    index = indexFromOffset(targetTop, height, posts.length);
+    renderWindow();
+  };
+  animating = requestAnimationFrame(frame);
+}
+
 function goTo(next, smooth = true) {
   if (!posts.length) return;
   index = clampIndex(next, posts.length);
   measure();
   renderWindow();
-  track.scrollTo({
-    top: offsetFor(index, height),
-    behavior: smooth && !reducedMotion ? 'smooth' : 'auto',
-  });
+  const top = offsetFor(index, height);
+  if (smooth) glideTo(top);
+  else {
+    cancelGlide();
+    track.scrollTop = top;
+  }
 }
 
 function step(direction, smooth = true) {
@@ -104,19 +155,10 @@ function innerScrollFor(target, direction) {
   return false;
 }
 
-function beginGesture(direction) {
-  clearTimeout(releaseTimer);
-  gesture.locked = true;
-  gesture.lastStepAt = performance.now();
-  step(direction);
-}
-
-function endGestureSoon() {
-  clearTimeout(releaseTimer);
-  releaseTimer = window.setTimeout(() => {
-    gesture.locked = false;
-  }, 260);
-}
+// A wheel or trackpad gesture follows the input 1:1, then settles on the post
+// in the direction it was going. It never travels more than one post, and it
+// never snaps while the input is still arriving.
+const wheel = { active: false, start: 0, startTop: 0, direction: 0, delta: 0, timer: 0 };
 
 track.addEventListener(
   'wheel',
@@ -126,64 +168,139 @@ track.addEventListener(
     if (!direction) return;
     if (innerScrollFor(event.target, direction)) return;
     event.preventDefault();
-    const now = performance.now();
-    if (!acceptsStep(gesture, now)) {
-      endGestureSoon();
-      return;
+    if (!wheel.active) {
+      wheel.active = true;
+      wheel.start = indexFromOffset(track.scrollTop, height, posts.length);
+      wheel.startTop = offsetFor(wheel.start, height);
+      wheel.delta = 0;
+      cancelGlide();
+      track.style.scrollSnapType = 'none';
     }
-    beginGesture(direction);
-    endGestureSoon();
+    wheel.direction = direction;
+    wheel.delta += Math.abs(event.deltaY);
+    // One gesture may travel one screen at most, so a big wheel burst cannot
+    // fly past several posts.
+    const low = Math.max(0, wheel.startTop - height);
+    const high = Math.min(posts.length * height - height, wheel.startTop + height);
+    track.scrollTop = Math.min(high, Math.max(low, track.scrollTop + event.deltaY));
+    clearTimeout(wheel.timer);
+    wheel.timer = window.setTimeout(() => {
+      wheel.active = false;
+      const moved = wheel.delta;
+      const travel = wheel.direction;
+      const start = wheel.start;
+      wheel.delta = 0;
+      track.style.scrollSnapType = '';
+      if (moved < 6) return;
+      glideTo(offsetFor(clampIndex(start + travel, posts.length), height));
+    }, WHEEL_IDLE_MS);
   },
   { passive: false },
 );
 
-let touchStart = null;
+// Touch and trackpad drags are the browser's own scroll: the feed follows the
+// finger, and CSS scroll-snap settles it on release. We only remember where the
+// gesture started, so a fast flick can never pass more than one post.
+// True when the touch started inside a caption that has its own scroll. Those
+// gestures belong to the caption, not the deck.
+function inScroller(target) {
+  let node = target instanceof Element ? target : null;
+  while (node && node !== track) {
+    const style = window.getComputedStyle(node);
+    if (
+      (style.overflowY === 'auto' || style.overflowY === 'scroll') &&
+      node.scrollHeight > node.clientHeight
+    ) {
+      return true;
+    }
+    node = node.parentElement;
+  }
+  return false;
+}
 
+let touchActive = false;
 track.addEventListener(
   'touchstart',
   (event) => {
-    if (event.touches.length !== 1) {
-      touchStart = null;
+    if (event.touches.length > 1 || inScroller(event.target)) {
+      touchActive = false;
       return;
     }
-    const touch = event.touches[0];
-    touchStart = { y: touch.clientY, x: touch.clientX, release: false };
+    touchActive = true;
+    gestureStartTop = track.scrollTop;
+    gestureStart = indexFromOffset(track.scrollTop, height, posts.length);
+    // Snap is off for the gesture, so the browser cannot pull the feed to a
+    // post while the finger is still down. The settle below owns the release.
+    cancelGlide();
+    track.style.scrollSnapType = 'none';
   },
   { passive: true },
 );
 
-track.addEventListener(
-  'touchmove',
-  (event) => {
-    if (!touchStart || event.touches.length !== 1) return;
-    const touch = event.touches[0];
-    const dy = touchStart.y - touch.clientY;
-    const direction = Math.sign(dy) || 1;
-    if (innerScrollFor(event.target, direction)) {
-      touchStart.release = true;
-      return;
-    }
-    if (event.cancelable) event.preventDefault();
-  },
-  { passive: false },
-);
+// On release the feed glides to the post in the direction the finger was going,
+// never more than one. A tap or a tiny wobble goes back to the post it started
+// on, so the feed always rests exactly on a post.
+function endTouch(event) {
+  if (!touchActive) return;
+  if (event.touches && event.touches.length) return;
+  touchActive = false;
+  const moved = track.scrollTop - gestureStartTop;
+  const target =
+    Math.abs(moved) < 24
+      ? gestureStart
+      : clampIndex(gestureStart + Math.sign(moved), posts.length);
+  glideTo(offsetFor(target, height));
+}
+track.addEventListener('touchend', endTouch, { passive: true });
+track.addEventListener('touchcancel', endTouch, { passive: true });
 
+// Keep the window around the post in view while a native drag is moving.
+let scrollFrame = 0;
 track.addEventListener(
-  'touchend',
-  (event) => {
-    const start = touchStart;
-    touchStart = null;
-    if (!start || start.release) return;
-    const touch = event.changedTouches[0];
-    if (!touch) return;
-    const dy = start.y - touch.clientY;
-    const dx = start.x - touch.clientX;
-    if (Math.abs(dy) < 16 || Math.abs(dy) <= Math.abs(dx)) return;
-    // One flick, one post. Speed and momentum are deliberately ignored.
-    if (step(Math.sign(dy)) && !reducedMotion) endGestureSoon();
+  'scroll',
+  () => {
+    if (scrollFrame) return;
+    scrollFrame = requestAnimationFrame(() => {
+      scrollFrame = 0;
+      if (animating || !posts.length) return;
+      const at = indexFromOffset(track.scrollTop, height, posts.length);
+      if (at !== index) {
+        index = at;
+        renderWindow();
+      }
+    });
   },
   { passive: true },
 );
+
+// After a native gesture ends, the browser snaps. If it landed between posts,
+// or a fast flick passed more than one, glide to the right post.
+function settle() {
+  if (animating || !posts.length) return;
+  const current = indexFromOffset(track.scrollTop, height, posts.length);
+  const target = settleTarget(gestureStart, current, posts.length);
+  if (target !== current) {
+    glideTo(offsetFor(target, height));
+    return;
+  }
+  const exact = offsetFor(current, height);
+  if (Math.abs(track.scrollTop - exact) < 1) {
+    index = current;
+    renderWindow();
+    return;
+  }
+  glideTo(exact);
+}
+
+if ('onscrollend' in window) {
+  track.addEventListener('scrollend', settle);
+} else {
+  let settleTimer = 0;
+  track.addEventListener('scroll', () => {
+    clearTimeout(settleTimer);
+    settleTimer = window.setTimeout(settle, 160);
+  });
+}
 
 document.addEventListener('keydown', (event) => {
   // A focused link or button keeps its own keys.
@@ -199,32 +316,12 @@ document.addEventListener('keydown', (event) => {
     step(-1);
   } else if (key === 'Home') {
     event.preventDefault();
-    // Jump straight there: a smooth scroll across many posts is stopped early by
-    // scroll-snap-stop, and would land between two posts.
     goTo(0, false);
   } else if (key === 'End') {
     event.preventDefault();
     goTo(posts.length - 1, false);
   }
 });
-
-// The browser can still settle the scroll itself (a resize, a snap correction).
-// Resync the index so the next gesture starts from the post in view.
-function syncIndex() {
-  if (!height) return;
-  index = indexFromOffset(track.scrollTop, height, posts.length);
-  renderWindow();
-}
-
-if ('onscrollend' in window) {
-  track.addEventListener('scrollend', syncIndex);
-} else {
-  let syncTimer = 0;
-  track.addEventListener('scroll', () => {
-    clearTimeout(syncTimer);
-    syncTimer = window.setTimeout(syncIndex, 140);
-  });
-}
 
 let fitTimer = 0;
 const resizeObserver = new ResizeObserver(() => {
@@ -417,11 +514,13 @@ function fitCaptions() {
 
 function updateCredit(feed) {
   const total = Number(feed.accountPosts) || 0;
+  const walking = feed.walking === true;
+
+  creditWalking.hidden = !walking;
+  creditDone.hidden = walking;
+  creditWalkingCount.textContent = posts.length.toLocaleString('en-US');
   creditCount.textContent = posts.length.toLocaleString('en-US');
-  if (total && total > posts.length) {
-    creditTotalWrap.hidden = false;
-    creditTotal.textContent = total.toLocaleString('en-US');
-  } else if (total && total === posts.length) {
+  if (total && total >= posts.length) {
     creditTotalWrap.hidden = false;
     creditTotal.textContent = total.toLocaleString('en-US');
   } else {
@@ -447,9 +546,9 @@ function updateCredit(feed) {
     creditNote.textContent = feed.stale
       ? `The school page could not be read. This is the copy from ${creditRead.textContent}.`
       : `This copy is from ${creditRead.textContent}.`;
-  } else if (feed.complete === false) {
-    creditNote.hidden = false;
-    creditNote.textContent = 'Reading older posts is not finished yet. The next check carries on from here.';
+  } else if (walking) {
+    creditNote.hidden = true;
+    creditNote.textContent = '';
   } else if (!feed.limited && total > posts.length) {
     // The school's own page stops before the account's oldest posts. Say so,
     // instead of suggesting the rest do not exist.
@@ -464,6 +563,7 @@ function updateCredit(feed) {
 function render(feed) {
   feedState = feed;
   posts = Array.isArray(feed.posts) ? feed.posts : [];
+  cancelGlide();
   clearWindow();
 
   if (!posts.length) {
@@ -478,6 +578,7 @@ function render(feed) {
   measure();
   setSpace();
   index = 0;
+  gestureStart = 0;
   track.scrollTop = 0;
   renderWindow();
   credit.hidden = false;
@@ -485,8 +586,9 @@ function render(feed) {
 }
 
 async function loadFeed() {
-  // The data file is a static asset: one load, cached at the edge, compressed.
-  const urls = ['./data/posts.json', '/api/posts.json'];
+  // The Worker merges the deployed copy, the copy the daily job pushes to the
+  // repo, and its own stored copy. The static file is the fallback.
+  const urls = ['/api/posts.json', './data/posts.json'];
   for (const url of urls) {
     try {
       const response = await fetch(url, { headers: { accept: 'application/json' } });
