@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 168,
+  "count": 180,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:09:36.038Z",
+  "readAt": "2026-12-10T05:09:49.190Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 15,
-    "offset": 168,
+    "page": 16,
+    "offset": 180,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -4345,6 +4345,318 @@
           "width": 640,
           "height": 427,
           "bytes": 59547
+        }
+      ]
+    },
+    {
+      "id": "18069256424240491",
+      "permalink": "https://www.instagram.com/p/DVZaFmykQQ-/",
+      "postedAt": 1772486576000,
+      "caption": "The Alpine Ski Championships kicked off on Burke Mountain today with the GS and wraps up with the slalom event tomorrow.",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/18069256424240491-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 133059,
+      "srcset": [
+        {
+          "src": "/img/18069256424240491-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 133059
+        },
+        {
+          "src": "/img/18069256424240491-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 55655
+        }
+      ]
+    },
+    {
+      "id": "18033369386785340",
+      "permalink": "https://www.instagram.com/p/DVYhB8QDpDS/",
+      "postedAt": 1772456663000,
+      "caption": "HILLTOPPER PLAYOFF BASKETBALL\n\nThe #10 St. Johnsbury Academy Boys Basketball team will make the trip to play #7 Burr & Burton for an opening round playoff contest. Tip-off is scheduled for 7:00 PM.\n\nFor those unable to make the trip to Manchester, the game will be streaming on Northeast Sports Network",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18033369386785340-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 136691,
+      "srcset": [
+        {
+          "src": "/img/18033369386785340-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 136691
+        },
+        {
+          "src": "/img/18033369386785340-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 58521
+        }
+      ]
+    },
+    {
+      "id": "18067846091645193",
+      "permalink": "https://www.instagram.com/p/DVW9605kulq/",
+      "postedAt": 1772404700000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18067846091645193-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 153954,
+      "srcset": [
+        {
+          "src": "/img/18067846091645193-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 153954
+        },
+        {
+          "src": "/img/18067846091645193-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 74758
+        }
+      ]
+    },
+    {
+      "id": "17960654847049837",
+      "permalink": "https://www.instagram.com/p/DVWWcNXkx3t/",
+      "postedAt": 1772384002000,
+      "caption": "SEMIFINALS AT PATRICK\n\nThe #3 SJA Girls Basketball team travels to UVM`s Patrick Gym to play #2 Rutland HS Monday, March 2 at 6:00 PM. Tickets should be purchased in advance through the UVM Ticket Office: http://bit.ly/4cgAYbL\n\nThe game will be streamed live on the NFHS Network for those unable to attend in person.\n\nGo Hilltoppers!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17960654847049837-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 113113,
+      "srcset": [
+        {
+          "src": "/img/17960654847049837-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 113113
+        },
+        {
+          "src": "/img/17960654847049837-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 48431
+        }
+      ]
+    },
+    {
+      "id": "18059215322375989",
+      "permalink": "https://www.instagram.com/p/DVRDTUPjqbL/",
+      "postedAt": 1772206195000,
+      "caption": "Hilltopper Basketball - Playoff Edition\n\nThe #3 SJA Girls Basketball team hosts #6 Essex tonight in Alumni Gym. Tipoff is scheduled for 7:00 PM.\n\nThe game will be streaming live on Northeast Sports Network",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18059215322375989-940.jpg",
+      "width": 940,
+      "height": 788,
+      "bytes": 92754,
+      "srcset": [
+        {
+          "src": "/img/18059215322375989-940.jpg",
+          "width": 940,
+          "height": 788,
+          "bytes": 92754
+        },
+        {
+          "src": "/img/18059215322375989-640.jpg",
+          "width": 640,
+          "height": 537,
+          "bytes": 53108
+        }
+      ]
+    },
+    {
+      "id": "18359765689207154",
+      "permalink": "https://www.instagram.com/p/DVOtnKTkhEd/",
+      "postedAt": 1772127714000,
+      "caption": "Last week, during practice, the Gymnastics Team did a funny, short cheer for the Competitive Cheer Team. The Cheer Team returned the favor by showing the gymnasts some of their stunts.",
+      "type": "carousel",
+      "carousel": 5,
+      "image": "/img/18359765689207154-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 264627,
+      "srcset": [
+        {
+          "src": "/img/18359765689207154-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 264627
+        },
+        {
+          "src": "/img/18359765689207154-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 100748
+        }
+      ]
+    },
+    {
+      "id": "17881876695465905",
+      "permalink": "https://www.instagram.com/p/DVJ1BbQEpCl/",
+      "postedAt": 1771963827000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17881876695465905-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 174493,
+      "srcset": [
+        {
+          "src": "/img/17881876695465905-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 174493
+        },
+        {
+          "src": "/img/17881876695465905-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 87927
+        }
+      ]
+    },
+    {
+      "id": "18087781067154007",
+      "permalink": "https://www.instagram.com/p/DVJyGXwEurF/",
+      "postedAt": 1771962295000,
+      "caption": "Last week, we held a day-long, campus-wide Rock, Paper, Scissors contest. Each time a student won, they earned more beads until a winner was declared on the Fuller stage after school. Congratulations, Levi!",
+      "type": "carousel",
+      "carousel": 10,
+      "image": "/img/18087781067154007-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 72959,
+      "srcset": [
+        {
+          "src": "/img/18087781067154007-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 72959
+        },
+        {
+          "src": "/img/18087781067154007-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 29056
+        }
+      ]
+    },
+    {
+      "id": "18085918025152473",
+      "permalink": "https://www.instagram.com/p/DVG-fqWkntB/",
+      "postedAt": 1771868131000,
+      "caption": "Senior Lydia Ruggles secured her 3rd consecutive All-Around State Title, an SJA record, Saturday night at the Vermont Gymnastics Championships. She is only the second gymnast in the state to achieve this. Lydia closed the night with a breathtaking floor routine, setting a new state record and earning a PR, with a 9.9 on that event. Hannah Wood took 3rd All-Around, Kinley Remick finished 4th All-Around, Peyton Thompson placed 7th All-Around, and Malia Ignjatovic rounded out this elite group in 8th place All-Around.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18085918025152473-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 120459,
+      "srcset": [
+        {
+          "src": "/img/18085918025152473-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 120459
+        },
+        {
+          "src": "/img/18085918025152473-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 49837
+        }
+      ]
+    },
+    {
+      "id": "18023713685796493",
+      "permalink": "https://www.instagram.com/p/DVC6zYiDXIF/",
+      "postedAt": 1771731995000,
+      "caption": "State Champs!!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18023713685796493-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 153369,
+      "srcset": [
+        {
+          "src": "/img/18023713685796493-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 153369
+        },
+        {
+          "src": "/img/18023713685796493-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 61254
+        }
+      ]
+    },
+    {
+      "id": "17852111928627932",
+      "permalink": "https://www.instagram.com/p/DVCmGv3D9l9/",
+      "postedAt": 1771721221000,
+      "caption": "What a night for gymnastics. Go Hilltoppers!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17852111928627932-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 104363,
+      "srcset": [
+        {
+          "src": "/img/17852111928627932-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 104363
+        },
+        {
+          "src": "/img/17852111928627932-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 44911
+        }
+      ]
+    },
+    {
+      "id": "18093596050993589",
+      "permalink": "https://www.instagram.com/p/DVB1dRUkj0q/",
+      "postedAt": 1771695620000,
+      "caption": "Good luck to the Gymnastics team as they compete in the state championships today. This year`s championship is hosted by SJA and will take place in the field house. Warm-ups and introductions will begin around 6:00, and the competition will begin at 6:30. Go Hilltoppers!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18093596050993589-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 106172,
+      "srcset": [
+        {
+          "src": "/img/18093596050993589-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 106172
+        },
+        {
+          "src": "/img/18093596050993589-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 44922
         }
       ]
     }
