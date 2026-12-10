@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 396,
+  "count": 408,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:15:02.395Z",
+  "readAt": "2026-12-10T05:15:06.662Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 34,
-    "offset": 396,
+    "page": 35,
+    "offset": 408,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -10165,6 +10165,318 @@
           "width": 640,
           "height": 426,
           "bytes": 61461
+        }
+      ]
+    },
+    {
+      "id": "18050470814211561",
+      "permalink": "https://www.instagram.com/p/DHMUUOCOdXQ/",
+      "postedAt": 1741982572000,
+      "caption": "We were thrilled to welcome prospective day students from the Class of 2029 to campus today for our 9th Grade Experience event.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18050470814211561-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 161671,
+      "srcset": [
+        {
+          "src": "/img/18050470814211561-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 161671
+        },
+        {
+          "src": "/img/18050470814211561-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 66725
+        }
+      ]
+    },
+    {
+      "id": "18060061684856703",
+      "permalink": "https://www.instagram.com/p/DHMGXYFvhZi/",
+      "postedAt": 1741975265000,
+      "caption": "",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18060061684856703-1080.jpg",
+      "width": 1080,
+      "height": 834,
+      "bytes": 29906,
+      "srcset": [
+        {
+          "src": "/img/18060061684856703-1080.jpg",
+          "width": 1080,
+          "height": 834,
+          "bytes": 29906
+        },
+        {
+          "src": "/img/18060061684856703-640.jpg",
+          "width": 640,
+          "height": 494,
+          "bytes": 14304
+        }
+      ]
+    },
+    {
+      "id": "17933055846008251",
+      "permalink": "https://www.instagram.com/p/DHJpbVuKQE6/",
+      "postedAt": 1741892978000,
+      "caption": "Mr. Deming`s Auto students have several projects in progress, including the construction of an electric kit car.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17933055846008251-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 119330,
+      "srcset": [
+        {
+          "src": "/img/17933055846008251-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 119330
+        },
+        {
+          "src": "/img/17933055846008251-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 53704
+        }
+      ]
+    },
+    {
+      "id": "18058709750099218",
+      "permalink": "https://www.instagram.com/p/DHGwYInpIvG/",
+      "postedAt": 1741795958000,
+      "caption": "Only 3 spots left for SJA Adult Education`s `Introduction to Welding For Women` course! You can go to www.stjacademy.org/adult-education/welding-for-women/ to learn more and register.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18058709750099218-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 124450,
+      "srcset": [
+        {
+          "src": "/img/18058709750099218-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 124450
+        },
+        {
+          "src": "/img/18058709750099218-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 56325
+        }
+      ]
+    },
+    {
+      "id": "17959576076880784",
+      "permalink": "https://www.instagram.com/p/DHByVbLN4mA/",
+      "postedAt": 1741629212000,
+      "caption": "Blue Mountain Union High School students visited the Electricity classroom recently to learn more about SJA`s Electricity program.",
+      "type": "carousel",
+      "carousel": 6,
+      "image": "/img/17959576076880784-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 190784,
+      "srcset": [
+        {
+          "src": "/img/17959576076880784-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 190784
+        },
+        {
+          "src": "/img/17959576076880784-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 77395
+        }
+      ]
+    },
+    {
+      "id": "18111990079462881",
+      "permalink": "https://www.instagram.com/p/DG8AZn_tZzi/",
+      "postedAt": 1741435259000,
+      "caption": "Hilltopper Playoff Basketball\n\nThis afternoon at 1:30 p.m. the #1 St. Johnsbury Academy Hilltoppers (19-1) host the #8 BFA-St. Albans Comets (10-11) in the VPA Division 1 Girls Basketball Quarterfinals. Tipoff is scheduled for 1:30 p.m. on @nsnsports (NSN Sports).\n\nSJA would like to recognize the following sponsors for their support of our students and programs @wearenfp (NFP - An Aon Comp) @passumpsicbank (Passumpsic Bank), and Pierce Electric (Pierce Electric and Construction)",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/18111990079462881-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 144209,
+      "srcset": [
+        {
+          "src": "/img/18111990079462881-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 144209
+        },
+        {
+          "src": "/img/18111990079462881-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 61461
+        }
+      ]
+    },
+    {
+      "id": "17926047693031977",
+      "permalink": "https://www.instagram.com/p/DG6HoFqtA2Q/",
+      "postedAt": 1741371939000,
+      "caption": "Members of the Gymnastics team presented their state runner-up trophy to Mr. Lenzeni this morning in Chapel.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17926047693031977-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 84857,
+      "srcset": [
+        {
+          "src": "/img/17926047693031977-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 84857
+        },
+        {
+          "src": "/img/17926047693031977-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 36491
+        }
+      ]
+    },
+    {
+      "id": "18059588714047512",
+      "permalink": "https://www.instagram.com/p/DG3DEC3CiA1/",
+      "postedAt": 1741268885000,
+      "caption": "Good luck to Marcus Burns as he competes in the semi-final round of the Vermont Poetry Out Loud event in Barre this morning. We`ll post updates from Mrs. Mackenzie later this morning.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18059588714047512-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 77209,
+      "srcset": [
+        {
+          "src": "/img/18059588714047512-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 77209
+        },
+        {
+          "src": "/img/18059588714047512-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 29769
+        }
+      ]
+    },
+    {
+      "id": "18108235006477409",
+      "permalink": "https://www.instagram.com/p/DG1KdRlPZjr/",
+      "postedAt": 1741205652000,
+      "caption": "Congratulations to Henry Semp (1st alternate), Andrew Gorman, and Colton Evans, who will be part of Team Vermont competing at the Eastern High School Championships at Mittersill from March 7 to 9.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18108235006477409-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 167948,
+      "srcset": [
+        {
+          "src": "/img/18108235006477409-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 167948
+        },
+        {
+          "src": "/img/18108235006477409-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 68526
+        }
+      ]
+    },
+    {
+      "id": "18093037120531794",
+      "permalink": "https://www.instagram.com/p/DGx5UegtpQ6/",
+      "postedAt": 1741096003000,
+      "caption": "Congratulations to Senior Mary Lopes on her 6th-place finish at the 2025 coed VT State Wrestling Championships. Mary will compete this weekend in the Girls-Only New England Championships in Providence, RI. Good luck!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18093037120531794-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 105906,
+      "srcset": [
+        {
+          "src": "/img/18093037120531794-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 105906
+        },
+        {
+          "src": "/img/18093037120531794-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 48128
+        }
+      ]
+    },
+    {
+      "id": "17846567796406032",
+      "permalink": "https://www.instagram.com/p/DGwhhgChmbb/",
+      "postedAt": 1741049973000,
+      "caption": "Congratulations to Senior Andrew Gorman, who captured the individual Giant Slalom title today at Burke on the first day of the Vermont State Championships. The Hilltoppers also lead the team competition entering tomorrow`s Slalom event. Zane Faherty (6th), Zack Alamuddin (7th), and Henry Semp (8th) also cracked the top ten, and teammate Colton Evans finished in 11th place.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17846567796406032-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 124109,
+      "srcset": [
+        {
+          "src": "/img/17846567796406032-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 124109
+        },
+        {
+          "src": "/img/17846567796406032-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 49551
+        }
+      ]
+    },
+    {
+      "id": "18052859765157592",
+      "permalink": "https://www.instagram.com/p/DGqxn0hy5on/",
+      "postedAt": 1740857086000,
+      "caption": "Congratulations to Senior Rex Hauser on becoming the 18th Hilltopper to reach 1,000 career points. Rex scored the final basket in last night`s 66-61 playoff win over MMU to reach the milestone. Rex and the #3 Hilltoppers now head to UVM to face #2 Rice on Monday night at 6:00 PM.",
+      "type": "carousel",
+      "carousel": 3,
+      "image": "/img/18052859765157592-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 108546,
+      "srcset": [
+        {
+          "src": "/img/18052859765157592-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 108546
+        },
+        {
+          "src": "/img/18052859765157592-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 48175
         }
       ]
     }
