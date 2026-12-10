@@ -62,13 +62,6 @@ function attribute(tag, name) {
   return match ? decodeEntities(match[1]) : '';
 }
 
-function sliceBetween(html, startNeedle, endNeedle) {
-  const start = html.indexOf(startNeedle);
-  if (start === -1) return '';
-  const end = endNeedle ? html.indexOf(endNeedle, start) : -1;
-  return end === -1 ? html.slice(start) : html.slice(start, end);
-}
-
 // Sizes shipped by the plugin: {d,150,320,640}. On this page all four keys hold
 // the same full-resolution URL, so "largest" means "the only one".
 function srcSetFrom(tag) {
@@ -91,10 +84,10 @@ export function largestImage(sizes) {
   return list[0]?.url || '';
 }
 
-export function parseInstagram(html) {
-  const region = sliceBetween(html, 'id="sbi_images"', 'id="sbi_load"') ||
-    sliceBetween(html, 'id="sbi_images"');
-  const items = region.split('<div class="sbi_item ').slice(1);
+// Works on a whole page and on one "Load more" fragment: both carry the same
+// <div class="sbi_item ..."> markup, with no outer wrapper needed.
+export function parseInstagramItems(html) {
+  const items = String(html || '').split('<div class="sbi_item ').slice(1);
 
   const posts = [];
   for (const item of items) {
@@ -154,6 +147,42 @@ export function parseInstagram(html) {
 
   posts.sort((a, b) => b.postedAt - a.postedAt);
   return posts;
+}
+
+export function parseInstagram(html) {
+  return parseInstagramItems(html);
+}
+
+// Everything needed to ask the plugin for the next page of posts, read from the
+// feed's own attributes on the page.
+export function parseFeedMeta(html) {
+  const start = html.indexOf('id="sb_instagram"');
+  const tag = start === -1 ? '' : html.slice(start, html.indexOf('>', start) + 1);
+  const attribute = (name) => {
+    const match = tag.match(new RegExp(name + '="([^"]*)"', 'i'));
+    return match ? decodeEntities(match[1]) : '';
+  };
+  const ajax = html.match(/var sbiajaxurl = "([^"]+)"/);
+  return {
+    nonce: attribute('data-locatornonce'),
+    postId: attribute('data-postid'),
+    feedId: attribute('data-feedid') || '*1',
+    atts: attribute('data-shortcode-atts') || '{"feed":"1"}',
+    ajaxUrl: ajax ? decodeEntities(ajax[1]) : 'https://stjacademy.org/wp-admin/admin-ajax.php',
+  };
+}
+
+// A "Load more" answer: the next posts as an HTML fragment, and whether the
+// plugin says there are more after them.
+export function parseLoadMore(payload) {
+  const data = payload?.data && typeof payload.data === 'object' ? payload.data : null;
+  if (!data) return { html: '', posts: [], shouldPaginate: false };
+  const html = typeof data.html === 'string' ? data.html : '';
+  return {
+    html,
+    posts: parseInstagramItems(html),
+    shouldPaginate: Boolean(data.feedStatus?.shouldPaginate),
+  };
 }
 
 export function parseFacebook(html) {
