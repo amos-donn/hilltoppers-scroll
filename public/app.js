@@ -9,10 +9,15 @@ import {
 
 const deck = document.getElementById('deck');
 const track = document.getElementById('track');
+const space = document.getElementById('space');
+const status = document.getElementById('status');
 const credit = document.getElementById('credit');
 const creditCount = document.getElementById('credit-count');
+const creditTotal = document.getElementById('credit-total');
+const creditTotalWrap = document.getElementById('credit-total-wrap');
 const creditRead = document.getElementById('credit-read');
 const creditNote = document.getElementById('credit-note');
+const creditLimit = document.getElementById('credit-limit');
 const refreshButton = document.getElementById('refresh');
 
 const dateFormat = new Intl.DateTimeFormat('en-US', {
@@ -28,10 +33,18 @@ const readFormat = new Intl.DateTimeFormat('en-US', {
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+// Every post in the data file, newest first. Only the ones near the screen are
+// in the page at any moment: a few thousand posts would be slow to build and
+// heavy to hold.
 let posts = [];
 let height = 0;
 let index = 0;
 let feedState = null;
+
+// How many posts to keep on each side of the one in view. A flick lands on the
+// next post before the one after it is built, so a small window is enough.
+const WINDOW = 3;
+const rendered = new Map();
 
 // One gesture, one post. `locked` holds a gesture that is still arriving (wheel
 // momentum, repeated swipes) so it cannot carry into a second post.
@@ -39,36 +52,27 @@ const gesture = { locked: false, lastStepAt: 0 };
 let releaseTimer = 0;
 
 function measure() {
-  // Fractional heights on purpose: a whole-screen deck is often 582.75 px tall,
-  // and rounding each offset would drift by a pixel per post.
-  height = track.getBoundingClientRect().height || window.innerHeight;
-  const deckHeight = deck.getBoundingClientRect().height || window.innerHeight;
-  deck.style.setProperty('--deck-h', `${deckHeight}px`);
+  // One post is exactly one screen of the scroller, not the whole deck: the
+  // credit strip below the track takes its own height, and a post must never
+  // slide under it. Fractional heights on purpose: a screen is often 582.75 px
+  // tall, and rounding each offset would drift by a pixel per post.
+  height = track.clientHeight || window.innerHeight;
+  deck.style.setProperty('--deck-h', `${height}px`);
 }
 
-// The neighbour photos are fetched before the gesture lands, so a flick never
-// ends on an empty frame.
-const preloaded = new Set();
-function preload(position) {
-  if (position < 0 || position >= posts.length) return;
-  const post = posts[position];
-  const src = typeof post?.image === 'string' ? post.image : post?.image?.src;
-  if (!src || preloaded.has(src)) return;
-  preloaded.add(src);
-  const img = new Image();
-  img.src = src;
+function setSpace() {
+  space.style.height = `${posts.length * height}px`;
 }
 
 function goTo(next, smooth = true) {
   if (!posts.length) return;
   index = clampIndex(next, posts.length);
   measure();
+  renderWindow();
   track.scrollTo({
     top: offsetFor(index, height),
     behavior: smooth && !reducedMotion ? 'smooth' : 'auto',
   });
-  preload(index + 1);
-  preload(index - 1);
 }
 
 function step(direction, smooth = true) {
@@ -209,6 +213,7 @@ document.addEventListener('keydown', (event) => {
 function syncIndex() {
   if (!height) return;
   index = indexFromOffset(track.scrollTop, height, posts.length);
+  renderWindow();
 }
 
 if ('onscrollend' in window) {
@@ -225,7 +230,9 @@ let fitTimer = 0;
 const resizeObserver = new ResizeObserver(() => {
   const before = height;
   measure();
-  if (before !== height) {
+  if (before !== height && posts.length) {
+    setSpace();
+    placeRendered();
     goTo(index, false);
     clearTimeout(fitTimer);
     fitTimer = window.setTimeout(fitCaptions, 150);
@@ -235,10 +242,6 @@ resizeObserver.observe(deck);
 // The credit strip appears after the first render and takes height from the
 // track, so the caption fit has to run again when the track changes size.
 resizeObserver.observe(track);
-
-function formatCaption(text) {
-  return text;
-}
 
 function buildPost(post, position) {
   const article = document.createElement('article');
@@ -270,9 +273,8 @@ function buildPost(post, position) {
       img.width = photo.width;
       img.height = photo.height;
     }
-    img.loading = position === 0 ? 'eager' : 'lazy';
+    img.loading = 'lazy';
     img.decoding = 'async';
-    if (position === 0) img.fetchPriority = 'high';
     media.appendChild(img);
     article.appendChild(media);
   }
@@ -283,7 +285,7 @@ function buildPost(post, position) {
   if (post.caption) {
     const caption = document.createElement('p');
     caption.className = 'post__caption';
-    caption.textContent = formatCaption(post.caption);
+    caption.textContent = post.caption;
     band.appendChild(caption);
 
     const more = document.createElement('button');
@@ -335,6 +337,49 @@ function buildPost(post, position) {
   return article;
 }
 
+function placeRendered() {
+  for (const [position, article] of rendered) {
+    article.style.top = `${offsetFor(position, height)}px`;
+  }
+}
+
+// Put the posts around `index` in the page and take the far ones out. Photos
+// that scroll back into view are the same files, so the browser serves them
+// from its cache and no photo is fetched again.
+function renderWindow(force = false) {
+  if (!posts.length) return;
+  const start = Math.max(0, index - WINDOW);
+  const end = Math.min(posts.length - 1, index + WINDOW);
+
+  for (const [position, article] of rendered) {
+    if (position < start || position > end) {
+      article.remove();
+      rendered.delete(position);
+    }
+  }
+
+  const added = [];
+  for (let position = start; position <= end; position += 1) {
+    if (rendered.has(position) && !force) continue;
+    const old = rendered.get(position);
+    if (old) {
+      old.remove();
+      rendered.delete(position);
+    }
+    const article = buildPost(posts[position], position);
+    article.style.top = `${offsetFor(position, height)}px`;
+    track.appendChild(article);
+    rendered.set(position, article);
+    added.push(article);
+  }
+  if (added.length) fitCaptions();
+}
+
+function clearWindow() {
+  for (const article of rendered.values()) article.remove();
+  rendered.clear();
+}
+
 // A wide photo on a tall screen leaves real paper below it. Rather than leave it
 // empty, the caption takes as many lines as the screen has room for, and the
 // "Read the full caption" control appears only when the text is still cut.
@@ -342,7 +387,7 @@ function buildPost(post, position) {
 // The line count is worked out from the photo's own shape and the band's budget,
 // not from a measure-and-grow loop, so it lands the same way on every load.
 function fitCaptions() {
-  for (const article of track.querySelectorAll('.post')) {
+  for (const article of rendered.values()) {
     const caption = article.querySelector('.post__caption');
     const more = article.querySelector('.post__more');
     const band = article.querySelector('.post__band');
@@ -370,38 +415,30 @@ function fitCaptions() {
   }
 }
 
-function render(feed) {
-  feedState = feed;
-  posts = Array.isArray(feed.posts) ? feed.posts : [];
-  track.textContent = '';
-
-  if (!posts.length) {
-    const empty = document.createElement('p');
-    empty.className = 'status';
-    empty.textContent = 'No posts to show right now.';
-    track.appendChild(empty);
-    credit.hidden = true;
-    return;
+function updateCredit(feed) {
+  const total = Number(feed.accountPosts) || 0;
+  creditCount.textContent = posts.length.toLocaleString('en-US');
+  if (total && total > posts.length) {
+    creditTotalWrap.hidden = false;
+    creditTotal.textContent = total.toLocaleString('en-US');
+  } else if (total && total === posts.length) {
+    creditTotalWrap.hidden = false;
+    creditTotal.textContent = total.toLocaleString('en-US');
+  } else {
+    creditTotalWrap.hidden = true;
   }
 
-  const fragment = document.createDocumentFragment();
-  posts.forEach((post, position) => fragment.appendChild(buildPost(post, position)));
-  track.appendChild(fragment);
-
-  measure();
-  index = 0;
-  track.scrollTop = 0;
-  goTo(0, false);
-  fitCaptions();
-
-  credit.hidden = false;
-  creditCount.textContent = String(posts.length);
   if (feed.readAt) {
     creditRead.dateTime = feed.readAt;
     creditRead.textContent = readFormat.format(new Date(feed.readAt));
   } else {
     creditRead.textContent = 'unknown';
   }
+
+  creditLimit.hidden = !feed.limited;
+  creditLimit.textContent = feed.limited
+    ? `Showing the newest ${Number(feed.ceiling || posts.length).toLocaleString('en-US')} posts.`
+    : '';
 
   const readAt = feed.readAt ? new Date(feed.readAt).getTime() : 0;
   const old = readAt && Date.now() - readAt > 36 * 60 * 60 * 1000;
@@ -410,14 +447,46 @@ function render(feed) {
     creditNote.textContent = feed.stale
       ? `The school page could not be read. This is the copy from ${creditRead.textContent}.`
       : `This copy is from ${creditRead.textContent}.`;
+  } else if (feed.complete === false) {
+    creditNote.hidden = false;
+    creditNote.textContent = 'Reading older posts is not finished yet. The next check carries on from here.';
+  } else if (!feed.limited && total > posts.length) {
+    // The school's own page stops before the account's oldest posts. Say so,
+    // instead of suggesting the rest do not exist.
+    creditNote.hidden = false;
+    creditNote.textContent = 'The school page lists no older posts.';
   } else {
     creditNote.hidden = true;
     creditNote.textContent = '';
   }
 }
 
+function render(feed) {
+  feedState = feed;
+  posts = Array.isArray(feed.posts) ? feed.posts : [];
+  clearWindow();
+
+  if (!posts.length) {
+    status.hidden = false;
+    status.textContent = 'No posts to show right now.';
+    space.style.height = '0px';
+    credit.hidden = true;
+    return;
+  }
+  status.hidden = true;
+
+  measure();
+  setSpace();
+  index = 0;
+  track.scrollTop = 0;
+  renderWindow();
+  credit.hidden = false;
+  updateCredit(feed);
+}
+
 async function loadFeed() {
-  const urls = ['/api/posts.json', './data/posts.json'];
+  // The data file is a static asset: one load, cached at the edge, compressed.
+  const urls = ['./data/posts.json', '/api/posts.json'];
   for (const url of urls) {
     try {
       const response = await fetch(url, { headers: { accept: 'application/json' } });
@@ -431,11 +500,8 @@ async function loadFeed() {
       // Try the next copy.
     }
   }
-  track.textContent = '';
-  const failed = document.createElement('p');
-  failed.className = 'status';
-  failed.textContent = 'The posts could not be loaded.';
-  track.appendChild(failed);
+  status.hidden = false;
+  status.textContent = 'The posts could not be loaded.';
   credit.hidden = true;
 }
 
