@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 132,
+  "count": 144,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:08:57.751Z",
+  "readAt": "2026-12-10T05:09:11.171Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 12,
-    "offset": 132,
+    "page": 13,
+    "offset": 144,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -3433,6 +3433,312 @@
           "width": 640,
           "height": 426,
           "bytes": 55785
+        }
+      ]
+    },
+    {
+      "id": "18128659660573218",
+      "permalink": "https://www.instagram.com/p/DXuieLFD_zn/",
+      "postedAt": 1777490583000,
+      "caption": "As part of her Capstone project on how fundraising works and supports nonprofit organizations, senior Daryna Rakhimi (white shirt) held a bake sale this afternoon on the steps of the library.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18128659660573218-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 131949,
+      "srcset": [
+        {
+          "src": "/img/18128659660573218-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 131949
+        },
+        {
+          "src": "/img/18128659660573218-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 54716
+        }
+      ]
+    },
+    {
+      "id": "17858441355634267",
+      "permalink": "https://www.instagram.com/p/DXudH9ZDKLG/",
+      "postedAt": 1777487779000,
+      "caption": "Members of the robotics team presented the Rising All-Star Award trophy they earned to Dr. Howell during Chapel this week. This is the second year in a row the team has won the award, reflecting its strong growth and trajectory.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17858441355634267-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 96862,
+      "srcset": [
+        {
+          "src": "/img/17858441355634267-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 96862
+        },
+        {
+          "src": "/img/17858441355634267-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 39484
+        }
+      ]
+    },
+    {
+      "id": "18115930450861049",
+      "permalink": "https://www.instagram.com/p/DXr18oYES71/",
+      "postedAt": 1777400159000,
+      "caption": "Time for the baby grass to grow.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18115930450861049-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 220932,
+      "srcset": [
+        {
+          "src": "/img/18115930450861049-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 220932
+        },
+        {
+          "src": "/img/18115930450861049-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 75739
+        }
+      ]
+    },
+    {
+      "id": "17902747023422484",
+      "permalink": "https://www.instagram.com/p/DXeY_CVku0s/",
+      "postedAt": 1776948739000,
+      "caption": "The results of the 2026 National Latin Exam are in, and special commendation goes to sophomore Ignacio Montague, who earned a cum laude certificate, and senior Mylo Robertson, who received magna cum laude honors on the Advanced Prose exam.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17902747023422484-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 127663,
+      "srcset": [
+        {
+          "src": "/img/17902747023422484-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 127663
+        },
+        {
+          "src": "/img/17902747023422484-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 50917
+        }
+      ]
+    },
+    {
+      "id": "17943460983175574",
+      "permalink": "https://www.instagram.com/p/DXcV2dUkltb/",
+      "postedAt": 1776879986000,
+      "caption": "Ava Weaver, Penelope Mitchell, Kyra Dwyer, Isabella Cookson, Jeremiah Watson, Caleb Dimick, Teagan Healy, and chaperones Mr. Weiss and Mrs. Scavitto attended the We the People National Finals in Washington, D.C. last week. We`ll share more about the trip soon.",
+      "type": "carousel",
+      "carousel": 5,
+      "image": "/img/17943460983175574-1080.jpg",
+      "width": 1080,
+      "height": 566,
+      "bytes": 103534,
+      "srcset": [
+        {
+          "src": "/img/17943460983175574-1080.jpg",
+          "width": 1080,
+          "height": 566,
+          "bytes": 103534
+        },
+        {
+          "src": "/img/17943460983175574-640.jpg",
+          "width": 640,
+          "height": 335,
+          "bytes": 43292
+        }
+      ]
+    },
+    {
+      "id": "18075645239642420",
+      "permalink": "https://www.instagram.com/reel/DXPa1yvkdxk/",
+      "postedAt": 1776446664000,
+      "caption": "Mr. Rowe and the jazz band practiced outside today, much to the delight of the students on Stowe Green enjoying the sunshine on the last day of classes before break. #stjacademy",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18075645239642420-640.jpg",
+      "width": 640,
+      "height": 360,
+      "bytes": 41151,
+      "srcset": [
+        {
+          "src": "/img/18075645239642420-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 41151
+        }
+      ]
+    },
+    {
+      "id": "18080834273110826",
+      "permalink": "https://www.instagram.com/p/DXPHU7bmqwt/",
+      "postedAt": 1776436164000,
+      "caption": "The Science Olympiad team delivered an outstanding performance at the Vermont State Championships on Sunday. Every SJA competitor placed in the top three, with the team earning medals in nearly every event entered. Multiple gold medals—across events including Anatomy and Physiology, Disease Detectives, Chem Lab, Boomilever, and Bungee Drop—powered the Academy to an impressive second-place overall finish.\n\nAttending the event were Michael Chirkov `27, Aleksey Strokanov `27, Aaliyah Roberts `28, Una McKinnon `27, Effie Dunn `27, Jerry Kim `28, and Paulie Yin `27.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18080834273110826-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 195894,
+      "srcset": [
+        {
+          "src": "/img/18080834273110826-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 195894
+        },
+        {
+          "src": "/img/18080834273110826-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 66481
+        }
+      ]
+    },
+    {
+      "id": "18093355115272796",
+      "permalink": "https://www.instagram.com/p/DXKhOA9D1i6/",
+      "postedAt": 1776282197000,
+      "caption": "Mr. Eckhardt and his students took their class outside to view a number of campus memorials and markers.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18093355115272796-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 452160,
+      "srcset": [
+        {
+          "src": "/img/18093355115272796-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 452160
+        },
+        {
+          "src": "/img/18093355115272796-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 162170
+        }
+      ]
+    },
+    {
+      "id": "18055072550709212",
+      "permalink": "https://www.instagram.com/p/DW9KqjkEgw8/",
+      "postedAt": 1775833935000,
+      "caption": "Members of the National Honor Society’s Social Justice and Engagement Committee held a community dinner last week. The group served more than 45 community members and raised money for NECKA to support its efforts to improve food access in the NEK.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18055072550709212-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 104739,
+      "srcset": [
+        {
+          "src": "/img/18055072550709212-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 104739
+        },
+        {
+          "src": "/img/18055072550709212-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 44880
+        }
+      ]
+    },
+    {
+      "id": "18088884719600741",
+      "permalink": "https://www.instagram.com/p/DW7FfD4D4Xu/",
+      "postedAt": 1775764141000,
+      "caption": "Pop tarts were on the menu in Chef B’s class today.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18088884719600741-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 188387,
+      "srcset": [
+        {
+          "src": "/img/18088884719600741-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 188387
+        },
+        {
+          "src": "/img/18088884719600741-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 82613
+        }
+      ]
+    },
+    {
+      "id": "18078430646431711",
+      "permalink": "https://www.instagram.com/p/DW6q1JGEtgg/",
+      "postedAt": 1775750135000,
+      "caption": "Students take advantage of the sunshine to enjoy their lunch outside in the amphitheater.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18078430646431711-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 241545,
+      "srcset": [
+        {
+          "src": "/img/18078430646431711-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 241545
+        },
+        {
+          "src": "/img/18078430646431711-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 85239
+        }
+      ]
+    },
+    {
+      "id": "18373416586163587",
+      "permalink": "https://www.instagram.com/p/DW6i5H5EtBB/",
+      "postedAt": 1775745973000,
+      "caption": "At last weekend`s Scholars` Bowl State Championships, both the JV and Varsity teams finished 3-1 on the day, and both were ranked second in their divisions. These results are the best in recent years. Congratulations to all players: Sophie White `27, Poppy Shattuck `27, Aleksey Strokanov `27, Marcus Burns `26, Jonah Raser `27, Mr. Callanan, Conall Kennedy `29, Phoebe Donn `27, Charlie Peralez `27, and Raine Rashid `27.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18373416586163587-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 150762,
+      "srcset": [
+        {
+          "src": "/img/18373416586163587-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 150762
+        },
+        {
+          "src": "/img/18373416586163587-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 62559
         }
       ]
     }
