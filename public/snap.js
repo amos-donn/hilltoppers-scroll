@@ -16,6 +16,17 @@ export function stepTarget(index, delta, count) {
   return clampIndex(clampIndex(index, count) + direction, count);
 }
 
+// After a gesture, the post to rest on: the one in the direction of travel,
+// never more than one post from where the gesture started. A hard flick and a
+// soft flick land the same place.
+export function settleTarget(startIndex, currentIndex, count) {
+  const start = clampIndex(startIndex, count);
+  const current = clampIndex(currentIndex, count);
+  const moved = current - start;
+  if (Math.abs(moved) <= 1) return current;
+  return clampIndex(start + Math.sign(moved), count);
+}
+
 export function offsetFor(index, height) {
   const h = Number(height);
   if (!Number.isFinite(h) || h <= 0) return 0;
@@ -26,16 +37,6 @@ export function indexFromOffset(offset, height, count) {
   const h = Number(height);
   if (!Number.isFinite(h) || h <= 0) return 0;
   return clampIndex(Math.round(Number(offset || 0) / h), count);
-}
-
-// Gesture gate. A gesture may start a step only when the deck is not locked to
-// a previous gesture and enough time has passed since the last step, so wheel
-// momentum cannot carry into a second post.
-export function acceptsStep(state, now, options = {}) {
-  const hold = options.hold ?? 450;
-  const lastStepAt = state?.lastStepAt || 0;
-  if (state?.locked) return false;
-  return now - lastStepAt >= hold;
 }
 
 // A scroller inside a post (an expanded caption) keeps its own wheel and touch
