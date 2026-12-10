@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 492,
+  "count": 500,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:15:34.521Z",
+  "readAt": "2026-12-10T05:15:38.870Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 42,
-    "offset": 492,
+    "page": 43,
+    "offset": 504,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -12631,6 +12631,214 @@
           "width": 640,
           "height": 1138,
           "bytes": 81504
+        }
+      ]
+    },
+    {
+      "id": "18083446972476469",
+      "permalink": "https://www.instagram.com/p/DBeUoHfuiPe/",
+      "postedAt": 1729701813000,
+      "caption": "SJA Adult Ed will be offering an Introductory Woodworking Course! You can register for this course at stjacademy.org/adult-education",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18083446972476469-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 166995,
+      "srcset": [
+        {
+          "src": "/img/18083446972476469-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 166995
+        },
+        {
+          "src": "/img/18083446972476469-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 73025
+        }
+      ]
+    },
+    {
+      "id": "18105671749442610",
+      "permalink": "https://www.instagram.com/reel/DBbe7zUNtN3/",
+      "postedAt": 1729606582000,
+      "caption": "A perfect way to wrap up The Game!",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18105671749442610-1080.jpg",
+      "width": 1080,
+      "height": 607,
+      "bytes": 142907,
+      "srcset": [
+        {
+          "src": "/img/18105671749442610-1080.jpg",
+          "width": 1080,
+          "height": 607,
+          "bytes": 142907
+        },
+        {
+          "src": "/img/18105671749442610-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 57562
+        }
+      ]
+    },
+    {
+      "id": "18056321581876318",
+      "permalink": "https://www.instagram.com/p/DBZBaUnP-V_/",
+      "postedAt": 1729523966000,
+      "caption": "Even the plants have no idea what to do about this weather! #stjacademy",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18056321581876318-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 209995,
+      "srcset": [
+        {
+          "src": "/img/18056321581876318-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 209995
+        },
+        {
+          "src": "/img/18056321581876318-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 93182
+        }
+      ]
+    },
+    {
+      "id": "17867597325229769",
+      "permalink": "https://www.instagram.com/p/DBTuKI0RPtS/",
+      "postedAt": 1729346100000,
+      "caption": "Thank you to everyone who joined us last night for the parade, which included a working fountain on the senior float (Viva Las Vegas!), the bonfire, and the community pizza party. We`ll see you at The Game at 1:00! Good luck to our volleyball, cross country, and soccer athletes who are also competing today! Go Hilltoppers!!",
+      "type": "carousel",
+      "carousel": 3,
+      "image": "/img/17867597325229769-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 115248,
+      "srcset": [
+        {
+          "src": "/img/17867597325229769-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 115248
+        },
+        {
+          "src": "/img/17867597325229769-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 43675
+        }
+      ]
+    },
+    {
+      "id": "18003125639672511",
+      "permalink": "https://www.instagram.com/p/DBSGi84v54w/",
+      "postedAt": 1729291777000,
+      "caption": "Go Hilltoppers!!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18003125639672511-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 183646,
+      "srcset": [
+        {
+          "src": "/img/18003125639672511-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 183646
+        },
+        {
+          "src": "/img/18003125639672511-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 78922
+        }
+      ]
+    },
+    {
+      "id": "17900297654983277",
+      "permalink": "https://www.instagram.com/p/DBRrPbLPIf4/",
+      "postedAt": 1729277462000,
+      "caption": "Congratulations to our Spirit Squad! From left: Top Toppers Ella Blanchard and Andrew Thornton-Sherman, Spirit Meisters Rex Hauser and Brennan O`Farrell, and Spirit Influencers Sophia Hartje and Ari Leven.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17900297654983277-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 119292,
+      "srcset": [
+        {
+          "src": "/img/17900297654983277-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 119292
+        },
+        {
+          "src": "/img/17900297654983277-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 51728
+        }
+      ]
+    },
+    {
+      "id": "18060919447702019",
+      "permalink": "https://www.instagram.com/reel/DBRe0QkPWFF/",
+      "postedAt": 1729270972000,
+      "caption": "",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18060919447702019-1080.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 88964,
+      "srcset": [
+        {
+          "src": "/img/18060919447702019-1080.jpg",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 88964
+        },
+        {
+          "src": "/img/18060919447702019-640.jpg",
+          "width": 640,
+          "height": 1138,
+          "bytes": 42784
+        }
+      ]
+    },
+    {
+      "id": "18064398088728646",
+      "permalink": "https://www.instagram.com/p/DBRcu3HvXV8/",
+      "postedAt": 1729269855000,
+      "caption": "Time for Pep Chapel!! #stjacademy",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18064398088728646-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 176422,
+      "srcset": [
+        {
+          "src": "/img/18064398088728646-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 176422
+        },
+        {
+          "src": "/img/18064398088728646-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 72841
         }
       ]
     }
