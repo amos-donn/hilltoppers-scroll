@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 420,
+  "count": 432,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:15:10.796Z",
+  "readAt": "2026-12-10T05:15:14.655Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 36,
-    "offset": 420,
+    "page": 37,
+    "offset": 432,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -10789,6 +10789,318 @@
           "width": 640,
           "height": 480,
           "bytes": 54514
+        }
+      ]
+    },
+    {
+      "id": "18039606173134025",
+      "permalink": "https://www.instagram.com/p/DGDyakZvy4v/",
+      "postedAt": 1739548879000,
+      "caption": "Congratulations to senior Emmett Johnson on his selection as Gatorade`s 2024-2025 Boys Cross Country Player of the Year. Emmett won the DI individual crown this fall and is the third Hilltopper boy to be recognized, joining Evan Thornton-Sherman (2021-22) and Kyle Powers (2007-08). Hannah Rowe won the award in 2008-09 and 2009-10.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18039606173134025-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 111203,
+      "srcset": [
+        {
+          "src": "/img/18039606173134025-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 111203
+        },
+        {
+          "src": "/img/18039606173134025-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 52483
+        }
+      ]
+    },
+    {
+      "id": "18058577822000502",
+      "permalink": "https://www.instagram.com/p/DGAnCTKMX_S/",
+      "postedAt": 1739442250000,
+      "caption": "UPDATED:  Due to the ongoing inclement weather expected, all athletic practices and extracurricular activities for today, 2/13/25, have been canceled.\n\nDue to the inclement weather, St. Johnsbury Academy will be closed today, Thursday, February 13, 2025.\n\nWe will communicate about the plans for athletics and extracurriculars later in the day.\n\nStay safe and stay warm!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18058577822000502-1080.jpg",
+      "width": 1080,
+      "height": 567,
+      "bytes": 54776,
+      "srcset": [
+        {
+          "src": "/img/18058577822000502-1080.jpg",
+          "width": 1080,
+          "height": 567,
+          "bytes": 54776
+        },
+        {
+          "src": "/img/18058577822000502-640.jpg",
+          "width": 640,
+          "height": 336,
+          "bytes": 26541
+        }
+      ]
+    },
+    {
+      "id": "18045405035350307",
+      "permalink": "https://www.instagram.com/p/DF-VWJUqZWf/",
+      "postedAt": 1739365866000,
+      "caption": "Congratulations to senior Kerrick Medose on scoring his 1.000th career point Tuesday night in a win at Mount Mansfield. Kerrick is the 17th Hilltopper to reach that milestone.",
+      "type": "carousel",
+      "carousel": 2,
+      "image": "/img/18045405035350307-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 65620,
+      "srcset": [
+        {
+          "src": "/img/18045405035350307-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 65620
+        },
+        {
+          "src": "/img/18045405035350307-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 30737
+        }
+      ]
+    },
+    {
+      "id": "18056362148045366",
+      "permalink": "https://www.instagram.com/p/DF-IvZ6hTPj/",
+      "postedAt": 1739359258000,
+      "caption": "SJA will follow a delayed start schedule today to allow for Faculty Professional Development in the morning. There will be no morning advisory meetings. Students will report directly to their A block class at 10:00 a.m.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18056362148045366-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 127859,
+      "srcset": [
+        {
+          "src": "/img/18056362148045366-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 127859
+        },
+        {
+          "src": "/img/18056362148045366-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 49585
+        }
+      ]
+    },
+    {
+      "id": "17879055390249237",
+      "permalink": "https://www.instagram.com/p/DF8ROpWKOzC/",
+      "postedAt": 1739296600000,
+      "caption": "SJA Adult Education is excited to announce Introduction to Welding For Women! Please go to the link below to learn more and register:\n\nwww.stjacademy.org/adult-education/welding-for-women/",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17879055390249237-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 124450,
+      "srcset": [
+        {
+          "src": "/img/17879055390249237-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 124450
+        },
+        {
+          "src": "/img/17879055390249237-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 56325
+        }
+      ]
+    },
+    {
+      "id": "18060670429779600",
+      "permalink": "https://www.instagram.com/p/DF6FyepIfSK/",
+      "postedAt": 1739223493000,
+      "caption": "SJA Adult Education is running the beloved Introduction to Woodworking! You can go to www.stjacademy.org/adult-education to register",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18060670429779600-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 166151,
+      "srcset": [
+        {
+          "src": "/img/18060670429779600-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 166151
+        },
+        {
+          "src": "/img/18060670429779600-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 72616
+        }
+      ]
+    },
+    {
+      "id": "17936382626976373",
+      "permalink": "https://www.instagram.com/p/DFumdE1zGxK/",
+      "postedAt": 1738837965000,
+      "caption": "UPDATED: Given today`s inclement weather for later in the day, all extra-curricular activities, athletic practices, and games are canceled for tonight.\n\nSJA will be closed today, 2/6/25, due to the predicted weather.\nMore to come about tomorrow’s schedule later today.\nWe are experiencing difficulties with our alert system. Complete notifications will be sent as soon as the company`s support team can correct the issue.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17936382626976373-1080.jpg",
+      "width": 1080,
+      "height": 567,
+      "bytes": 54776,
+      "srcset": [
+        {
+          "src": "/img/17936382626976373-1080.jpg",
+          "width": 1080,
+          "height": 567,
+          "bytes": 54776
+        },
+        {
+          "src": "/img/17936382626976373-640.jpg",
+          "width": 640,
+          "height": 336,
+          "bytes": 26541
+        }
+      ]
+    },
+    {
+      "id": "18486853696063017",
+      "permalink": "https://www.instagram.com/p/DFqbXjXSZtp/",
+      "postedAt": 1738697935000,
+      "caption": "Mrs. McGarvin`s students from the Human Services classes visited the new Community College of Vermont (CCV) campus at Fairbanks Museum to learn about the beneficial pathways CCV offers high school students. Those pathways include Dual Enrollment, Fast Forward, and Early College. This spring, all students enrolled in the Human and Professional Services class will be earning college credits through CCV`s Fast Forward program.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18486853696063017-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 98824,
+      "srcset": [
+        {
+          "src": "/img/18486853696063017-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 98824
+        },
+        {
+          "src": "/img/18486853696063017-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 42171
+        }
+      ]
+    },
+    {
+      "id": "17998717982730749",
+      "permalink": "https://www.instagram.com/p/DFlxCftSXaG/",
+      "postedAt": 1738541524000,
+      "caption": "Thank you to our seniors who shared the themes for this week as we celebrate Winter Carnival on Thursday and Friday\nMonday- SJA Variety Gear Day\nTuesday- Country vs. Country Club\nWednesday- Mismatch Day\nThursday - Class Theme Day\nFriday - Class Color Day",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/17998717982730749-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 53345,
+      "srcset": [
+        {
+          "src": "/img/17998717982730749-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 53345
+        },
+        {
+          "src": "/img/17998717982730749-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 23589
+        }
+      ]
+    },
+    {
+      "id": "18061814053900111",
+      "permalink": "https://www.instagram.com/p/DFfo6lFTZ-m/",
+      "postedAt": 1738335939000,
+      "caption": "The school`s Poetry Out Loud finalists (clockwise from upper left), Taryn Trombley `25, Addison Chandler `25, Marcus Burns `26, and Hanna Lengyel `27, performed in Chapel this week. Congratulations to Marcus, who will represent the school in the next round at the Barre Opera House in March.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18061814053900111-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 76881,
+      "srcset": [
+        {
+          "src": "/img/18061814053900111-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 76881
+        },
+        {
+          "src": "/img/18061814053900111-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 32366
+        }
+      ]
+    },
+    {
+      "id": "17960232467855237",
+      "permalink": "https://www.instagram.com/p/DFeGeRfJw7u/",
+      "postedAt": 1738284340000,
+      "caption": "The SJA Cheer Squad",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17960232467855237-1080.jpg",
+      "width": 1080,
+      "height": 607,
+      "bytes": 103768,
+      "srcset": [
+        {
+          "src": "/img/17960232467855237-1080.jpg",
+          "width": 1080,
+          "height": 607,
+          "bytes": 103768
+        },
+        {
+          "src": "/img/17960232467855237-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 46920
+        }
+      ]
+    },
+    {
+      "id": "17941126247953501",
+      "permalink": "https://www.instagram.com/p/DFbJiTUv4AY/",
+      "postedAt": 1738185270000,
+      "caption": "Students in Mrs. McKenzie`s Creative Writing and Advanced Creative Writing classes perform a read-through during their annual Young Playwrights Festival workshop on campus. The students write the plays that their peers then read, and slected plays will be read by professional actors later this semester in Burlington.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17941126247953501-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 112416,
+      "srcset": [
+        {
+          "src": "/img/17941126247953501-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 112416
+        },
+        {
+          "src": "/img/17941126247953501-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 47457
         }
       ]
     }
