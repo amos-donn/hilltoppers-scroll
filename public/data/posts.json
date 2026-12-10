@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 288,
+  "count": 300,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:12:13.310Z",
+  "readAt": "2026-12-10T05:12:31.637Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 25,
-    "offset": 288,
+    "page": 26,
+    "offset": 300,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -7429,6 +7429,306 @@
           "width": 640,
           "height": 360,
           "bytes": 36237
+        }
+      ]
+    },
+    {
+      "id": "18073868141225219",
+      "permalink": "https://www.instagram.com/p/DQpF21PEvdD/",
+      "postedAt": 1762275422000,
+      "caption": "Lots of great things are being created in the art classes!",
+      "type": "carousel",
+      "carousel": 3,
+      "image": "/img/18073868141225219-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 92147,
+      "srcset": [
+        {
+          "src": "/img/18073868141225219-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 92147
+        },
+        {
+          "src": "/img/18073868141225219-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 36649
+        }
+      ]
+    },
+    {
+      "id": "18096037483699738",
+      "permalink": "https://www.instagram.com/p/DQo8bNCEu0V/",
+      "postedAt": 1762270478000,
+      "caption": "Students in Chef B`s Intro to Culinary class are baking pizzas in the Streeter Hall kitchen.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18096037483699738-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 106114,
+      "srcset": [
+        {
+          "src": "/img/18096037483699738-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 106114
+        },
+        {
+          "src": "/img/18096037483699738-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 47235
+        }
+      ]
+    },
+    {
+      "id": "17903787126142439",
+      "permalink": "https://www.instagram.com/p/DQm-labkr4Y/",
+      "postedAt": 1762204501000,
+      "caption": "Students in Mr. Eckhardt’s World Civilization classes learned about the Columbian Exchange by creating menus that feature dishes combining Old World and New World ingredients.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17903787126142439-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 124470,
+      "srcset": [
+        {
+          "src": "/img/17903787126142439-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 124470
+        },
+        {
+          "src": "/img/17903787126142439-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 51507
+        }
+      ]
+    },
+    {
+      "id": "18534982180040258",
+      "permalink": "https://www.instagram.com/reel/DQmzn7vEisD/",
+      "postedAt": 1762198773000,
+      "caption": "Join us for our Open House on Thursday, November 6. To learn more and to register,  go to www.stjacademy.org.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18534982180040258-1080.jpg",
+      "width": 1080,
+      "height": 608,
+      "bytes": 65052,
+      "srcset": [
+        {
+          "src": "/img/18534982180040258-1080.jpg",
+          "width": 1080,
+          "height": 608,
+          "bytes": 65052
+        },
+        {
+          "src": "/img/18534982180040258-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 29840
+        }
+      ]
+    },
+    {
+      "id": "17855460489501953",
+      "permalink": "https://www.instagram.com/p/DQmEy88D34r/",
+      "postedAt": 1762174203000,
+      "caption": "Ms. Angell’s Forensic Science classes visited The Rocks in Bethlehem, NH, where students got to see one of Frances Glessner Lee’s original Nutshell Studies — the famous miniature crime scenes used to train investigators.\n�\nIn class, students have been learning about crime scene investigation and recently created their own miniature crime scene boxes inspired by Glessner Lee’s work. Visiting The Rocks brought their studies to life with a closer look at the real history behind forensic science!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17855460489501953-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 175976,
+      "srcset": [
+        {
+          "src": "/img/17855460489501953-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 175976
+        },
+        {
+          "src": "/img/17855460489501953-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 65323
+        }
+      ]
+    },
+    {
+      "id": "18534362869057206",
+      "permalink": "https://www.instagram.com/p/DQeksccAA8v/",
+      "postedAt": 1761922492000,
+      "caption": "Students in Mr. McKinnon’s physics classes are testing their engineering and problem-solving skills by building and racing mousetrap-powered cars.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18534362869057206-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 97139,
+      "srcset": [
+        {
+          "src": "/img/18534362869057206-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 97139
+        },
+        {
+          "src": "/img/18534362869057206-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 40768
+        }
+      ]
+    },
+    {
+      "id": "18026470727764960",
+      "permalink": "https://www.instagram.com/p/DQcecK-EtPQ/",
+      "postedAt": 1761852104000,
+      "caption": "Congratulations to MaryJane Kissinger, who won the overall Eastern States Cup Downhill Series in the Pro Women`s category this past weekend! It was the first season racing in the Pro category for the SJA sophomore, and she nailed it! Out of the 9 downhill races she participated in this season, she took home 3 first place wins, 2 second place wins, 2 third place, 1 fourth, and 1 fifth place finishes.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18026470727764960-1024.jpg",
+      "width": 1024,
+      "height": 683,
+      "bytes": 177378,
+      "srcset": [
+        {
+          "src": "/img/18026470727764960-1024.jpg",
+          "width": 1024,
+          "height": 683,
+          "bytes": 177378
+        },
+        {
+          "src": "/img/18026470727764960-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 75322
+        }
+      ]
+    },
+    {
+      "id": "17863007265503499",
+      "permalink": "https://www.instagram.com/p/DQY7S6SD10n/",
+      "postedAt": 1761733015000,
+      "caption": "Representatives from the Kingsbury Companies spoke to Mr. Roberts’ students last week about job opportunities in the construction field. As part of the company’s commitment to supporting CTE programs in the areas where they work, they presented a check to St. Johnsbury Academy to help purchase the necessary tools, resources, and safety equipment to develop the skills and confidence required for successful careers.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17863007265503499-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 113667,
+      "srcset": [
+        {
+          "src": "/img/17863007265503499-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 113667
+        },
+        {
+          "src": "/img/17863007265503499-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 47816
+        }
+      ]
+    },
+    {
+      "id": "17951841158901051",
+      "permalink": "https://www.instagram.com/reel/DQQBkTej41K/",
+      "postedAt": 1761434410000,
+      "caption": "The team and the fans close out the 120th edition of The Game with the Alma Mater and a 35-0 win.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17951841158901051-640.jpg",
+      "width": 640,
+      "height": 360,
+      "bytes": 34894,
+      "srcset": [
+        {
+          "src": "/img/17951841158901051-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 34894
+        }
+      ]
+    },
+    {
+      "id": "18023673149574558",
+      "permalink": "https://www.instagram.com/p/DQP6uqlD4cJ/",
+      "postedAt": 1761430727000,
+      "caption": "What a night for football!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18023673149574558-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 148594,
+      "srcset": [
+        {
+          "src": "/img/18023673149574558-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 148594
+        },
+        {
+          "src": "/img/18023673149574558-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 53180
+        }
+      ]
+    },
+    {
+      "id": "18094823575830800",
+      "permalink": "https://www.instagram.com/reel/DQP4vZlD58p/",
+      "postedAt": 1761429714000,
+      "caption": "At the half, SJA leads LI, 21-0.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18094823575830800-640.jpg",
+      "width": 640,
+      "height": 480,
+      "bytes": 44056,
+      "srcset": [
+        {
+          "src": "/img/18094823575830800-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 44056
+        }
+      ]
+    },
+    {
+      "id": "18064078670454989",
+      "permalink": "https://www.instagram.com/p/DQPkhj4jKa3/",
+      "postedAt": 1761419086000,
+      "caption": "We crowned our Spirit Squad yesterday during our Pep Chapel and caught up with them before the parade for a photo. L-R: Spirit Infuencers Ryder Smith and Andrew Edwards, Top Toppers Davis Palmieri and Charleigh Moriarty, and Spirit Meisters Ruby Tillotson and Brooke Bogle.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18064078670454989-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 145915,
+      "srcset": [
+        {
+          "src": "/img/18064078670454989-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 145915
+        },
+        {
+          "src": "/img/18064078670454989-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 57130
         }
       ]
     }
