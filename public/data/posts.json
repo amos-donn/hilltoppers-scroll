@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 24,
+  "count": 36,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:07:42.878Z",
+  "readAt": "2026-12-10T05:07:48.384Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 3,
-    "offset": 24,
+    "page": 4,
+    "offset": 36,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -637,6 +637,318 @@
           "width": 640,
           "height": 426,
           "bytes": 51327
+        }
+      ]
+    },
+    {
+      "id": "18230760769334458",
+      "permalink": "https://www.instagram.com/p/DfnFFvhl5J0/",
+      "postedAt": 1794420167000,
+      "caption": "Mr. Rowe and the band marched in St. Johnsbury`s Veterans Day Parade today.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18230760769334458-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 148409,
+      "srcset": [
+        {
+          "src": "/img/18230760769334458-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 148409
+        },
+        {
+          "src": "/img/18230760769334458-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 55354
+        }
+      ]
+    },
+    {
+      "id": "18140843326628165",
+      "permalink": "https://www.instagram.com/p/DfmYJrtDy8v/",
+      "postedAt": 1794396606000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18140843326628165-1080.jpg",
+      "width": 1080,
+      "height": 764,
+      "bytes": 170078,
+      "srcset": [
+        {
+          "src": "/img/18140843326628165-1080.jpg",
+          "width": 1080,
+          "height": 764,
+          "bytes": 170078
+        },
+        {
+          "src": "/img/18140843326628165-640.jpg",
+          "width": 640,
+          "height": 452,
+          "bytes": 69710
+        }
+      ]
+    },
+    {
+      "id": "18117173831030697",
+      "permalink": "https://www.instagram.com/p/DfdjVhtR88h/",
+      "postedAt": 1794100514000,
+      "caption": "Final score from Fairbanks Field.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18117173831030697-880.jpg",
+      "width": 880,
+      "height": 1088,
+      "bytes": 106025,
+      "srcset": [
+        {
+          "src": "/img/18117173831030697-880.jpg",
+          "width": 880,
+          "height": 1088,
+          "bytes": 106025
+        },
+        {
+          "src": "/img/18117173831030697-640.jpg",
+          "width": 640,
+          "height": 791,
+          "bytes": 62312
+        }
+      ]
+    },
+    {
+      "id": "18148199191586262",
+      "permalink": "https://www.instagram.com/p/DfXo0YLF-VW/",
+      "postedAt": 1793902028000,
+      "caption": "In partnership with the Student Diversity Council, students set up an ofrenda in the library last week to honor Día de Muertos. Helping out are Olga Mizrahi Khabie ‘29, Valentina Diaz Beltran ‘27, and Gabriel Zermeno Davila ‘28. The ofrenda will be up for the next two weeks.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18148199191586262-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 165643,
+      "srcset": [
+        {
+          "src": "/img/18148199191586262-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 165643
+        },
+        {
+          "src": "/img/18148199191586262-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 67934
+        }
+      ]
+    },
+    {
+      "id": "18111233924522514",
+      "permalink": "https://www.instagram.com/p/DfVGLSwDY_V/",
+      "postedAt": 1793816756000,
+      "caption": "The Scholars Bowl team traveled to Hanover on Halloween for the annual Ghost tournament, where they spooked the competition. The team went 8-0 in the preliminary round robin, then beat CVU 540-100 in the championship match. The team includes (l-r) Jonah Raser `27, Phoebe Donn `27, Aleksey Strokanov `27, Miranda Rectenwald `28 (standing), and Poppy Shattuck `27.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18111233924522514-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 152160,
+      "srcset": [
+        {
+          "src": "/img/18111233924522514-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 152160
+        },
+        {
+          "src": "/img/18111233924522514-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 62764
+        }
+      ]
+    },
+    {
+      "id": "17995861350106934",
+      "permalink": "https://www.instagram.com/p/DfQUuVuva9n/",
+      "postedAt": 1793656644000,
+      "caption": "A beautiful night for football.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17995861350106934-880.jpg",
+      "width": 880,
+      "height": 1088,
+      "bytes": 109111,
+      "srcset": [
+        {
+          "src": "/img/17995861350106934-880.jpg",
+          "width": 880,
+          "height": 1088,
+          "bytes": 109111
+        },
+        {
+          "src": "/img/17995861350106934-640.jpg",
+          "width": 640,
+          "height": 791,
+          "bytes": 64386
+        }
+      ]
+    },
+    {
+      "id": "17913517269480499",
+      "permalink": "https://www.instagram.com/p/DfQRvIwl5lw/",
+      "postedAt": 1793655046000,
+      "caption": "With the play opening in two weeks, the tech crew is hard at work painting and building sets.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17913517269480499-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 203380,
+      "srcset": [
+        {
+          "src": "/img/17913517269480499-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 203380
+        },
+        {
+          "src": "/img/17913517269480499-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 76285
+        }
+      ]
+    },
+    {
+      "id": "18165224719499868",
+      "permalink": "https://www.instagram.com/p/DfQPr7RFzSD/",
+      "postedAt": 1793653970000,
+      "caption": "Modern Dancers in the \"Turns Around the Back,\" a floor exercise in the Martha Graham Technique. It is an essential part of training in the Graham Technique, performed daily in professional studios around the world, at the Graham School in NYC, and here at St. Johnsbury Academy.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18165224719499868-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 57469,
+      "srcset": [
+        {
+          "src": "/img/18165224719499868-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 57469
+        },
+        {
+          "src": "/img/18165224719499868-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 27078
+        }
+      ]
+    },
+    {
+      "id": "18470427160137116",
+      "permalink": "https://www.instagram.com/p/De7yancvuV7/",
+      "postedAt": 1792967557000,
+      "caption": "A beautiful night for flag football!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18470427160137116-1080.jpg",
+      "width": 1080,
+      "height": 612,
+      "bytes": 94940,
+      "srcset": [
+        {
+          "src": "/img/18470427160137116-1080.jpg",
+          "width": 1080,
+          "height": 612,
+          "bytes": 94940
+        },
+        {
+          "src": "/img/18470427160137116-640.jpg",
+          "width": 640,
+          "height": 363,
+          "bytes": 40900
+        }
+      ]
+    },
+    {
+      "id": "18130705534696366",
+      "permalink": "https://www.instagram.com/p/De42e3WuUM7/",
+      "postedAt": 1792869029000,
+      "caption": "Final score.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18130705534696366-880.jpg",
+      "width": 880,
+      "height": 1088,
+      "bytes": 208489,
+      "srcset": [
+        {
+          "src": "/img/18130705534696366-880.jpg",
+          "width": 880,
+          "height": 1088,
+          "bytes": 208489
+        },
+        {
+          "src": "/img/18130705534696366-640.jpg",
+          "width": 640,
+          "height": 791,
+          "bytes": 130914
+        }
+      ]
+    },
+    {
+      "id": "17918228295466623",
+      "permalink": "https://www.instagram.com/p/De4zynzuue6/",
+      "postedAt": 1792867625000,
+      "caption": "At the beginning of the 4th quarter, SJA leads 48-14.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17918228295466623-880.jpg",
+      "width": 880,
+      "height": 1088,
+      "bytes": 213666,
+      "srcset": [
+        {
+          "src": "/img/17918228295466623-880.jpg",
+          "width": 880,
+          "height": 1088,
+          "bytes": 213666
+        },
+        {
+          "src": "/img/17918228295466623-640.jpg",
+          "width": 640,
+          "height": 791,
+          "bytes": 131373
+        }
+      ]
+    },
+    {
+      "id": "17942429409370350",
+      "permalink": "https://www.instagram.com/p/De4uhnOuoqP/",
+      "postedAt": 1792864867000,
+      "caption": "At the half, SJA leads 28-14.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17942429409370350-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 230548,
+      "srcset": [
+        {
+          "src": "/img/17942429409370350-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 230548
+        },
+        {
+          "src": "/img/17942429409370350-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 85164
         }
       ]
     }
