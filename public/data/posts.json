@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 348,
+  "count": 360,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:13:50.375Z",
+  "readAt": "2026-12-10T05:14:11.947Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 30,
-    "offset": 348,
+    "page": 31,
+    "offset": 360,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -8941,6 +8941,312 @@
           "width": 640,
           "height": 427,
           "bytes": 61324
+        }
+      ]
+    },
+    {
+      "id": "18142235257419161",
+      "permalink": "https://www.instagram.com/p/DNxx7AP2uAF/",
+      "postedAt": 1756124510000,
+      "caption": "Welcome to the Class of 2029! It’s a busy day of schedules, tours and meeting teachers and new friends.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18142235257419161-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 170616,
+      "srcset": [
+        {
+          "src": "/img/18142235257419161-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 170616
+        },
+        {
+          "src": "/img/18142235257419161-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 64603
+        }
+      ]
+    },
+    {
+      "id": "17960282087966615",
+      "permalink": "https://www.instagram.com/p/DNnt0ZfuulN/",
+      "postedAt": 1755786814000,
+      "caption": "Thank you to all of the members of our Dorm Council who are on hand to welcome new students to campus today.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17960282087966615-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 165428,
+      "srcset": [
+        {
+          "src": "/img/17960282087966615-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 165428
+        },
+        {
+          "src": "/img/17960282087966615-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 63567
+        }
+      ]
+    },
+    {
+      "id": "18035887007688931",
+      "permalink": "https://www.instagram.com/p/DNTPpwPghTa/",
+      "postedAt": 1755099910000,
+      "caption": "Excited to start welcoming students to campus this week.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18035887007688931-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 144745,
+      "srcset": [
+        {
+          "src": "/img/18035887007688931-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 144745
+        },
+        {
+          "src": "/img/18035887007688931-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 48046
+        }
+      ]
+    },
+    {
+      "id": "18129026671404772",
+      "permalink": "https://www.instagram.com/p/DNBAzkTohLa/",
+      "postedAt": 1754488147000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18129026671404772-709.jpg",
+      "width": 709,
+      "height": 500,
+      "bytes": 55413,
+      "srcset": [
+        {
+          "src": "/img/18129026671404772-709.jpg",
+          "width": 709,
+          "height": 500,
+          "bytes": 55413
+        },
+        {
+          "src": "/img/18129026671404772-640.jpg",
+          "width": 640,
+          "height": 451,
+          "bytes": 51046
+        }
+      ]
+    },
+    {
+      "id": "18047908439264949",
+      "permalink": "https://www.instagram.com/p/DM_Jr1cSC3Z/",
+      "postedAt": 1754425693000,
+      "caption": "Thank you to all our facilities staff who have worked tirelessly throughout the summer to ensure the campus is in top condition when students return later this month.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18047908439264949-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 162961,
+      "srcset": [
+        {
+          "src": "/img/18047908439264949-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 162961
+        },
+        {
+          "src": "/img/18047908439264949-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 65611
+        }
+      ]
+    },
+    {
+      "id": "18302465389221760",
+      "permalink": "https://www.instagram.com/p/DM-z33gg6yt/",
+      "postedAt": 1754414257000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18302465389221760-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 313845,
+      "srcset": [
+        {
+          "src": "/img/18302465389221760-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 313845
+        },
+        {
+          "src": "/img/18302465389221760-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 106901
+        }
+      ]
+    },
+    {
+      "id": "17979002651888528",
+      "permalink": "https://www.instagram.com/p/DM-nPnwS7pJ/",
+      "postedAt": 1754407636000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17979002651888528-709.jpg",
+      "width": 709,
+      "height": 500,
+      "bytes": 55413,
+      "srcset": [
+        {
+          "src": "/img/17979002651888528-709.jpg",
+          "width": 709,
+          "height": 500,
+          "bytes": 55413
+        },
+        {
+          "src": "/img/17979002651888528-640.jpg",
+          "width": 640,
+          "height": 451,
+          "bytes": 51046
+        }
+      ]
+    },
+    {
+      "id": "18056136851374215",
+      "permalink": "https://www.instagram.com/p/DMLgPghvdUX/",
+      "postedAt": 1752692688000,
+      "caption": "AP Summer Institute classes took advantage of the weather today to work outside.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18056136851374215-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 201283,
+      "srcset": [
+        {
+          "src": "/img/18056136851374215-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 201283
+        },
+        {
+          "src": "/img/18056136851374215-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 64774
+        }
+      ]
+    },
+    {
+      "id": "17918363592122102",
+      "permalink": "https://www.instagram.com/p/DL7ZrkXvoYU/",
+      "postedAt": 1752152377000,
+      "caption": "It has been a fantastic first week of our AP Summer Institute, with AP teachers from around the country joining us on campus to attend classes and prepare for the upcoming school year, equipped with new teaching techniques and fresh ideas to bring back to their classrooms. The three-week program runs through July 25.",
+      "type": "carousel",
+      "carousel": 7,
+      "image": "/img/17918363592122102-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 162496,
+      "srcset": [
+        {
+          "src": "/img/17918363592122102-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 162496
+        },
+        {
+          "src": "/img/17918363592122102-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 61951
+        }
+      ]
+    },
+    {
+      "id": "17870211471400040",
+      "permalink": "https://www.instagram.com/reel/DL5fNvwvh0R/",
+      "postedAt": 1752088274000,
+      "caption": "Baking is just one of the many  classes offered during Operation Creation.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17870211471400040-640.jpg",
+      "width": 640,
+      "height": 1136,
+      "bytes": 2455,
+      "srcset": [
+        {
+          "src": "/img/17870211471400040-640.jpg",
+          "width": 640,
+          "height": 1136,
+          "bytes": 2455
+        }
+      ]
+    },
+    {
+      "id": "17909970918168189",
+      "permalink": "https://www.instagram.com/p/DLz6aMQgTv4/",
+      "postedAt": 1751901101000,
+      "caption": "Operation Creation is on campus for the next two weeks. Welcome to members of the Class of 2029!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17909970918168189-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 468378,
+      "srcset": [
+        {
+          "src": "/img/17909970918168189-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 468378
+        },
+        {
+          "src": "/img/17909970918168189-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 159789
+        }
+      ]
+    },
+    {
+      "id": "18120329683464200",
+      "permalink": "https://www.instagram.com/p/DLplESwPGp5/",
+      "postedAt": 1751554368000,
+      "caption": "St. Johnsbury Academy is excited to announce Simon Mayo as the new Head Coach of the Varsity Boys’ Soccer team. Welcome Coach!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18120329683464200-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 44514,
+      "srcset": [
+        {
+          "src": "/img/18120329683464200-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 44514
+        },
+        {
+          "src": "/img/18120329683464200-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 20483
         }
       ]
     }
