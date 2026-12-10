@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 156,
+  "count": 168,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:09:23.197Z",
+  "readAt": "2026-12-10T05:09:36.038Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 14,
-    "offset": 156,
+    "page": 15,
+    "offset": 168,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -4045,6 +4045,306 @@
           "width": 640,
           "height": 426,
           "bytes": 53201
+        }
+      ]
+    },
+    {
+      "id": "18112439179740709",
+      "permalink": "https://www.instagram.com/reel/DWHj-L4D349/",
+      "postedAt": 1774035281000,
+      "caption": "Welcome Spring?",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18112439179740709-640.jpg",
+      "width": 640,
+      "height": 360,
+      "bytes": 42187,
+      "srcset": [
+        {
+          "src": "/img/18112439179740709-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 42187
+        }
+      ]
+    },
+    {
+      "id": "18069878534641617",
+      "permalink": "https://www.instagram.com/p/DWHIlWPEuI-/",
+      "postedAt": 1774020904000,
+      "caption": "Students in Mrs. Kendall’s Career Exploration class partnered with Mr. Roberts’ electricity students this week for a hands-on learning experience, gaining insight into the fundamentals of electrical work and related career pathways.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18069878534641617-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 106598,
+      "srcset": [
+        {
+          "src": "/img/18069878534641617-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 106598
+        },
+        {
+          "src": "/img/18069878534641617-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 47906
+        }
+      ]
+    },
+    {
+      "id": "17862832659657790",
+      "permalink": "https://www.instagram.com/p/DWCf-5DDe7j/",
+      "postedAt": 1773865399000,
+      "caption": "Thaddeus Fairbanks is keeping an eye on traffic in Colby Hall.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17862832659657790-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 102158,
+      "srcset": [
+        {
+          "src": "/img/17862832659657790-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 102158
+        },
+        {
+          "src": "/img/17862832659657790-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 43086
+        }
+      ]
+    },
+    {
+      "id": "17853697065683905",
+      "permalink": "https://www.instagram.com/p/DV9JNtAki1q/",
+      "postedAt": 1773685690000,
+      "caption": "Ms. Cote and a group of students traveled to the State House last month to participate in an event coordinated by the American Foundation for Suicide Prevention’s Vermont chapter. During their visit, the group met with Lt. Governor Rodgers, attended a meeting of the Committee on Health Care, and had the opportunity to testify.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17853697065683905-640.jpg",
+      "width": 640,
+      "height": 427,
+      "bytes": 46294,
+      "srcset": [
+        {
+          "src": "/img/17853697065683905-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 46294
+        }
+      ]
+    },
+    {
+      "id": "18111136909780948",
+      "permalink": "https://www.instagram.com/p/DV1587AkwUS/",
+      "postedAt": 1773442807000,
+      "caption": "",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18111136909780948-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 202338,
+      "srcset": [
+        {
+          "src": "/img/18111136909780948-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 202338
+        },
+        {
+          "src": "/img/18111136909780948-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 96107
+        }
+      ]
+    },
+    {
+      "id": "17878972713523642",
+      "permalink": "https://www.instagram.com/p/DV1LdCOkfvG/",
+      "postedAt": 1773418527000,
+      "caption": "Members of the robotics team are busy preparing for their upcoming competition, but took a minute to talk about the program during today’s 9th Grade Experience.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17878972713523642-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 196212,
+      "srcset": [
+        {
+          "src": "/img/17878972713523642-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 196212
+        },
+        {
+          "src": "/img/17878972713523642-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 87451
+        }
+      ]
+    },
+    {
+      "id": "18008489000692413",
+      "permalink": "https://www.instagram.com/p/DV00EYXEVbl/",
+      "postedAt": 1773406285000,
+      "caption": "Members of the Class of 2030 are on campus today for our 9th Grade Experience event. Welcome!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18008489000692413-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 145331,
+      "srcset": [
+        {
+          "src": "/img/18008489000692413-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 145331
+        },
+        {
+          "src": "/img/18008489000692413-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 62361
+        }
+      ]
+    },
+    {
+      "id": "17948603574107845",
+      "permalink": "https://www.instagram.com/p/DVtBLRkjjUB/",
+      "postedAt": 1773144605000,
+      "caption": "We know we`re not done with Winter yet, but we`ll take the sunshine and warmer temperatures from Monday.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17948603574107845-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 172929,
+      "srcset": [
+        {
+          "src": "/img/17948603574107845-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 172929
+        },
+        {
+          "src": "/img/17948603574107845-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 66527
+        }
+      ]
+    },
+    {
+      "id": "18130268722534819",
+      "permalink": "https://www.instagram.com/p/DVg-QD6kfD9/",
+      "postedAt": 1772740418000,
+      "caption": "Good luck to senior Marcus Burns at tonight`s Vermont State Championships for Poetry Out Loud at the Flynn Center in Burlington. Go Marcus!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18130268722534819-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 56885,
+      "srcset": [
+        {
+          "src": "/img/18130268722534819-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 56885
+        },
+        {
+          "src": "/img/18130268722534819-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 26135
+        }
+      ]
+    },
+    {
+      "id": "18096796876953542",
+      "permalink": "https://www.instagram.com/p/DVgfT3rkpKB/",
+      "postedAt": 1772724197000,
+      "caption": "Vermont Lt. Gov. John Rodgers spoke in Chapel this morning as he began a day of visits with Northeast Kingdom businesses.  He spoke with students about the importance of skilled trades and encouraged them to build their futures in Vermont, where the next generation will play a key role in strengthening the state’s workforce as its population ages.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18096796876953542-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 71728,
+      "srcset": [
+        {
+          "src": "/img/18096796876953542-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 71728
+        },
+        {
+          "src": "/img/18096796876953542-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 30201
+        }
+      ]
+    },
+    {
+      "id": "18106689355745554",
+      "permalink": "https://www.instagram.com/p/DVgYHA-kvVk/",
+      "postedAt": 1772720421000,
+      "caption": "Today in Chapel, the Gymnastics team presented their state championship trophy to Dr. Howell.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18106689355745554-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 103048,
+      "srcset": [
+        {
+          "src": "/img/18106689355745554-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 103048
+        },
+        {
+          "src": "/img/18106689355745554-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 43102
+        }
+      ]
+    },
+    {
+      "id": "18067498718647074",
+      "permalink": "https://www.instagram.com/p/DVeW4y4En_a/",
+      "postedAt": 1772652672000,
+      "caption": "A beautiful day to welcome students back to campus.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18067498718647074-1000.jpg",
+      "width": 1000,
+      "height": 667,
+      "bytes": 139559,
+      "srcset": [
+        {
+          "src": "/img/18067498718647074-1000.jpg",
+          "width": 1000,
+          "height": 667,
+          "bytes": 139559
+        },
+        {
+          "src": "/img/18067498718647074-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 59547
         }
       ]
     }
