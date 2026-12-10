@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 480,
+  "count": 492,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:15:30.634Z",
+  "readAt": "2026-12-10T05:15:34.521Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 41,
-    "offset": 480,
+    "page": 42,
+    "offset": 492,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -12325,6 +12325,312 @@
           "width": 640,
           "height": 457,
           "bytes": 69020
+        }
+      ]
+    },
+    {
+      "id": "18014693501374766",
+      "permalink": "https://www.instagram.com/p/DCEVEjNyVOL/",
+      "postedAt": 1730977114000,
+      "caption": "Congratulations to our CTE Students of the Quarter! #stjacademy",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18014693501374766-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 167175,
+      "srcset": [
+        {
+          "src": "/img/18014693501374766-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 167175
+        },
+        {
+          "src": "/img/18014693501374766-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 68179
+        }
+      ]
+    },
+    {
+      "id": "18343696564178056",
+      "permalink": "https://www.instagram.com/p/DCByhhAtHvh/",
+      "postedAt": 1730891892000,
+      "caption": "Congratulations to the following players on their post-season recognition: Luc Oliver (D1 All-Sate and First-Team All-Metro Conference), Derek Stratton (Second-Team All-Metro Conference), and Britton Shippee and Nate Despathy, who both received Honorable Mention All-Metro.",
+      "type": "carousel",
+      "carousel": 4,
+      "image": "/img/18343696564178056-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 174312,
+      "srcset": [
+        {
+          "src": "/img/18343696564178056-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 174312
+        },
+        {
+          "src": "/img/18343696564178056-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 64075
+        }
+      ]
+    },
+    {
+      "id": "18133975420371633",
+      "permalink": "https://www.instagram.com/p/DCAWILqvvVS/",
+      "postedAt": 1730843450000,
+      "caption": "What a beautiful night. Enjoy! #stjacademy",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18133975420371633-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 118610,
+      "srcset": [
+        {
+          "src": "/img/18133975420371633-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 118610
+        },
+        {
+          "src": "/img/18133975420371633-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 50757
+        }
+      ]
+    },
+    {
+      "id": "18046725575050442",
+      "permalink": "https://www.instagram.com/p/DB_hfS-teaT/",
+      "postedAt": 1730815853000,
+      "caption": "Jessica Thornton-Sherman `87 has been named the Head Coach for the Boys` and Girls` Indoor and Outdoor Track and Field Teams! Congratulations!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18046725575050442-576.jpg",
+      "width": 576,
+      "height": 384,
+      "bytes": 21736,
+      "srcset": [
+        {
+          "src": "/img/18046725575050442-576.jpg",
+          "width": 576,
+          "height": 384,
+          "bytes": 21736
+        }
+      ]
+    },
+    {
+      "id": "17929728140846357",
+      "permalink": "https://www.instagram.com/p/DB6gRcxP-aq/",
+      "postedAt": 1730647443000,
+      "caption": "SJA Adult Education is running Introduction to Woodworking! Registration closes end of day Monday, November 4th. You can go to www.stjacademy.org/adult-education to register!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17929728140846357-1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 166995,
+      "srcset": [
+        {
+          "src": "/img/17929728140846357-1080.jpg",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 166995
+        },
+        {
+          "src": "/img/17929728140846357-640.jpg",
+          "width": 640,
+          "height": 640,
+          "bytes": 73025
+        }
+      ]
+    },
+    {
+      "id": "18469564678060236",
+      "permalink": "https://www.instagram.com/p/DB1trAavFW-/",
+      "postedAt": 1730486695000,
+      "caption": "Science is cool! #stjacademy",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18469564678060236-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 229811,
+      "srcset": [
+        {
+          "src": "/img/18469564678060236-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 229811
+        },
+        {
+          "src": "/img/18469564678060236-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 96724
+        }
+      ]
+    },
+    {
+      "id": "18095392612483639",
+      "permalink": "https://www.instagram.com/p/DB1bcBzMznC/",
+      "postedAt": 1730477136000,
+      "caption": "The Outing Club headed to New Hampshire to hike Mount Moosilauke in the White Mountains.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18095392612483639-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 174827,
+      "srcset": [
+        {
+          "src": "/img/18095392612483639-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 174827
+        },
+        {
+          "src": "/img/18095392612483639-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 65352
+        }
+      ]
+    },
+    {
+      "id": "17948291885762854",
+      "permalink": "https://www.instagram.com/reel/DBwnWROPQIA/",
+      "postedAt": 1730315624000,
+      "caption": "",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17948291885762854-1080.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 234559,
+      "srcset": [
+        {
+          "src": "/img/17948291885762854-1080.jpg",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 234559
+        },
+        {
+          "src": "/img/17948291885762854-640.jpg",
+          "width": 640,
+          "height": 1138,
+          "bytes": 114925
+        }
+      ]
+    },
+    {
+      "id": "17985931613748242",
+      "permalink": "https://www.instagram.com/p/DBtmSg3S04D/",
+      "postedAt": 1730214390000,
+      "caption": "To learn more about St. Johnsbury Academy and to register for our Open House on November 7, visit our website today.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17985931613748242-1080.jpg",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 177940,
+      "srcset": [
+        {
+          "src": "/img/17985931613748242-1080.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 177940
+        },
+        {
+          "src": "/img/17985931613748242-640.jpg",
+          "width": 640,
+          "height": 800,
+          "bytes": 84294
+        }
+      ]
+    },
+    {
+      "id": "18064970752602570",
+      "permalink": "https://www.instagram.com/p/DBtCfTHt-8Q/",
+      "postedAt": 1730195620000,
+      "caption": "Field Semester students helped out at Joe`s Brook Farm last week, harvesting over 1,000 pounds of carrots and gleaning an additional 135 pounds, which they washed and delivered to NEKCA. This effort is part of their agricultural unit, which explores the journey of food from fields to consumers, the role of migrant labor, and the unique strategies small farms use to achieve financial viability in Vermont.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18064970752602570-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 177916,
+      "srcset": [
+        {
+          "src": "/img/18064970752602570-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 177916
+        },
+        {
+          "src": "/img/18064970752602570-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 63448
+        }
+      ]
+    },
+    {
+      "id": "18140092147361733",
+      "permalink": "https://www.instagram.com/p/DBmHJX2P6Kq/",
+      "postedAt": 1729963181000,
+      "caption": "Four-Peat!!",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18140092147361733-1080.jpg",
+      "width": 1080,
+      "height": 608,
+      "bytes": 205967,
+      "srcset": [
+        {
+          "src": "/img/18140092147361733-1080.jpg",
+          "width": 1080,
+          "height": 608,
+          "bytes": 205967
+        },
+        {
+          "src": "/img/18140092147361733-640.jpg",
+          "width": 640,
+          "height": 360,
+          "bytes": 74573
+        }
+      ]
+    },
+    {
+      "id": "18148612492337645",
+      "permalink": "https://www.instagram.com/reel/DBjshbnPkjQ/",
+      "postedAt": 1729882143000,
+      "caption": "Spirit Week in less than a minute by senior Evelyn Zhao.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18148612492337645-1080.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 157612,
+      "srcset": [
+        {
+          "src": "/img/18148612492337645-1080.jpg",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 157612
+        },
+        {
+          "src": "/img/18148612492337645-640.jpg",
+          "width": 640,
+          "height": 1138,
+          "bytes": 81504
         }
       ]
     }
