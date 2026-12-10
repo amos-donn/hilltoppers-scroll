@@ -2,17 +2,17 @@
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
   "accountPosts": 3316,
-  "count": 48,
+  "count": 60,
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:07:54.697Z",
+  "readAt": "2026-12-10T05:08:02.450Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 5,
-    "offset": 48,
+    "page": 6,
+    "offset": 60,
     "tip": "18110840948367053"
   },
   "posts": [
@@ -1261,6 +1261,318 @@
           "width": 640,
           "height": 480,
           "bytes": 44131
+        }
+      ]
+    },
+    {
+      "id": "17904977418668014",
+      "permalink": "https://www.instagram.com/p/DewsBfHFx5s/",
+      "postedAt": 1792595085000,
+      "caption": "The National Academic Quiz Tournaments (NAQT) organization named the Scholars Bowl A-Team (l-r) Aleksey Strokanov `27, Jonah Raser `27, Raine Rashid `27, and Charlie Peralez `27 the High School Team of the Week for their undefeated run at the Sue Pasco Opening Tournament last month in Essex. In their closest competition of the day, they won by 165 points. The SJA B Team of Amos Donn `30, Gaia Kennedy `29, Poppy Shattuck `27, and Sophie White `27 also competed at the event and finished with a record of 3-5-1.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17904977418668014-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 138194,
+      "srcset": [
+        {
+          "src": "/img/17904977418668014-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 138194
+        },
+        {
+          "src": "/img/17904977418668014-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 55069
+        }
+      ]
+    },
+    {
+      "id": "18106177778624832",
+      "permalink": "https://www.instagram.com/reel/DewoSCgRx75/",
+      "postedAt": 1792594266000,
+      "caption": "Let’s go Hilltoppers!",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18106177778624832-1080.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 92852,
+      "srcset": [
+        {
+          "src": "/img/18106177778624832-1080.jpg",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 92852
+        },
+        {
+          "src": "/img/18106177778624832-640.jpg",
+          "width": 640,
+          "height": 1138,
+          "bytes": 47465
+        }
+      ]
+    },
+    {
+      "id": "18123204599287360",
+      "permalink": "https://www.instagram.com/p/DeuyKdUvWQv/",
+      "postedAt": 1792531200000,
+      "caption": "A beautiful fall evening on campus.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18123204599287360-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 156898,
+      "srcset": [
+        {
+          "src": "/img/18123204599287360-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 156898
+        },
+        {
+          "src": "/img/18123204599287360-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 62733
+        }
+      ]
+    },
+    {
+      "id": "17995093452026468",
+      "permalink": "https://www.instagram.com/p/DeuMFw8l3y5/",
+      "postedAt": 1792511234000,
+      "caption": "It`s Twin/Triplets Day!",
+      "type": "carousel",
+      "carousel": 3,
+      "image": "/img/17995093452026468-1080.jpg",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 208706,
+      "srcset": [
+        {
+          "src": "/img/17995093452026468-1080.jpg",
+          "width": 1080,
+          "height": 1440,
+          "bytes": 208706
+        },
+        {
+          "src": "/img/17995093452026468-640.jpg",
+          "width": 640,
+          "height": 853,
+          "bytes": 85095
+        }
+      ]
+    },
+    {
+      "id": "17930871663415939",
+      "permalink": "https://www.instagram.com/p/Det16EwDis2/",
+      "postedAt": 1792499604000,
+      "caption": "Almost time for The Game! Each day this week, we`ll post student-created artwork to get us ready.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17930871663415939-1080.jpg",
+      "width": 1080,
+      "height": 1397,
+      "bytes": 148695,
+      "srcset": [
+        {
+          "src": "/img/17930871663415939-1080.jpg",
+          "width": 1080,
+          "height": 1397,
+          "bytes": 148695
+        },
+        {
+          "src": "/img/17930871663415939-640.jpg",
+          "width": 640,
+          "height": 828,
+          "bytes": 72755
+        }
+      ]
+    },
+    {
+      "id": "18134888170675698",
+      "permalink": "https://www.instagram.com/p/DetxBpgl7qX/",
+      "postedAt": 1792497044000,
+      "caption": "Good luck to our teams participating in playdowns today. The Boys` Soccer team is traveling to Brattleboro for a 4:30 start, and Volleyball will host South Burlington at 5:30.",
+      "type": "carousel",
+      "carousel": 2,
+      "image": "/img/18134888170675698-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 192560,
+      "srcset": [
+        {
+          "src": "/img/18134888170675698-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 192560
+        },
+        {
+          "src": "/img/18134888170675698-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 69591
+        }
+      ]
+    },
+    {
+      "id": "17994318750022928",
+      "permalink": "https://www.instagram.com/p/DehIp-gR8Dt/",
+      "postedAt": 1792073672000,
+      "caption": "The Vermont Supreme Court is hearing cases in South Church Hall this morning as part of its annual On the Road Program, which brings the court to a Vermont high school each fall.\n\nThe hearings are open to the public, and SJA students are attending to observe three cases firsthand. Following the final case, students will have the opportunity to participate in a question-and-answer session with the justices.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17994318750022928-1080.jpg",
+      "width": 1080,
+      "height": 810,
+      "bytes": 125048,
+      "srcset": [
+        {
+          "src": "/img/17994318750022928-1080.jpg",
+          "width": 1080,
+          "height": 810,
+          "bytes": 125048
+        },
+        {
+          "src": "/img/17994318750022928-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 50063
+        }
+      ]
+    },
+    {
+      "id": "18356587036171488",
+      "permalink": "https://www.instagram.com/reel/Deg91F7RjYn/",
+      "postedAt": 1792067581000,
+      "caption": "Great job by the Class of 2030 this morning in Chapel. We’re ready for Spirit Week!",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/18356587036171488-1080.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 106944,
+      "srcset": [
+        {
+          "src": "/img/18356587036171488-1080.jpg",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 106944
+        },
+        {
+          "src": "/img/18356587036171488-640.jpg",
+          "width": 640,
+          "height": 1138,
+          "bytes": 48538
+        }
+      ]
+    },
+    {
+      "id": "18103551059342628",
+      "permalink": "https://www.instagram.com/p/DefNzhFvZIj/",
+      "postedAt": 1792008981000,
+      "caption": "SJA and South Burlington gathered for a group photo before today’s games to support breast cancer research.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18103551059342628-1080.jpg",
+      "width": 1080,
+      "height": 697,
+      "bytes": 127623,
+      "srcset": [
+        {
+          "src": "/img/18103551059342628-1080.jpg",
+          "width": 1080,
+          "height": 697,
+          "bytes": 127623
+        },
+        {
+          "src": "/img/18103551059342628-640.jpg",
+          "width": 640,
+          "height": 413,
+          "bytes": 51297
+        }
+      ]
+    },
+    {
+      "id": "17898952356396779",
+      "permalink": "https://www.instagram.com/p/DeemGB5l8_6/",
+      "postedAt": 1791987997000,
+      "caption": "Mrs. Greenstone and students in her ESL 504 class traveled to Calais, Vermont, to visit the Kent Museum. While there, the students toured exhibits, examined artwork and sculptures, including one called \"Opposition\" (above), and visited the labyrinth.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17898952356396779-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 161776,
+      "srcset": [
+        {
+          "src": "/img/17898952356396779-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 161776
+        },
+        {
+          "src": "/img/17898952356396779-640.jpg",
+          "width": 640,
+          "height": 426,
+          "bytes": 61792
+        }
+      ]
+    },
+    {
+      "id": "17993388309019544",
+      "permalink": "https://www.instagram.com/reel/DeSUj8VPxEy/",
+      "postedAt": 1791576189000,
+      "caption": "Honoring our seniors before today’s game with South Burlington.",
+      "type": "video",
+      "carousel": 0,
+      "image": "/img/17993388309019544-1080.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 373311,
+      "srcset": [
+        {
+          "src": "/img/17993388309019544-1080.jpg",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 373311
+        },
+        {
+          "src": "/img/17993388309019544-640.jpg",
+          "width": 640,
+          "height": 1138,
+          "bytes": 169795
+        }
+      ]
+    },
+    {
+      "id": "18138677893544978",
+      "permalink": "https://www.instagram.com/p/DeRlU3JF0g9/",
+      "postedAt": 1791551386000,
+      "caption": "Chef Andre, Mrs. Libbey, and the Hilltopper staff have been busy preparing for the Hilltopper Restaurant`s opening this semester.",
+      "type": "carousel",
+      "carousel": 8,
+      "image": "/img/18138677893544978-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 102925,
+      "srcset": [
+        {
+          "src": "/img/18138677893544978-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 102925
+        },
+        {
+          "src": "/img/18138677893544978-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 47566
         }
       ]
     }
