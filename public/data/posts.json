@@ -4,17 +4,13 @@
   "accountPosts": 3318,
   "count": 502,
   "ceiling": 2000,
-  "complete": false,
+  "complete": true,
   "limited": false,
-  "readAt": "2026-12-11T02:46:39.373Z",
+  "readAt": "2026-12-11T02:46:40.551Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
-  "progress": {
-    "page": 43,
-    "offset": 504,
-    "tip": "17984764362136011"
-  },
+  "progress": null,
   "posts": [
     {
       "id": "17984764362136011",
@@ -12895,5 +12891,5 @@
       ]
     }
   ],
-  "walking": true
+  "walking": false
 }
