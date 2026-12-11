@@ -1,17 +1,73 @@
 {
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
-  "accountPosts": 3316,
-  "count": 500,
+  "accountPosts": 3318,
+  "count": 502,
   "ceiling": 2000,
-  "complete": true,
+  "complete": false,
   "limited": false,
-  "readAt": "2026-12-10T05:15:42.342Z",
+  "readAt": "2026-12-11T02:39:15.930Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
-  "progress": null,
+  "progress": {
+    "page": 2,
+    "offset": 12,
+    "tip": "17984764362136011"
+  },
   "posts": [
+    {
+      "id": "17984764362136011",
+      "permalink": "https://www.instagram.com/p/Dgx8sxyjZx5/",
+      "postedAt": 1796932350000,
+      "caption": "Members of the SJA community gathered Wednesday to celebrate the sixth night of Hanukkah with the lighting of the menorah. The afternoon also included traditional games, songs, food, and an opportunity for everyone to share what they are grateful for.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17984764362136011-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 76765,
+      "srcset": [
+        {
+          "src": "/img/17984764362136011-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 76765
+        },
+        {
+          "src": "/img/17984764362136011-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 39158
+        }
+      ]
+    },
+    {
+      "id": "18026867354938893",
+      "permalink": "https://www.instagram.com/p/DgxityJCdoi/",
+      "postedAt": 1796918727000,
+      "caption": "Career and Technical Education Students of the Quarter\n\nFirst row: Alexander Donaghy ’28 (Intro. to Human Services)\nSecond Row: Gavin Houle ’30 (Career Exploration), Molly Remick ’27 (Human Services 2), Saylor Hemond ’27 (Human Services 1), Holly Wood ’27 (Personal Finance), Hunter Farhart ’28 (AP Business Prep), Kingston Carey ’28 (Intro. to Auto), Matthew Gamble `28 (Automotive Technology)\nThird Row: Brookelynn Pelletier ’27 (Intro. to Business), Kaydince Bradley ’28 (Woodworking), Cade Hansen ‘29 (Intro. to Business), Olive Annello ’29 (Entrepreneurship), Piper Airoldi ’27 (Sales & Marketing 2), Ethan Calcagni ’28 (Sales & Marketing 1), Dominic Robinson-Jimenez ’27 (Intro. to Welding), Holden Brigham ’27 (Work-Based Learning)\nFourth Row: Ethan Ackerman ’29 (Intro. to Building Trades), Josie Royer ’28 (Electricity 1), Misha Chirkov ’27 (Heating & Plumbing 1), Logan Farnsworth ’27 (Heating & Plumbing 2), Kevin Levesque ’27 (Building Trades), Gunnar Ward ’27 (Electricity 2); Matthew Bullard ’27 (Intro. to Culinary Arts), Owen Kittredge `27 (Intro. to Plumbing & Heating)\nMissing from photo: Kaiden Willey ’29 (Intro. to Electricity), Evelyn Russell ’28 (Culinary Arts 1), Frankie Roy ’27 (Culinary Arts 2), Kaleigh Campbell ’30 (Career Exploration)",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/18026867354938893-1080.jpg",
+      "width": 1080,
+      "height": 720,
+      "bytes": 157754,
+      "srcset": [
+        {
+          "src": "/img/18026867354938893-1080.jpg",
+          "width": 1080,
+          "height": 720,
+          "bytes": 157754
+        },
+        {
+          "src": "/img/18026867354938893-640.jpg",
+          "width": 640,
+          "height": 427,
+          "bytes": 67825
+        }
+      ]
+    },
     {
       "id": "18110840948367053",
       "permalink": "https://www.instagram.com/p/Dgu3BqOl6nv/",
@@ -12839,5 +12895,5 @@
       ]
     }
   ],
-  "walking": false
+  "walking": true
 }
