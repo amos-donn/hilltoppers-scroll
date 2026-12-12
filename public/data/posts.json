@@ -6,13 +6,13 @@
   "ceiling": 2000,
   "complete": false,
   "limited": false,
-  "readAt": "2026-12-12T02:32:54.948Z",
+  "readAt": "2026-12-12T02:33:10.795Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
   "progress": {
-    "page": 19,
-    "offset": 216,
+    "page": 20,
+    "offset": 228,
     "tip": "17914175802596691"
   },
   "posts": [
