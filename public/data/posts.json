@@ -1,17 +1,47 @@
 {
   "source": "https://stjacademy.org/a-culture-of-caring-and-respect/sja-news/social-media-mashup/",
   "account": "stjacademy",
-  "accountPosts": 3318,
-  "count": 502,
+  "accountPosts": 3319,
+  "count": 503,
   "ceiling": 2000,
-  "complete": true,
+  "complete": false,
   "limited": false,
-  "readAt": "2026-12-11T02:46:40.551Z",
+  "readAt": "2026-12-12T02:30:22.431Z",
   "stale": false,
   "staleReason": null,
   "stopped": null,
-  "progress": null,
+  "progress": {
+    "page": 2,
+    "offset": 12,
+    "tip": "17914175802596691"
+  },
   "posts": [
+    {
+      "id": "17914175802596691",
+      "permalink": "https://www.instagram.com/p/Dg0Buu5DHXr/",
+      "postedAt": 1797002097000,
+      "caption": "Members of Angela Drew and Dave Eckhardt`s 10th-grade advisory groups hold up posters with”pitches” on their way to the gym to present their project idea to the rest of the sophomore class at Sophomore Stewardship Day on 12/4. Sophomore advisories voted on their favorite project ideas the following week and will then follow through on completing these projects during the spring Sophomore Stewardship Day on 4/30/2027.",
+      "type": "image",
+      "carousel": 0,
+      "image": "/img/17914175802596691-960.jpg",
+      "width": 960,
+      "height": 720,
+      "bytes": 160052,
+      "srcset": [
+        {
+          "src": "/img/17914175802596691-960.jpg",
+          "width": 960,
+          "height": 720,
+          "bytes": 160052
+        },
+        {
+          "src": "/img/17914175802596691-640.jpg",
+          "width": 640,
+          "height": 480,
+          "bytes": 71887
+        }
+      ]
+    },
     {
       "id": "17984764362136011",
       "permalink": "https://www.instagram.com/p/Dgx8sxyjZx5/",
@@ -12891,5 +12921,5 @@
       ]
     }
   ],
-  "walking": false
+  "walking": true
 }
